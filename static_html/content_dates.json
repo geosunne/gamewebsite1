@@ -1,160 +1,164 @@
 {
   "pages": {
     "/": {
-      "lastmod": "2026-11-20",
-      "sha256": "e7ab434a53b16305a85d2788b1910899eaf877ab0aa5fcbc31297b817172a01a"
+      "lastmod": "2026-11-27",
+      "sha256": "90702c2d574408167d2d5b1e83ad3d5646fdc47d2836e2e0da854aee1fb436e2"
     },
     "/about": {
       "lastmod": "2026-11-15",
       "sha256": "34e251f4e427aa4d4c190e8e078c96df6aab989536aac2396cffcdcc4a174773"
     },
     "/best/browser-games-for-school": {
-      "lastmod": "2026-11-20",
-      "sha256": "62399083874fcf9fc4b711af33f9330a75df94898a309202738ff2a4c4f64e92"
+      "lastmod": "2026-11-27",
+      "sha256": "95733c712f4eafa513dc75055b56b9245c8e684edb3852bd2ca12422747087ba"
     },
     "/best/free-online-games": {
-      "lastmod": "2026-11-20",
-      "sha256": "eedc9991abed9d02c1dd13cea77eb85ca1d2d3c6044c1f5c12e652c82821589e"
+      "lastmod": "2026-11-27",
+      "sha256": "1672c65f79135223326dfa07f28e01bba6fda3406464e224cf921d198705e547"
     },
     "/best/mobile-browser-games": {
-      "lastmod": "2026-11-20",
-      "sha256": "c1766d34df0d86c5bf1d7d1701ef8695baf39f392506e6a0353aac1a358020eb"
+      "lastmod": "2026-11-27",
+      "sha256": "1b7da30436639dee178b92cc7526e87e6e8020e8921676cef9b2cab25e6ecec4"
     },
     "/best/no-download-games": {
-      "lastmod": "2026-11-20",
-      "sha256": "c92ca9bde5aca8c9400197479178c79df6f849ee6cf8abd28319ee11be44ad4a"
+      "lastmod": "2026-11-27",
+      "sha256": "1d53bb6efe14d0063649d17bce6fb3cfe0c0105ddc699685a0dcd2b312ce361f"
     },
     "/best/quick-games": {
-      "lastmod": "2026-11-20",
-      "sha256": "fc673accab4d379d53477493a6cd41a5aa71abd8843f6f1974ea854b08eb6596"
+      "lastmod": "2026-11-27",
+      "sha256": "3a340020794b1361cc48a352cb2b8b3b9fc97c03df8db6eb772a12993694f48a"
     },
     "/categories/action": {
-      "lastmod": "2026-11-20",
-      "sha256": "d4e60895e7113b51da49f864ec3b326e7acb9d87878cfa4b9324dc4c1463137e"
+      "lastmod": "2026-11-27",
+      "sha256": "ef8ac06a4782d1bfd61556a7f4406e50cf1f251b8f669381ad7723f80cc9e8be"
     },
     "/categories/adventure": {
-      "lastmod": "2026-11-20",
-      "sha256": "e61222ab3b238701952602551214a62d7951f6a8c9e4979d8a6d43b37df06d73"
+      "lastmod": "2026-11-27",
+      "sha256": "ea404d95d01523eed14017a9d88b32e2205f662233e5eb6b6a4cec7eec2d4636"
     },
     "/categories/arcade": {
-      "lastmod": "2026-11-20",
-      "sha256": "398960a436888119e88849227d33bec80a3402e70148d059027c855d6db92b29"
+      "lastmod": "2026-11-27",
+      "sha256": "5ff3931166d624e3cac690e91c929625c8da00a89b2ba67a4ff361d3e604bcb5"
     },
     "/categories/basketball": {
-      "lastmod": "2026-11-20",
-      "sha256": "a3f10991c2a19d1fb8b6623edc4dfb826615d99673d53f7be06c0fba3b194744"
+      "lastmod": "2026-11-27",
+      "sha256": "848e8fd7eef08e10edcc06d84f643aa2496cd9a626e983c727bbbed1211f83eb"
     },
     "/categories/beauty": {
-      "lastmod": "2026-11-20",
-      "sha256": "a8b8a67fcc4f43b9cc0e5f5535c013f06aa6f1df7ad0f67037188cf4f405a36c"
+      "lastmod": "2026-11-27",
+      "sha256": "b93f855fe8492914854cc5e563e19cf00188756e65fbc82c3955db8cb44859a8"
     },
     "/categories/casual": {
-      "lastmod": "2026-11-20",
-      "sha256": "5b3c7725c0fc8ad4a292a83f5b0af6dcb31a747f0209e8087772518d2db454f1"
+      "lastmod": "2026-11-27",
+      "sha256": "3cb1fca7fb114781a931ca53543db1a88248726ad48386b8e5b7681ec441288a"
     },
     "/categories/cooking": {
-      "lastmod": "2026-11-20",
-      "sha256": "6517f202e82ed21852111636c1b4fd8f28131381a31eb7d844e31d7a3557011f"
+      "lastmod": "2026-11-27",
+      "sha256": "7c1475de1874215b46256200ad26a2db21878028e7fe9b41f4a3f2b5d2d0d4c7"
     },
     "/categories/dress-up": {
-      "lastmod": "2026-11-20",
-      "sha256": "54e317476ecf9e44644eb89a862dec24dca6a630d7a868276c0a69e0d162be78"
+      "lastmod": "2026-11-27",
+      "sha256": "46fdf932e19cf2efebb9194a5b70db50ff9530a3ad039eb3a0015c646b77c865"
     },
     "/categories/driving": {
-      "lastmod": "2026-11-20",
-      "sha256": "be48fd0b09371cd6d9985bb558e138642910f935fc4c036a97c351c48f39c080"
+      "lastmod": "2026-11-27",
+      "sha256": "ff5e47f4921ab3f56f62d598425a37e82f8223748735dea32ad63541877f632d"
     },
     "/categories/horror": {
-      "lastmod": "2026-11-20",
-      "sha256": "2d4da24e6e86d080c0d38c7dcdfac8b44ff575ffff86f587ecd3dbc1e6ecf613"
+      "lastmod": "2026-11-27",
+      "sha256": "2c4c10139093402aad5f839a552dbc98f25e58aa21291cd26a2239f3f505a701"
     },
     "/categories/idle-and-clicker": {
-      "lastmod": "2026-11-20",
-      "sha256": "40d8a358cfbf0de0167ef07600a4c5c5449cacdbcb0817910e59ce55e3e96e9f"
+      "lastmod": "2026-11-27",
+      "sha256": "4b11d5fa25bc4a9448bce091a4e8fe52353a9ee5c1055c51d59e54d58fe6500c"
     },
     "/categories/io-games": {
-      "lastmod": "2026-11-20",
-      "sha256": "bc5ab415a75522e5132cf1e5a1680616fde8f6d2258ac5b00995ab3278f1c893"
+      "lastmod": "2026-11-27",
+      "sha256": "d3d96e2ab7e676a8f231d73e7928367730dd936f3906a1f908859da1c121d652"
     },
     "/categories/mahjong-and-card": {
-      "lastmod": "2026-11-20",
-      "sha256": "9c5eb0f19e868f7792f819a35bcfed36bfc1720420dfef719a0902ab77758a28"
+      "lastmod": "2026-11-27",
+      "sha256": "ff2d4c32a00ac340da632d4d41dc5299e94b7d5996b8b2b0f1db1314b2ac5e78"
     },
     "/categories/management": {
-      "lastmod": "2026-11-20",
-      "sha256": "20c965dbfe93dfcdf87a752453d462339c24006a196ac07c58a81ae302949fbf"
+      "lastmod": "2026-11-27",
+      "sha256": "4a8becd8b01b9dfa5f47dcd24e202eadd807c66ae3252286b1d3d43837f9816a"
     },
     "/categories/match-and-merge": {
-      "lastmod": "2026-11-20",
-      "sha256": "f42055d11a26290577354b8d0f3f80661692a68932c35586d2bacb38eaed140c"
+      "lastmod": "2026-11-27",
+      "sha256": "5bf89467d10588e8fc930187aae5e33eb143b2fac6fa4c77fd9865e44258e5c1"
+    },
+    "/categories/multiplayer": {
+      "lastmod": "2026-11-27",
+      "sha256": "cd3b712044ebac85f25f469af023baf616886295cd869373653876bacbb814e3"
     },
     "/categories/obby": {
-      "lastmod": "2026-11-20",
-      "sha256": "38f529c637f62fadc3ce7caa6737ea6490df795a2b3bec22f61d2d3e48354f02"
+      "lastmod": "2026-11-27",
+      "sha256": "a5de3a5049f96a1051f9fdc17123721dc0461f32bc9e2954e652af53b25d8244"
     },
     "/categories/parking": {
-      "lastmod": "2026-11-20",
-      "sha256": "6ac501508ee75de7b5ebf88997ef48a9b7335b24d65aacc5d2917718fcc50288"
+      "lastmod": "2026-11-27",
+      "sha256": "255bef3bf34acad4de0ea34fec5d8b57d93509f64d0611b2c2031f71b69048f8"
     },
     "/categories/parkour": {
-      "lastmod": "2026-11-20",
-      "sha256": "7bcc579c55d35cade01b03a3b9361a4bf41e954a4ee3eb5379c81c26472d2af1"
+      "lastmod": "2026-11-27",
+      "sha256": "60e050cd11d679f4799975fe7fe67a563f74c74cbbf4e18f8e3116f926130ae4"
     },
     "/categories/platformer": {
-      "lastmod": "2026-11-20",
-      "sha256": "5d7d03b55b144c3f97fdf9a971af984b1dd76ba42f4e7bc444576289814e9624"
+      "lastmod": "2026-11-27",
+      "sha256": "6031258cfff8bfe516f8948a9596688a3a3e2bfe57edd91097d6e50cbcd047df"
     },
     "/categories/puzzle": {
-      "lastmod": "2026-11-20",
-      "sha256": "da29ad84195680165b672dd2290ae11ebf4976dae35090fdcca0eb81057b7947"
+      "lastmod": "2026-11-27",
+      "sha256": "671c6686344b933f1bcdb36932507ae10e567c0eff7b057ff55c498af5942058"
     },
     "/categories/racing": {
-      "lastmod": "2026-11-20",
-      "sha256": "aaf5dfa9a8a2c7b9b54826784ced1e46ed5c19f4edf4ab0970afe175ec0d51a2"
+      "lastmod": "2026-11-27",
+      "sha256": "d6d3196307f90614ff2b62231d2be5f42536ead0dbd7d252d7ac6dca95f04d31"
     },
     "/categories/runner": {
-      "lastmod": "2026-11-20",
-      "sha256": "5b13f6a5e05e43c1614779b7190e834eea0b15a1ed16055f155a90e50f213fd7"
+      "lastmod": "2026-11-27",
+      "sha256": "264f082a3d9faa009640e707773d6f8247c86799885b829e9f0e6fd89f4f765f"
     },
     "/categories/shooter": {
-      "lastmod": "2026-11-20",
-      "sha256": "1ee5e5fcbbbc9c02c2399f5174a9909579593268993dca91dcd075f250320464"
+      "lastmod": "2026-11-27",
+      "sha256": "ce16459c295f56da32ff284b7a96ac931f5fe336a424c47a171509c7683264f3"
     },
     "/categories/simulation": {
-      "lastmod": "2026-11-20",
-      "sha256": "352bbca357c384e0523126dc935ef476040e712cbc5c695fb2ea050ba880213a"
+      "lastmod": "2026-11-27",
+      "sha256": "2a2c356880d42422fa2ba90f5f71634d8d155aa16b62090fe30cb974242beb46"
     },
     "/categories/sniper": {
-      "lastmod": "2026-11-20",
-      "sha256": "8f98b52e39e04e999719ce89e1a559bed6379330b308a22d1012a46f675c3f6e"
+      "lastmod": "2026-11-27",
+      "sha256": "c1a8d0dcf5a7dc40928c1c91dfab2b0bd89c54190bb48e86b3f4648de3e48565"
     },
     "/categories/soccer": {
-      "lastmod": "2026-11-20",
-      "sha256": "3e13855e8c54c66b8c8878abcb92b3ba0f9a37aae0ef617eafb3085d432189e4"
+      "lastmod": "2026-11-27",
+      "sha256": "090ce58247d0d09bd1818babcb1bfe401671837f57918e9e74d7bfb90151b6bc"
     },
     "/categories/sports": {
-      "lastmod": "2026-11-20",
-      "sha256": "abd483a23c3beab464cf925c50375ca10fa8e9868d3fdda62a8cd381c78c995c"
+      "lastmod": "2026-11-27",
+      "sha256": "4a08593b8617cc8d28f134cfbb77e61242b7342a96f4affbb4f467b95775c695"
     },
     "/categories/strategy": {
-      "lastmod": "2026-11-20",
-      "sha256": "8c7593238d324820a3f98d8f4ac5b9ec830b5b5fc569f4fdc0d5078196879bf0"
+      "lastmod": "2026-11-27",
+      "sha256": "09eb627a8ac53d37912eb91ef2b02aba1ae2030ff811b094318e0ff8a4114be9"
     },
     "/categories/survival": {
-      "lastmod": "2026-11-20",
-      "sha256": "63a4681cda16bf6c80e2fd0d2e118045445b17fd629057c7538650dd45a40748"
+      "lastmod": "2026-11-27",
+      "sha256": "fc338f16cc2a16d8e75f4bd6125705364cf1cd4985d12261c87f8d316772802b"
     },
     "/categories/tower-defense": {
-      "lastmod": "2026-11-20",
-      "sha256": "1475c2337291f266e69a3e4755d0822c76dec461b19e0719f50b1dcc44793aaa"
+      "lastmod": "2026-11-27",
+      "sha256": "9b27ba408f12e5b542338ddf9346fc846b6179f0e5ef23899f712a33031c02c2"
     },
     "/categories/two-player": {
-      "lastmod": "2026-11-20",
-      "sha256": "b8e721e205aa2bde5946644595d755dcb5ae672f74fb6c12bf8fc7fd628e85df"
+      "lastmod": "2026-11-27",
+      "sha256": "3f2001ace9c1030a7f145d5841c4f9d6ddd37e08ab482f4d33ef9b705319e288"
     },
     "/categories/word-and-trivia": {
-      "lastmod": "2026-11-20",
-      "sha256": "a5bf93dc944a3182944dc4b0c8eeb46a65085d208816f62e25345b026c5c2442"
+      "lastmod": "2026-11-27",
+      "sha256": "1a656ae2582dee22f03802bac3e77eb6d0018d931474270dc44cb9355008ada2"
     },
     "/contact": {
       "lastmod": "2026-11-15",
@@ -165,8 +169,12 @@
       "sha256": "536b53f5f5e415b87b7a14f2b771c1d08ea83fca7c6013896836ae04eb31024f"
     },
     "/games": {
-      "lastmod": "2026-11-20",
-      "sha256": "56ecb83f14d4a27977abb5cf1bcc5ac634cccd400c59ce7d9a31c520ba6ed5f7"
+      "lastmod": "2026-11-27",
+      "sha256": "b8c93d036c6ecf5e8269160fb52f546c35b93008789195f960419f7791c671fc"
+    },
+    "/games/100-doors-challenge": {
+      "lastmod": "2026-11-27",
+      "sha256": "ef215abededce02e10fb77a345368be1921d4303d0d84d92d55122029a126c06"
     },
     "/games/10x10": {
       "lastmod": "2026-11-15",
@@ -200,6 +208,10 @@
       "lastmod": "2026-11-15",
       "sha256": "821e6fee468a2a490db876278ba4f22ee29e906af5126e3bf81019446521316c"
     },
+    "/games/2048-balls": {
+      "lastmod": "2026-11-27",
+      "sha256": "8a614a622b6ee95e843758d55be2a3e8011e92863d7cad9700933532a129272b"
+    },
     "/games/2048-in-flasks": {
       "lastmod": "2026-11-20",
       "sha256": "57b7f6404fe08c9af886848be2de0a3fc43deaaa7f0746b5c82a70208c1d53ff"
@@ -223,6 +235,10 @@
     "/games/3d-dash": {
       "lastmod": "2026-11-15",
       "sha256": "22f2b1c4a508a0141e5ad7553b5fdc5778251b8d316cb587c290b87fd82063b0"
+    },
+    "/games/3d-flight-simulator": {
+      "lastmod": "2026-11-27",
+      "sha256": "fa0e07c8aed423548b53774fa81e297507c7872ca30ac9772519c264590fa5bd"
     },
     "/games/3d-moto-simulator-2": {
       "lastmod": "2026-11-20",
@@ -280,6 +296,10 @@
       "lastmod": "2026-11-15",
       "sha256": "ece66f8eba5b5a48cb24aed62955062be4cedf989335d444cf9f50af93f78b49"
     },
+    "/games/advent-mahjong": {
+      "lastmod": "2026-11-27",
+      "sha256": "83c64283cdb743dc2c4c899c3c784b5410e705e614ce8fd796496a0d998fc4bf"
+    },
     "/games/adventure-drivers": {
       "lastmod": "2026-11-15",
       "sha256": "5a46db215ff190e0ec8dccc9766488a5d44354c22faff2a7675d7e125c492107"
@@ -293,8 +313,8 @@
       "sha256": "4d8365908c13d5bd9f24c7dbdeabf64ae732439047927041670b67b91a968b20"
     },
     "/games/agario": {
-      "lastmod": "2026-11-15",
-      "sha256": "98a29c94eb94cdb5a3a37b2445161692f33aa24758bc5d33ca42c5a51e656ef5"
+      "lastmod": "2026-11-27",
+      "sha256": "88db3acbae695774893a011a8e3a9cb1b3ab5038f91c703e067a3a57b8caf02a"
     },
     "/games/age-of-tanks-warriors-td-war": {
       "lastmod": "2026-11-15",
@@ -337,8 +357,8 @@
       "sha256": "8c4a36468d52d011b5d472fff144b82eaadd618bfe3fdd497425a05d243c2c20"
     },
     "/games/alien-sky-invasion": {
-      "lastmod": "2026-11-15",
-      "sha256": "f1c1df71f111c7c76ec3effc03a83000b216caea66823c20eec147fcd7f904e4"
+      "lastmod": "2026-11-27",
+      "sha256": "e0c7c4f5de829bc587516337356cc4a3bf4511f3999bb78697796420295a29f7"
     },
     "/games/alphabet-war": {
       "lastmod": "2026-11-15",
@@ -412,6 +432,10 @@
       "lastmod": "2026-11-15",
       "sha256": "b6877852ca1d686158d33e734d582669ef37612a1cfbc46fc1083c03609d9382"
     },
+    "/games/antarctica-88": {
+      "lastmod": "2026-11-27",
+      "sha256": "2c5ef555de94c2bb38ca2e9516cb06769683282778b700ab5388e615802c29fa"
+    },
     "/games/aod-art-of-defense": {
       "lastmod": "2026-11-15",
       "sha256": "7deed12042bcb11e1fe67699713bce608f8d9feab1d3774c327cac90b2bfa904"
@@ -444,6 +468,10 @@
       "lastmod": "2026-11-15",
       "sha256": "9b579899de69b5fe298d1ca48636a589d644e7ef21033499771ee3b1a2c8c8fe"
     },
+    "/games/archer-defense": {
+      "lastmod": "2026-11-27",
+      "sha256": "e56046e264241669640bb930825dc1d634df1b1e9dcf94982fdec246bc1c1f62"
+    },
     "/games/archer-hero": {
       "lastmod": "2026-11-15",
       "sha256": "1b06aa64b03aaa66329afb6c6a31fb6391ab631dbd4a6c4c19dc56f0be9615a5"
@@ -451,6 +479,10 @@
     "/games/archer-hunter-king": {
       "lastmod": "2026-11-15",
       "sha256": "0abfb6154bfa651e13894a51999f15bbf61a7144f1e35025f802ab8e7513260a"
+    },
+    "/games/archer-master-3d-castle-defense": {
+      "lastmod": "2026-11-27",
+      "sha256": "c3948691959f67398fedebab3fb18b11b0a40f3a4d771783a307dbcf74ee453c"
     },
     "/games/archer-ragdoll-masters": {
       "lastmod": "2026-11-15",
@@ -516,6 +548,10 @@
       "lastmod": "2026-11-15",
       "sha256": "af75e14096156b77369bcd191b36018fb40e298fac053889cb044dcc71746889"
     },
+    "/games/atv-ultimate-offroad": {
+      "lastmod": "2026-11-27",
+      "sha256": "cb689bbffced812c59159da9537f93339dfcd98ab3a07d4d37fed81914eb32a0"
+    },
     "/games/autogun-heroes-izk": {
       "lastmod": "2026-11-15",
       "sha256": "7f21d56daedfa0c4a58b5cb6e7eb761b6dface68d047eb7e073b79e731415bf4"
@@ -568,9 +604,17 @@
       "lastmod": "2026-11-15",
       "sha256": "9f3fd3ccbf50c9ad219e5a614a8504b41e29f7a708853846aa898e2b1eda22a2"
     },
+    "/games/bad-cat-granny-s-return": {
+      "lastmod": "2026-11-27",
+      "sha256": "d1eaa0cc41299edb7971cfc27ba7dbf3a11050e1d038df4a708ae6f0238a4b5f"
+    },
     "/games/bad-dolls": {
       "lastmod": "2026-11-20",
       "sha256": "fc9914fb742ad262041639470924b29f81fe4be68e5ff1024671097e4d29d99d"
+    },
+    "/games/bakery-manage-store-simulator": {
+      "lastmod": "2026-11-27",
+      "sha256": "a73320fac583a9f0b2499a3b7006272a18b68ecf0b6ac14c2599aaa2905651e7"
     },
     "/games/ball-fall": {
       "lastmod": "2026-11-15",
@@ -680,6 +724,10 @@
       "lastmod": "2026-11-15",
       "sha256": "929a083d4af0c9b8946fa51c0ed11591548633e96d984dc316a8fbcbf04d473f"
     },
+    "/games/bat-hero-immortal-legend-crime-fighter": {
+      "lastmod": "2026-11-27",
+      "sha256": "f2dad477b58ac85c6ab27041f3980367ffb4226c7a8986c9c808b2539896b336"
+    },
     "/games/battle-arena": {
       "lastmod": "2026-11-15",
       "sha256": "7a1696e2740e5c505dd82baa2f52de03a4d8dcb1c6d96594d47a3d861512313d"
@@ -716,6 +764,10 @@
       "lastmod": "2026-11-15",
       "sha256": "1582bb112fcdee772b1eed715cea14fe6876c1d6ecf66fd62cc0fee2ce13ed27"
     },
+    "/games/beaver-weaver": {
+      "lastmod": "2026-11-27",
+      "sha256": "417464a972a94ab87e93ef12df4afd2415771a4b86132e273f93d16501e8b872"
+    },
     "/games/bees-love-synthesis": {
       "lastmod": "2026-11-15",
       "sha256": "af909dc1e834b61b08857b3e9984efbf7f2d05fb0c2f42e0c7875e915550976e"
@@ -744,6 +796,10 @@
       "lastmod": "2026-11-15",
       "sha256": "9164462d4e9135dacd0b21fdafa2b71bb7459214a729c5e683ea941362ade07d"
     },
+    "/games/bicycle-kick-champ": {
+      "lastmod": "2026-11-27",
+      "sha256": "30e5ad96b33830947977ef21871153503a11a9cf4fc16e31612c24aab9145e16"
+    },
     "/games/big-euro-truck-driving": {
       "lastmod": "2026-11-15",
       "sha256": "e69fbfdc9670f18e21b47ed2405b55b5c84ec30f09f546369dded60cc006c91f"
@@ -751,6 +807,10 @@
     "/games/big-head": {
       "lastmod": "2026-11-15",
       "sha256": "5bf6e8e78fa87db5ad4d07e7a2673b1972cb3a7da193b6f8e89cc38c92dc5a24"
+    },
+    "/games/big-shark": {
+      "lastmod": "2026-11-27",
+      "sha256": "a29ab9cde1096bc4a9cbdd61661fe669a0bc115c634f0b689213ed9fbf8d8af8"
     },
     "/games/bike-rush": {
       "lastmod": "2026-11-15",
@@ -772,6 +832,10 @@
       "lastmod": "2026-11-15",
       "sha256": "5c1595d7acfcda1e6e14b7b7d09df73286b74288ca17abca0eb89112ec7e5299"
     },
+    "/games/biomons-island-3d": {
+      "lastmod": "2026-11-27",
+      "sha256": "288e167a4f2531f3dbeb86e02034a86de879cd60c0ecf2cdb66b0c403b9828ae"
+    },
     "/games/bird-chase": {
       "lastmod": "2026-11-15",
       "sha256": "434330f7745264f7df36770941f48f44f62c6e6475d1fd4a382d62f56923f76d"
@@ -791,6 +855,10 @@
     "/games/blackjack": {
       "lastmod": "2026-11-15",
       "sha256": "f7d3b428c24736db245ce158f86e4c4b03d200a954cb30aac7d82d538ce77012"
+    },
+    "/games/blackriver-mystery-hidden-objects": {
+      "lastmod": "2026-11-27",
+      "sha256": "6d3b60886da9c60a0106ba60bd64c8a6f2ccdb259bc5251f0a3f17da913058fa"
     },
     "/games/blast-billiards-4": {
       "lastmod": "2026-11-15",
@@ -868,9 +936,17 @@
       "lastmod": "2026-11-15",
       "sha256": "92e9590e944c1a2426010cdaa5e03a25b741fc24203b71b4c1d8804c18584c7c"
     },
+    "/games/blooming-garden": {
+      "lastmod": "2026-11-27",
+      "sha256": "5ba56647e602d49eea19887828abeaeec1967a5d7f34ee30c1e3a4406ee5e76f"
+    },
     "/games/bloons-player-pack-1": {
       "lastmod": "2026-11-15",
       "sha256": "7cf74dc6f65981425e4de263ead9f06062ba8f1fd4e33abf0a5b3c48b4df91d2"
+    },
+    "/games/bloons-super-monkey": {
+      "lastmod": "2026-11-27",
+      "sha256": "6dcfa2ed22260b4fdb9f42493ed0e33216487b549e503e033bc93790bc632ea0"
     },
     "/games/bloons-tower-defense": {
       "lastmod": "2026-11-15",
@@ -1120,6 +1196,10 @@
       "lastmod": "2026-11-15",
       "sha256": "5cfb7114907404343c886af5f09d43034973f888d342e80f4512a8f7260181cd"
     },
+    "/games/build-your-rocket": {
+      "lastmod": "2026-11-27",
+      "sha256": "e3fb768a7cad9ed9b1fd56aed5f81cdf608d2d5b460fabab1e31f7f2c45604d5"
+    },
     "/games/buildnow-gg": {
       "lastmod": "2026-11-15",
       "sha256": "ac1da4eccf8d7bf83662f6740ab520bce9f9c45a4853c9bf4a507057a5cf5fdc"
@@ -1160,6 +1240,10 @@
       "lastmod": "2026-11-15",
       "sha256": "b0b59b58f760928de2a2a86e930658f283153ab060900d74a4b0b95683b74ebf"
     },
+    "/games/bus-driving-simulator": {
+      "lastmod": "2026-11-27",
+      "sha256": "b70f0bf2dad0a6014e8119950a0fc2715028150e99b5b1557594bc1052dd8603"
+    },
     "/games/bus-jam": {
       "lastmod": "2026-11-15",
       "sha256": "50d241c2e6cd29c8c813fdb0afefb28e2766900271680cb7660825448feb8e6a"
@@ -1187,6 +1271,10 @@
     "/games/cake-sort-puzzle-3d": {
       "lastmod": "2026-11-20",
       "sha256": "f4a0c718de230a883094a164fc9f9264702857285fd1ec8f04e669b33110fca2"
+    },
+    "/games/call-of-tanks": {
+      "lastmod": "2026-11-27",
+      "sha256": "7d587729c9f1fb32c9e01c8cf930a753dbaa86b48ae2da7c3c198b769f49f9e5"
     },
     "/games/camera-clash": {
       "lastmod": "2026-11-15",
@@ -1220,6 +1308,10 @@
       "lastmod": "2026-11-15",
       "sha256": "9aee3d3de439bd529ef58bea0982f3396da8346494cf7fdf8f0e9d4682a181e9"
     },
+    "/games/cannon-balls-3d": {
+      "lastmod": "2026-11-27",
+      "sha256": "85a7670390f958a8027f630307f8677880488a6f2a949aa6667ec8da03a32879"
+    },
     "/games/captain-pirate": {
       "lastmod": "2026-11-15",
       "sha256": "8d411cd9a5c0ccef589e0c4b6c6d892f1592e07856f3af280d13671133d0ec9b"
@@ -1243,6 +1335,10 @@
     "/games/car-crash-star": {
       "lastmod": "2026-11-15",
       "sha256": "a317cd59c03d1fa83b156ea8ca7363f1c03f27fe81295d3ed0685910311d4637"
+    },
+    "/games/car-eats-car-arctic-adventure": {
+      "lastmod": "2026-11-27",
+      "sha256": "43ae7a62d73cb6b131c1667c5a264e752b6529b4b9df5d4d7520351f6cbc1b4d"
     },
     "/games/car-football": {
       "lastmod": "2026-11-15",
@@ -1271,6 +1367,10 @@
     "/games/car-runner": {
       "lastmod": "2026-11-15",
       "sha256": "4b685a177c73b4b43108adbe728d7331ff2779a2de65d338eaa894d77140daef"
+    },
+    "/games/car-simulator-crash-city": {
+      "lastmod": "2026-11-27",
+      "sha256": "eedb919068b7a3ad896fd2e1d09265334d80589eea0450b493531cbb76b566c4"
     },
     "/games/car-stunt-king": {
       "lastmod": "2026-11-15",
@@ -1316,6 +1416,10 @@
       "lastmod": "2026-11-15",
       "sha256": "40146e14aebc2097a3132c96624250eb2bc4123daf95f66fe448bb934f302b9d"
     },
+    "/games/castaway": {
+      "lastmod": "2026-11-27",
+      "sha256": "3c4deb5c98a3de40be05fa66ce5eb16253d33ad6586ffd48032978b0f791b055"
+    },
     "/games/castle-craft": {
       "lastmod": "2026-11-15",
       "sha256": "4b77b897c93a8faca729f0f5f93c5461ecfe140b76dc814f668ba6b7a3f2a551"
@@ -1348,6 +1452,10 @@
       "lastmod": "2026-11-20",
       "sha256": "8856a9ed5469d1ed24ddd1dcae058a4346e58b46d753ab1846943b54229d98c3"
     },
+    "/games/cat-life-simulator-devil-cat": {
+      "lastmod": "2026-11-27",
+      "sha256": "e0d9922e777741610fa32402de19d4fd418d2aefb8955a3516a76c844ca74aaa"
+    },
     "/games/cat-pinball": {
       "lastmod": "2026-11-15",
       "sha256": "c9346b042ad25985071bb0ea7a378a857d5997479dc43215f7cd1e7aa5810cec"
@@ -1367,6 +1475,10 @@
     "/games/cat-trip": {
       "lastmod": "2026-11-15",
       "sha256": "84b404e5d863673669807d4d7f30a93094dccafa126e24f0d547419d2484c87f"
+    },
+    "/games/cat-warrior-parkour": {
+      "lastmod": "2026-11-27",
+      "sha256": "fcf0e271a44b5577277b553b95b2d5ed188d53b40a0c67dc40ab53b2c03fba20"
     },
     "/games/catapult-warrior": {
       "lastmod": "2026-11-15",
@@ -1391,6 +1503,10 @@
     "/games/cell-evolution": {
       "lastmod": "2026-11-15",
       "sha256": "56427acb69f3848f7d555f9644cffb3a18b32ff6ace7ec92cab2ec667466c15f"
+    },
+    "/games/cell-to-singularity-mesozoic-valley": {
+      "lastmod": "2026-11-27",
+      "sha256": "4b42eaffda94a4608c919525e5883730379fd021ee0abd176f62dacfe9cae8eb"
     },
     "/games/celtic-mahjong-solitaire": {
       "lastmod": "2026-11-15",
@@ -1508,9 +1624,17 @@
       "lastmod": "2026-11-15",
       "sha256": "193cfa8611b6e9030a3723fc58c3dcce623540bfed900f90371c9df2c355a7ae"
     },
+    "/games/city-car-driving-simulator": {
+      "lastmod": "2026-11-27",
+      "sha256": "780bf25e1b4c608133f5d1ef58f7686adb2bd257fa903c3a16d9efdffee27c0e"
+    },
     "/games/city-car-driving-simulator-ultimate": {
       "lastmod": "2026-11-15",
       "sha256": "fdbe4a201f3474edf9a765b5e2e66dedf9e898a54d1fd736fec44da8f3ac1b19"
+    },
+    "/games/city-car-driving-simulator-ultimate-2": {
+      "lastmod": "2026-11-27",
+      "sha256": "ae781c8975e719a92acb09b85e8dd040482533ca96bf06df1db6506dacb6e365"
     },
     "/games/city-car-simulator": {
       "lastmod": "2026-11-15",
@@ -1564,6 +1688,10 @@
       "lastmod": "2026-11-15",
       "sha256": "9535a67ce2b430abb05da5bed82aad369540f9d00a20c0629e819bf1310c2d6b"
     },
+    "/games/clone2048": {
+      "lastmod": "2026-11-27",
+      "sha256": "58148bbae70354a31108528677440fa93399140dd4fd5d83ec201e7ff852f34e"
+    },
     "/games/clown-park": {
       "lastmod": "2026-11-15",
       "sha256": "5f2940d8d03549c186265759f29fb0f47073ef47ce64d31a768f99597c5a08b7"
@@ -1603,6 +1731,10 @@
     "/games/color-game": {
       "lastmod": "2026-11-15",
       "sha256": "6a5658d9ee57b1d48b817251d1f5387746093d88956994992d325bd3d70ecc9a"
+    },
+    "/games/color-match-amg": {
+      "lastmod": "2026-11-27",
+      "sha256": "0145fc12cea9f1d5f36c6d03b533b368f7d97a99e39bdd6419bba0d675c6c712"
     },
     "/games/color-music-hop-ball-games": {
       "lastmod": "2026-11-20",
@@ -1672,9 +1804,17 @@
       "lastmod": "2026-11-15",
       "sha256": "20fc142149e498b46651076464558090df6d8f6c43bedc3abf41f7cfafb9cf53"
     },
+    "/games/copter-io": {
+      "lastmod": "2026-11-27",
+      "sha256": "69ad5424f0fa07d773bd7b56b7bdb274bdc11a30bed3bf9d1879c3c3fb90ed86"
+    },
     "/games/corn-tycoon": {
       "lastmod": "2026-11-15",
       "sha256": "3f57cf6d9d60f0fb1da70865d360291bad8eb3a4288711e2b89b3520fb28bbc7"
+    },
+    "/games/cornfield": {
+      "lastmod": "2026-11-27",
+      "sha256": "aae5c7c705ef66722dc6f57a03bf642f85286c8d0556f07f6b90dab942ffad15"
     },
     "/games/cosmo-void": {
       "lastmod": "2026-11-15",
@@ -1699,6 +1839,14 @@
     "/games/cowz-io": {
       "lastmod": "2026-11-15",
       "sha256": "161180c7f595d14cf3e71cc47722c1c9162365a2ed1b72f9bab06773a8cac591"
+    },
+    "/games/craft-4eva": {
+      "lastmod": "2026-11-27",
+      "sha256": "31ff4601bc945d5a58ac74e38d5e982077b7338ea84e2a401cc48e2b93b24a76"
+    },
+    "/games/craft-world-building-games": {
+      "lastmod": "2026-11-27",
+      "sha256": "df2717e4d10fd262d4670c9707688b7a13ef341b92ba00d302dd9551dab4747e"
     },
     "/games/craftify-car": {
       "lastmod": "2026-11-15",
@@ -1744,6 +1892,10 @@
       "lastmod": "2026-11-15",
       "sha256": "9705f9219d278d5811c88ae1efc3fb9191b7f6dd5d53269c79534f9988c311ac"
     },
+    "/games/crazy-bus": {
+      "lastmod": "2026-11-27",
+      "sha256": "a2f205b6e010b4a5614cb64caafb15b1fc381105c0dc25d778f6734fbbad8720"
+    },
     "/games/crazy-car-arena": {
       "lastmod": "2026-11-15",
       "sha256": "1f1e947a7ac8bd405f11b1099f087e6ceb8403de4d72fdbf46fdb1340be8f3e6"
@@ -1751,6 +1903,10 @@
     "/games/crazy-cattle-3d": {
       "lastmod": "2026-11-15",
       "sha256": "4df1c20430993445c3e03459d0c01ba3dadc2f2bab4620aa48f0bff76d4d484a"
+    },
+    "/games/crazy-combat": {
+      "lastmod": "2026-11-27",
+      "sha256": "b7f79260754e4f5ce0bd671236e5a43235e36f2690010bfc3eccabbecb80282d"
     },
     "/games/crazy-drifter": {
       "lastmod": "2026-11-15",
@@ -1885,8 +2041,8 @@
       "sha256": "32e1317308ddcecb81819de3edd634c7b4d1bc64bfe8c8a498057b7cc7528c63"
     },
     "/games/cs-online": {
-      "lastmod": "2026-11-15",
-      "sha256": "4b25c0a8c08babb0553eba5d9c44b0d35031f331992c36f8f705d8e0d96b9f55"
+      "lastmod": "2026-11-27",
+      "sha256": "a5048069a5e10f7ad33173e72c63a904e6a3b195cbca970bf26a7272c3c744bb"
     },
     "/games/cube-blast": {
       "lastmod": "2026-11-15",
@@ -1904,9 +2060,17 @@
       "lastmod": "2026-11-15",
       "sha256": "45fdd086db52d33c36ab48c0d3acdb8052e06e6653831362c1d3ecfa767ce1c0"
     },
+    "/games/cube-stories-escape": {
+      "lastmod": "2026-11-27",
+      "sha256": "29f9be7921510d474a11f0614295cd013b7a39bab9910c34f89818220da41cd7"
+    },
     "/games/cube-worlds": {
       "lastmod": "2026-11-15",
       "sha256": "6149725df7cef50cd106ce0d2d531b8b021819ea2be997503b7ee5ff4dce2e56"
+    },
+    "/games/cubecraft-merge-battle-uxw": {
+      "lastmod": "2026-11-27",
+      "sha256": "9f7671c4db3d08a1354f44ae23c5860cd006d99fbf0c5a55875561cc0ff241f2"
     },
     "/games/cuberealm-io": {
       "lastmod": "2026-11-15",
@@ -1949,8 +2113,20 @@
       "sha256": "c94e1259b8d4c5ca2645ce44a6622c08d2849020b39dd307c2afbfa309f298ed"
     },
     "/games/cute-snake-io": {
-      "lastmod": "2026-11-15",
-      "sha256": "10f228328e1a1e0933cb39564bcafa883866111de1f2078defeba96bfdc17d03"
+      "lastmod": "2026-11-27",
+      "sha256": "fac36eca9606fb70e41eefa38bd4fdca06222fe203bb95422d80b03b006f8fd2"
+    },
+    "/games/cyber-rage-retribution": {
+      "lastmod": "2026-11-27",
+      "sha256": "cffdc8a75e6abb6bd0108eaaf834cd65dec988680d7f23e46e87822a3616102c"
+    },
+    "/games/cyberpunk-resistance": {
+      "lastmod": "2026-11-27",
+      "sha256": "02741f88b6e38d882f82fdd5daa937737594ecf027e1bb1e155b311a0bd56fa2"
+    },
+    "/games/cybershark": {
+      "lastmod": "2026-11-27",
+      "sha256": "6de48edbddeb388bff4e3a69a9632d8bad89c9612c2efeb8e652cc096077fcaf"
     },
     "/games/daily-kitchen-escape": {
       "lastmod": "2026-11-15",
@@ -1984,9 +2160,17 @@
       "lastmod": "2026-11-15",
       "sha256": "4ceb10a33598f4afa900edb304acfeaa14edf49a30b121e4c757c7b486d06fd5"
     },
+    "/games/dash-hero": {
+      "lastmod": "2026-11-27",
+      "sha256": "4792dd628fafd26186b16b647abb40d39dec5f98f982ab99168aa6b6f08c2111"
+    },
     "/games/dash-valley": {
       "lastmod": "2026-11-15",
       "sha256": "6ebe8f98f3e908e20175b409ecd42a5426789896198b0adf97206267752761f8"
+    },
+    "/games/day-d-tower-rush": {
+      "lastmod": "2026-11-27",
+      "sha256": "c1551fced0ba229dd1d2f7c4adf160a12e051127f746a2f46baa2b50332a879f"
     },
     "/games/dead-land-survival": {
       "lastmod": "2026-11-15",
@@ -2015,6 +2199,10 @@
     "/games/deer-hunter": {
       "lastmod": "2026-11-15",
       "sha256": "6c0ec836060725e078b4d935d7f04f6026a6d9e36ba43efe1e3d6b362a837af7"
+    },
+    "/games/demolition-derby-2": {
+      "lastmod": "2026-11-27",
+      "sha256": "7c4da9688513bc66f9f05478f0d5442987272b48c9fb96b26f7a0050cdd3aa82"
     },
     "/games/demolition-derby-3": {
       "lastmod": "2026-11-15",
@@ -2064,9 +2252,33 @@
       "lastmod": "2026-11-15",
       "sha256": "cce9436adc8cb5628190cefcbc7b174180f9c60491586a7a854c3ed1f563aa6f"
     },
+    "/games/dig-tycoon-idle-game-3d": {
+      "lastmod": "2026-11-27",
+      "sha256": "f7d5236c2f2a6407a3030d3b4e2fe4616f174529e9e15d8b566224bc08198c18"
+    },
+    "/games/diner-in-the-storm": {
+      "lastmod": "2026-11-27",
+      "sha256": "a044732925a459558c211c8295a2a0f8741206f69f53b6003f6b0865e73971d9"
+    },
     "/games/dino-battle": {
       "lastmod": "2026-11-15",
       "sha256": "8eb8a6b566cde1244a9c7c707b777ca9de01b20559c55d818ff6a637d5a96877"
+    },
+    "/games/dino-crowd": {
+      "lastmod": "2026-11-27",
+      "sha256": "269c2a675b57e47ae821b56ce3ef999d484d7c0a9fa6826d5cd5ccc3ed5b0cb3"
+    },
+    "/games/dino-defense": {
+      "lastmod": "2026-11-27",
+      "sha256": "fabe1ea4b35a706bbc2b344641971019216de65031c2921522c103cd978dda82"
+    },
+    "/games/dino-domination": {
+      "lastmod": "2026-11-27",
+      "sha256": "314c467ffa64c1334a763b09078b2feea0025631ef9e210c4f34f30df6137afa"
+    },
+    "/games/dino-hunting-jurassic-world": {
+      "lastmod": "2026-11-27",
+      "sha256": "53729a3a5bb2b0e991e179cc46a24b7a38d3982a82b2fcb208af4688447375cf"
     },
     "/games/dino-land": {
       "lastmod": "2026-11-15",
@@ -2075,6 +2287,10 @@
     "/games/dinosaur-game": {
       "lastmod": "2026-11-15",
       "sha256": "c9693ac944e5bdaef05e4d58817fb2d26be6f39b0bb8606682efbff8333ea59a"
+    },
+    "/games/dinosaurs-merge-master": {
+      "lastmod": "2026-11-27",
+      "sha256": "12151168350d4c287b3473d81982e978ada25f632ff0d4110dacc3d669757004"
     },
     "/games/dirt-bike-mad-skills": {
       "lastmod": "2026-11-20",
@@ -2124,6 +2340,10 @@
       "lastmod": "2026-11-15",
       "sha256": "120e5390b3d50c5aba06ff426ad16dd803250e352b4998cf19fd89a731c0a2ac"
     },
+    "/games/doodieman-voodoo": {
+      "lastmod": "2026-11-27",
+      "sha256": "e5bcd1df30ec36d4b0d0d049457321182950b9abb1250995405c23d26c926971"
+    },
     "/games/doodle-road": {
       "lastmod": "2026-11-15",
       "sha256": "9fe8a8624012d3e78816ce28e4fdc70826d32238b7537a5b52120e0b6f1255ae"
@@ -2143,6 +2363,10 @@
     "/games/dop-noob-draw-to-save": {
       "lastmod": "2026-11-15",
       "sha256": "2c4a925cf67c481fa68f608a7fd227ba305c4371997787a2d3d7157caafcd500"
+    },
+    "/games/downtown-1930s-mafia": {
+      "lastmod": "2026-11-27",
+      "sha256": "e325c2754c9bfd818e0cb71306fc014fe73075eb3dd72f9520b1f13f5a291466"
     },
     "/games/dr-funny": {
       "lastmod": "2026-11-15",
@@ -2187,6 +2411,10 @@
     "/games/dragon-taming-tribe": {
       "lastmod": "2026-11-15",
       "sha256": "bee9d82e194be0b9174034437f836f834a1e501f56fff0839090c265ca245dd6"
+    },
+    "/games/dragon-vice-city": {
+      "lastmod": "2026-11-27",
+      "sha256": "e1f8386ac13e9bad431e8f9de2f4360ce9e45449f50c9c19be10470ec6e4bc00"
     },
     "/games/dragon-world": {
       "lastmod": "2026-11-15",
@@ -2348,6 +2576,10 @@
       "lastmod": "2026-11-15",
       "sha256": "d5b6bed762209362c2c0c8049ebd8456c677b428473547d553f3005d3f82e00c"
     },
+    "/games/duckpark-io": {
+      "lastmod": "2026-11-27",
+      "sha256": "18f9be8b209ae8729ea68b8b5af49c7bc9645d0aeece6b685faf927226957c98"
+    },
     "/games/dune-surfer": {
       "lastmod": "2026-11-15",
       "sha256": "c798c2426444ab92014990952689189fc400cbc056676995e5cd6fe0329f1af9"
@@ -2444,6 +2676,10 @@
       "lastmod": "2026-11-20",
       "sha256": "1d50a02682aef043b40ac12d3580d1456bea6b5fb704916ff1c94716b8068604"
     },
+    "/games/ellie-christmas-makeup": {
+      "lastmod": "2026-11-27",
+      "sha256": "f4e44c2d53d507d4a37eb53dc3be679da60a5c1796e0272fad47a3d90100b91a"
+    },
     "/games/embercry": {
       "lastmod": "2026-11-20",
       "sha256": "9f6bdc3e27147937ab5a695926e5d3e7280c76bf453c0ce9db21794b22cd98ee"
@@ -2483,6 +2719,10 @@
     "/games/endless-siege": {
       "lastmod": "2026-11-15",
       "sha256": "0c2f308575a17d5c66db3782db57ee1c852a88d960b18228d2594d83cceeeca6"
+    },
+    "/games/epic-sword-battle-fight-in-arena": {
+      "lastmod": "2026-11-27",
+      "sha256": "e41472374db1ffc0664e781ff5d65366fa772e8da1b994a134a955a5325ca12a"
     },
     "/games/escape-car": {
       "lastmod": "2026-11-15",
@@ -2532,17 +2772,25 @@
       "lastmod": "2026-11-15",
       "sha256": "7ba412c215f24cbfb9d0fc7ab0064d03971d2b9074ff1545d31d861985fa3c24"
     },
+    "/games/evil-neighbor-2": {
+      "lastmod": "2026-11-27",
+      "sha256": "841e466ae3bca95f4ddc473887ecca2546e480147d62876ba4c868dacab07735"
+    },
     "/games/evil-santa": {
       "lastmod": "2026-11-15",
       "sha256": "109ce2074e3911b26ff3d09e167ed772186012e23bff928014d4437c4237c75c"
+    },
+    "/games/evolution-factor-1": {
+      "lastmod": "2026-11-27",
+      "sha256": "516f2cb195a40beab8a597997db5b5539479123f190790809211601d36d60549"
     },
     "/games/evolution-of-wukong": {
       "lastmod": "2026-11-15",
       "sha256": "430dffcdf1bf9a697f36fe1981a6627370b9e31ff12eabaab3b59e338f0cedd5"
     },
     "/games/evowarsio": {
-      "lastmod": "2026-11-20",
-      "sha256": "1ea4f186ea54eaf0cd4279128ec20e4214fe90f0a4ec85408d0cfc6c50360b68"
+      "lastmod": "2026-11-27",
+      "sha256": "8ec586468088c1a3ba98887ca9ff7c021a706e3ac63051f161f2f2f01a0014c3"
     },
     "/games/exhibit-of-sorrows": {
       "lastmod": "2026-11-15",
@@ -2579,6 +2827,10 @@
     "/games/fall-race-3d": {
       "lastmod": "2026-11-15",
       "sha256": "d60c2c72e9810551838afd7eb20dbf6d4a26badf1961084e3328ff021ec66895"
+    },
+    "/games/falling-art-ragdoll-simulator": {
+      "lastmod": "2026-11-27",
+      "sha256": "7b839d31387adb1a42d576158cd1e22cbd3bc7ee1bba1de3da48229185e69945"
     },
     "/games/falling-ball": {
       "lastmod": "2026-11-15",
@@ -2672,9 +2924,13 @@
       "lastmod": "2026-11-15",
       "sha256": "31be796587d9a2d32af53db887c31c72c06fee7d36f84290ae9cf1cfc5d9f0d9"
     },
+    "/games/feudal-wars": {
+      "lastmod": "2026-11-27",
+      "sha256": "4161de5aad7611bd00c099ba1fed77e13cd0605b586694057f22d7af982d655d"
+    },
     "/games/fight-arena-online": {
-      "lastmod": "2026-11-15",
-      "sha256": "9513b5851a1bc7b0f6980db2c69b308448a8ce25414b3258ac49c1ad9ab25484"
+      "lastmod": "2026-11-27",
+      "sha256": "4c078dc3cc291d3e665314695b232e627116a5a6b91b12d2e5ec17c0162a84bd"
     },
     "/games/fight-meow-army": {
       "lastmod": "2026-11-15",
@@ -2756,6 +3012,10 @@
       "lastmod": "2026-11-15",
       "sha256": "f35471a1b080fd38152eef40c08bf802a8a25c29cee610324d14e171696bf6f6"
     },
+    "/games/fire-truck-driving-school": {
+      "lastmod": "2026-11-27",
+      "sha256": "aad0ebd236e86150a31bcb7c0fccd90371db708f2f5d758962109df8ccc0bf21"
+    },
     "/games/fireboy-and-watergirl": {
       "lastmod": "2026-11-15",
       "sha256": "12592daa51c407a79bcef1cb35c2c5134a52413899da684a3187ec2f32becf90"
@@ -2779,6 +3039,10 @@
     "/games/fireboy-and-watergirl-6-fairy-tales": {
       "lastmod": "2026-11-15",
       "sha256": "63e78c05e850acda2255641ba988c8de8245eb0ea9fd4fe27ac236928d6c9f7f"
+    },
+    "/games/first-colony": {
+      "lastmod": "2026-11-27",
+      "sha256": "484be587a7e8c21a5cd5d67f46bb6ce87db312c8bca0827f67fe3ae8ce1fa84d"
     },
     "/games/first-snow": {
       "lastmod": "2026-11-15",
@@ -2917,8 +3181,8 @@
       "sha256": "95015b10b9e818e28c97ecdc11bf34ab2b9539b4aad5e2828929eceac716fbf8"
     },
     "/games/forcezio": {
-      "lastmod": "2026-11-15",
-      "sha256": "082a83d2411a490ea5d932f2f91a1af10280e5e3b7f782628e432d3eb3e6b4ae"
+      "lastmod": "2026-11-27",
+      "sha256": "890ed3010d00a5166310b6345c346ee4526c43e4b49d6e5199e408af49f318cf"
     },
     "/games/forg-fap": {
       "lastmod": "2026-11-15",
@@ -2960,6 +3224,10 @@
       "lastmod": "2026-11-15",
       "sha256": "0d867cd90e235de108ce2bb4f4f49cd84b8077f5e4334df6dfffd478f12c4c59"
     },
+    "/games/fr-pripyat": {
+      "lastmod": "2026-11-27",
+      "sha256": "3e3a2e05b65d2f8a99abc2f637342f2a7343fb0beae6ffbc43e112561a39e78e"
+    },
     "/games/fragen": {
       "lastmod": "2026-11-15",
       "sha256": "5c32fda1170c7516156af47f6fd26595e7ce8a4c57969817e5d25d389d5c45ac"
@@ -2971,6 +3239,22 @@
     "/games/free-kick-classic": {
       "lastmod": "2026-11-15",
       "sha256": "bdc4a9632263732facdcacc0808cad41b8145281cce06996a10a69f016e3e1ca"
+    },
+    "/games/free-rally": {
+      "lastmod": "2026-11-27",
+      "sha256": "3917520af912ae463d6bda2c7ddb587c525f2db2a6d9247a14a939fbfc5f6b0c"
+    },
+    "/games/free-rally-2": {
+      "lastmod": "2026-11-27",
+      "sha256": "a66eaa88ab36a7dc06b5513a16250c971cf9c6bcd83cd6ba774cb9e7bb1e3c8a"
+    },
+    "/games/free-rally-lost-angeles": {
+      "lastmod": "2026-11-27",
+      "sha256": "b4f94c5904840e7ec45b3eda0cf8f1622c50a539f1459a29d4af128d4260fec6"
+    },
+    "/games/free-rally-vice": {
+      "lastmod": "2026-11-27",
+      "sha256": "78a525aab896e6df8e01b2e697cdc5a8fd818e2bef3482bb41933ab1ce103ddd"
     },
     "/games/freecell-solitaire": {
       "lastmod": "2026-11-15",
@@ -3072,9 +3356,17 @@
       "lastmod": "2026-11-15",
       "sha256": "28e192748a747ebb7640c9b76cb672c4a06c0d9f8b7be14c606f3a33d74ad8d7"
     },
+    "/games/galaxy-control-3d-strategy": {
+      "lastmod": "2026-11-27",
+      "sha256": "48a4f328c61e4eede30a60831a05df12f20f879e838483eb182ae1530b8dc1af"
+    },
     "/games/galaxy-space-shooter": {
       "lastmod": "2026-11-15",
       "sha256": "5815714f1a46a8e14b71bc4d306c54af2d80e538385c526995c5c55e72986799"
+    },
+    "/games/gangster-crimes-online-6-mafia-city": {
+      "lastmod": "2026-11-27",
+      "sha256": "acedf214b1542aafc76f2ea92468ddaabcfa5ae4dc1ccfdfc6687a7aa4e5bae7"
     },
     "/games/gangsters": {
       "lastmod": "2026-11-15",
@@ -3172,6 +3464,10 @@
       "lastmod": "2026-11-15",
       "sha256": "b807327baf91d2fc6ce52ab4a4c1b0668b14ea822449cb59914692c743ec8d0b"
     },
+    "/games/get-1000": {
+      "lastmod": "2026-11-27",
+      "sha256": "60d62d8ac7ddad8faeb86d72a347b61378d13cb58d4e57b987852eca1e719c11"
+    },
     "/games/get-on-top": {
       "lastmod": "2026-11-15",
       "sha256": "a7d5178c112ccc913c47a428a4ffc40d5c640aa9d481f7410045c9c61f2726fc"
@@ -3196,6 +3492,10 @@
       "lastmod": "2026-11-20",
       "sha256": "119b012d3130b487f90ffbd9ee3e1b045a8d7fea423345399cdfa01d177500ff"
     },
+    "/games/girls-nail-salon-nail-games": {
+      "lastmod": "2026-11-27",
+      "sha256": "34f42228d38c30b6c5e851609eaf8dea74ea3038f6b928c0842aab420804ec23"
+    },
     "/games/gladiator-fights": {
       "lastmod": "2026-11-15",
       "sha256": "2d48a896416ec938f5e387380079adb044fe6002441dee6459828f74974e7c63"
@@ -3212,6 +3512,10 @@
       "lastmod": "2026-11-15",
       "sha256": "4f63b0fe7e1cdaa61a112b9cc55e21a93a95fa8e3cb0a91764366d54ff70b4a9"
     },
+    "/games/glove-power": {
+      "lastmod": "2026-11-27",
+      "sha256": "b7333e1b1d7f711fd21de001316eb1300a494f9f136e1ba8fa472bf7801ab678"
+    },
     "/games/glowit-two-players": {
       "lastmod": "2026-11-15",
       "sha256": "be66f32a52a9bf3d8f87b3c843884ba6756a7ea3948244e4db1d934146a1776f"
@@ -3220,13 +3524,21 @@
       "lastmod": "2026-11-20",
       "sha256": "54b5fd4a34e0aaa23db505fea286db87ec56f5cc999aa04d1465d4e20a879d04"
     },
+    "/games/goalkeeper-wiz": {
+      "lastmod": "2026-11-27",
+      "sha256": "c76778d199f0214c602294fd400e24df76a758136804326deaa387a23d6c25c0"
+    },
     "/games/gobattleio": {
-      "lastmod": "2026-11-15",
-      "sha256": "92b61ddb278d222ab3ee311a14a68747299b1274728353243dde92348d971314"
+      "lastmod": "2026-11-27",
+      "sha256": "1dc2598ed78231cbbb7ad346d4399aa2bdcb1135069bfd49e0e8fe155fcabb47"
     },
     "/games/god-simulator": {
       "lastmod": "2026-11-15",
       "sha256": "e3f3b01c43e47fb6afa0b0d18d796b3cfbec44e5ae716e13f22c1e321ccfed8f"
+    },
+    "/games/goddess-connect": {
+      "lastmod": "2026-11-27",
+      "sha256": "2418b3ef663566f3fad4b3f9de1f3cc269bfac7b42cca5346ac8045117c53225"
     },
     "/games/godzilla-daikaiju-battle-royale": {
       "lastmod": "2026-11-15",
@@ -3261,8 +3573,12 @@
       "sha256": "2184e41a36d1e7c6a70dba1d86fd15c838d236eb77f1237580d8d3e868cb5ad0"
     },
     "/games/goober-dash": {
-      "lastmod": "2026-11-15",
-      "sha256": "b88d2bca42eacff3d38d3863648a57db03d36fae649c1283f7fd9bac1b752d2a"
+      "lastmod": "2026-11-27",
+      "sha256": "e54961a30440b99a0a7d4dfa4b8ce2370d80e4e08ad6263a5bb614d294ecaf2e"
+    },
+    "/games/good-doggo": {
+      "lastmod": "2026-11-27",
+      "sha256": "52d98069bb99b525e8e4f2b57c5bc3cb043a2598cc207c7f3be38233d111b81b"
     },
     "/games/goods-master": {
       "lastmod": "2026-11-15",
@@ -3312,6 +3628,10 @@
       "lastmod": "2026-11-15",
       "sha256": "4a41a2b6fe2555175be00661329dbcc94c4628cacba2ee026f3a096105487007"
     },
+    "/games/gt-cars-mega-ramps": {
+      "lastmod": "2026-11-27",
+      "sha256": "28d9734e3595e40bcd543c52d3c17f2e0887afa87509e0cf9e27865e7960aec6"
+    },
     "/games/gta-simulator": {
       "lastmod": "2026-11-15",
       "sha256": "bbaa36f0b153ffc150fd19ed43c566b40f47070518732750d00a374ec7686156"
@@ -3337,8 +3657,8 @@
       "sha256": "3aa8506a529f5844d843659b520420c81d4668e01ce4b5e83c12d337a56902c5"
     },
     "/games/gulper-io": {
-      "lastmod": "2026-11-15",
-      "sha256": "95a7bf18d0b235246da4ba343d7b80c6463012c0f4ff26a278d6e5e86d3ccefd"
+      "lastmod": "2026-11-27",
+      "sha256": "112fe295ab04a04351ccfdb46c3965d453f44fbb6344c82f58467da3f976a0af"
     },
     "/games/gummy-blocks": {
       "lastmod": "2026-11-15",
@@ -3359,6 +3679,10 @@
     "/games/gun2048": {
       "lastmod": "2026-11-15",
       "sha256": "9348432c059637039f80ce15e607f6ff79191e090096e6d1eaaa42ac78c31da3"
+    },
+    "/games/gunblood": {
+      "lastmod": "2026-11-27",
+      "sha256": "b4e3333391f45153c2580337d0e4ad80087cf4ece40692b031b03eab9e2221d2"
     },
     "/games/guns-up": {
       "lastmod": "2026-11-15",
@@ -3464,6 +3788,10 @@
       "lastmod": "2026-11-15",
       "sha256": "3d24dfc603e74060c24195b9d423571e6f1f9a609c61dd9e88c3b3487cf6d305"
     },
+    "/games/haunted-school-2-horror-game": {
+      "lastmod": "2026-11-27",
+      "sha256": "9baccc213b9fd5c2a3c5a0baa127d00fd4d2268ab78bb9df85a1d055ab8a807b"
+    },
     "/games/haunted-school-horror-game": {
       "lastmod": "2026-11-15",
       "sha256": "8e620935ff79b23763097c9767a8a9268ab63514b8b9898f8e3cd1cce5d8592c"
@@ -3537,8 +3865,8 @@
       "sha256": "69bb88141064da26e605d09ea5aa948103e354ef746682bde842334c44aa9de1"
     },
     "/games/hexanaut-io": {
-      "lastmod": "2026-11-15",
-      "sha256": "a45cb60d32049c50c7b479bf8134deaac8dc18e6d45462c244fcfa24d0c51c08"
+      "lastmod": "2026-11-27",
+      "sha256": "201f803f70495cf527572e3c5c58a8d9339bae925b911e1de15c3de0764ef4aa"
     },
     "/games/hidden-hero": {
       "lastmod": "2026-11-15",
@@ -3563,6 +3891,10 @@
     "/games/highway-cars": {
       "lastmod": "2026-11-15",
       "sha256": "1da08bbf0f9c14fc2f12bb818d57b29f1eac02ecb4ea16f448f4a3bc4948a0c6"
+    },
+    "/games/highway-racer": {
+      "lastmod": "2026-11-27",
+      "sha256": "5c14be2c529344cc20d9742e6fd674b8074fd7b61acd83aebbf4fb32c194588d"
     },
     "/games/highway-racer-2": {
       "lastmod": "2026-11-15",
@@ -3624,6 +3956,10 @@
       "lastmod": "2026-11-15",
       "sha256": "da7f11979239e4eb73319437dd1a3e6d6f4cfb18b80be28fbcaf23abcbe44946"
     },
+    "/games/home-design-decorate-house": {
+      "lastmod": "2026-11-27",
+      "sha256": "f7972fa9609e742d85ebba3a970e2564af24501ab4c738a6091c009888accadf"
+    },
     "/games/home-flip": {
       "lastmod": "2026-11-20",
       "sha256": "6a6c438869601cf18f54529e3f15276fc51986f77624e9f51086e8a01f7095cd"
@@ -3668,6 +4004,10 @@
       "lastmod": "2026-11-15",
       "sha256": "da353f2a73e187192cfd3f51665506d2e59559129d18f81dd75888ee7ca6caeb"
     },
+    "/games/horror-tale-3-the-witch": {
+      "lastmod": "2026-11-27",
+      "sha256": "4da717f989814dc749e3e57c38a443eacff39ec08723b3d1a1772258e705bd9d"
+    },
     "/games/horror-tale-kidnapper": {
       "lastmod": "2026-11-15",
       "sha256": "b10bb7ca1f342031d5447b9bfec4f65d082736c52baa34a4895dd61440f6888d"
@@ -3687,6 +4027,10 @@
     "/games/hospital-hustle": {
       "lastmod": "2026-11-20",
       "sha256": "61781ea59ee254cc68f682ac73203df604aee3e689008631795d6b0886e44c45"
+    },
+    "/games/hot-lava-floor": {
+      "lastmod": "2026-11-27",
+      "sha256": "a6bdabd0bd3d0782aea52d8d360460d012f0d08a7fb0ed0a9a79fe519aae8d3f"
     },
     "/games/hot-spring-house": {
       "lastmod": "2026-11-15",
@@ -3732,6 +4076,10 @@
       "lastmod": "2026-11-15",
       "sha256": "725c4f14324073e5464c7b87c34f7246cb0d8404b55d62dbbb535563ff1ada29"
     },
+    "/games/i-dont-even-know": {
+      "lastmod": "2026-11-27",
+      "sha256": "2def120a5e134a1040ae9726992f264b5508d95989e68c867306c5666caac4ec"
+    },
     "/games/i-will-find-you": {
       "lastmod": "2026-11-15",
       "sha256": "5579bf4ecde11062442d66d8d5956bff0bca1ad3c89e2f967ab68815ad3c039a"
@@ -3739,6 +4087,10 @@
     "/games/iam-killer": {
       "lastmod": "2026-11-15",
       "sha256": "f72508ae909ebf48898a22ec66962c508108662ff837f4ee96b91c400d04a3f0"
+    },
+    "/games/idle-airline-tycoon": {
+      "lastmod": "2026-11-27",
+      "sha256": "990f1195145ff6872ef267a4c5c58ec352ebba9c74f5e61f6e46e9f0ff80b72b"
     },
     "/games/idle-bbq-journey": {
       "lastmod": "2026-11-15",
@@ -3751,6 +4103,10 @@
     "/games/idle-breakout": {
       "lastmod": "2026-11-15",
       "sha256": "cd149c68971b1e3be80d8044ee963166c8ca82c9e78a2c5cf4bfef1898fdd1f1"
+    },
+    "/games/idle-cinema-tycoon": {
+      "lastmod": "2026-11-27",
+      "sha256": "16224d7b2d98b4641fee7080cfa9ee5d570114e690fb75c47d27a1ae38b0335d"
     },
     "/games/idle-coffee-business": {
       "lastmod": "2026-11-15",
@@ -3776,13 +4132,25 @@
       "lastmod": "2026-11-15",
       "sha256": "5f7fa8fe92d6ff9cabdf3715cd67320d692732f665edbe8fcbd1d74b5576d128"
     },
+    "/games/idle-mine-remix": {
+      "lastmod": "2026-11-27",
+      "sha256": "e91bac7b48ca292f3152c2994fc6badab78fc8a595dda0d735fe409794c9a263"
+    },
     "/games/idle-mining-empire": {
       "lastmod": "2026-11-15",
       "sha256": "db2f223764cb1f2e27d4099f6b62331140d104998bb39a5604272e4c07de90b5"
     },
+    "/games/idle-molecules": {
+      "lastmod": "2026-11-27",
+      "sha256": "96d6712f6e3a94a9e398a3ccb429d224250de2250c2d25a71a3b4a67db6a133f"
+    },
     "/games/idle-pet-business": {
       "lastmod": "2026-11-15",
       "sha256": "369fd5df97e6df01c3690c058d3f9accc7579ee56dd08c0a506467c5802a90f5"
+    },
+    "/games/idle-planet-gym-tycoon": {
+      "lastmod": "2026-11-27",
+      "sha256": "3b26157e3535dec586adb72711d2f06caf833082057ff6b6b3c53a76120d47ee"
     },
     "/games/idle-prison-life": {
       "lastmod": "2026-11-15",
@@ -3847,6 +4215,10 @@
     "/games/in-treatment": {
       "lastmod": "2026-11-15",
       "sha256": "0a7b7402320e26621ce91cc4a5ee32bc26927353ca3081c9d49017840723bffa"
+    },
+    "/games/inca-cubes-2048": {
+      "lastmod": "2026-11-27",
+      "sha256": "7da72b760ca284dc2a4aa9cd96d5180e9e416ce86004f919559c29ea0ff50c15"
     },
     "/games/incremental-epic-hero-2": {
       "lastmod": "2026-11-20",
@@ -3932,6 +4304,10 @@
       "lastmod": "2026-11-15",
       "sha256": "ce05f36eba9e9bc1e2e72a21522d7f30fb966b4bfa6863f318b19252733fa517"
     },
+    "/games/jet-boat-racing": {
+      "lastmod": "2026-11-27",
+      "sha256": "621a5954d577a099100cfc647c326b90ba1566e17a24b68dca90dff71f61594c"
+    },
     "/games/jet-rush": {
       "lastmod": "2026-11-15",
       "sha256": "2fceafbfb1e1f7c2476dc11be3fae4224ea93e0d2f5a42372cb321c6e1a8877b"
@@ -3947,6 +4323,10 @@
     "/games/jigsort-puzzles": {
       "lastmod": "2026-11-15",
       "sha256": "65b3a62392a6281c61e5777fdde4df198c76d260581c44840e3b00bc910cd932"
+    },
+    "/games/johnny-n-tommy-prank-masters": {
+      "lastmod": "2026-11-27",
+      "sha256": "ed2ee2ac3c4a59fce1466fd3ae4fe7475c0dc9e658bdaa33785d79d5afeea9d5"
     },
     "/games/joker-vertical": {
       "lastmod": "2026-11-15",
@@ -4040,6 +4420,10 @@
       "lastmod": "2026-11-15",
       "sha256": "7aa119fecc7cd52e427e55ef2c4baede49904f5c74ccbdba302b494003d078f6"
     },
+    "/games/kingdom-solitaire": {
+      "lastmod": "2026-11-27",
+      "sha256": "3bbc2608d6207e921ca72d80ec9087ccf83006bddf06ea7d57e5e8cc9cdc4e47"
+    },
     "/games/kingdom-warriors": {
       "lastmod": "2026-11-15",
       "sha256": "ee82614024b1bb721980963cde46b358316da2328ac1b5b1b126b5f07228e6ea"
@@ -4047,6 +4431,10 @@
     "/games/kings-and-queens-solitaire-tripeaks": {
       "lastmod": "2026-11-15",
       "sha256": "99fad676ff29e23b79c5b67e72798e3f1e115aee04b9cf27ccb2fb8e836374c1"
+    },
+    "/games/kings-clash": {
+      "lastmod": "2026-11-27",
+      "sha256": "b53d6d0ddc67f19e494bf1435e5d2f60902296ba248b9314eea586df2925ac80"
     },
     "/games/kiomet-com": {
       "lastmod": "2026-11-15",
@@ -4092,13 +4480,25 @@
       "lastmod": "2026-11-15",
       "sha256": "e96543542b5d3e7a0767f6c349f5f00e24657b057159e7417772cbe60d211abd"
     },
+    "/games/krampus": {
+      "lastmod": "2026-11-27",
+      "sha256": "515a2d458ed922cf06671ddfa4bfd47bbaf87cbb1c289916cfab5b21dce3188b"
+    },
     "/games/krewio": {
       "lastmod": "2026-11-20",
       "sha256": "277e4956846d56e2d8a4454dc32fddb01569ce37c97f23012511eb93623efdf3"
     },
+    "/games/kuzbass-horror": {
+      "lastmod": "2026-11-27",
+      "sha256": "cba5cd5e70e4ea61c5c73b3484e611a53b590f761e7509a933b2f4b6ba927876"
+    },
     "/games/labubu-merge": {
       "lastmod": "2026-11-15",
       "sha256": "abcc2cc8559a90541d694a27d84074ac88ed48f239271397ba2e190863245af3"
+    },
+    "/games/last-play-ragdoll-sandbox-kqb": {
+      "lastmod": "2026-11-27",
+      "sha256": "8fa39256a2458fe0971ff53e22c44abdcc1df53b9d001b41a788cc60441ef06d"
     },
     "/games/layers-roll": {
       "lastmod": "2026-11-15",
@@ -4176,9 +4576,17 @@
       "lastmod": "2026-11-15",
       "sha256": "9daa777e347a7b289df0d38c557a6fc5dc1d96ad00e30462c4da463b8c05d7a9"
     },
+    "/games/load-up-and-kill": {
+      "lastmod": "2026-11-27",
+      "sha256": "2f7bc67d3998804cb30aa0211e7d4a4cd51fdd538b8876358fc7649bf57d7092"
+    },
     "/games/loco-golf": {
       "lastmod": "2026-11-15",
       "sha256": "d2b5fa2b428e750bf5483e737d95e1932cda824de967cf009e67d8dbd97b20b1"
+    },
+    "/games/lofi-room": {
+      "lastmod": "2026-11-27",
+      "sha256": "e6acad6066cacf6ecbe89eeab4d4f9035c7e86c4bbfa748e33e2caf5e17af2ef"
     },
     "/games/logistics-inc": {
       "lastmod": "2026-11-15",
@@ -4209,8 +4617,8 @@
       "sha256": "07c860fab9110a5aebfc6bf4a504877888ae9e5b0ee102b738ec363a86a6c747"
     },
     "/games/love-tester": {
-      "lastmod": "2026-11-15",
-      "sha256": "d029614bfd19e2cd129c9fde12648db747f80e194ac9c54deb16b23472c2c7b5"
+      "lastmod": "2026-11-27",
+      "sha256": "2c9f734f2db30b37b47b7c3d10a3cce6b7b05aed6dd08129e31ada390ce9acb6"
     },
     "/games/love-tester-story": {
       "lastmod": "2026-11-15",
@@ -4244,6 +4652,10 @@
       "lastmod": "2026-11-15",
       "sha256": "58f9e7a5137cfd384f62078365b4240ab74139840a5b3cac9246847f3924b2e3"
     },
+    "/games/lurkers-io": {
+      "lastmod": "2026-11-27",
+      "sha256": "2bfc5bfb274289f1c4785c6e66716c83a47b78a7a1f1bf860e90dcc688985307"
+    },
     "/games/mad-doctor": {
       "lastmod": "2026-11-15",
       "sha256": "acb32981ff822d964b7224d96155305643e826b779f4c2e386d684c0b7bc7d39"
@@ -4263,6 +4675,14 @@
     "/games/madness-car-destroy": {
       "lastmod": "2026-11-15",
       "sha256": "604756a15410cb50f90aef74bc0bb9b6a1c090bdef122af8246fb1723e8bf057"
+    },
+    "/games/madness-deathwish": {
+      "lastmod": "2026-11-27",
+      "sha256": "30b76fa95a17a9b5fe31ee4dba21c640872186e1983265a87927ea5a1d4570a8"
+    },
+    "/games/madness-project-nexus": {
+      "lastmod": "2026-11-27",
+      "sha256": "61af7d6781ffa23cc6b7cf80d0e8d2bfb1a316ea9b0afa1877c3041738eb60a7"
     },
     "/games/mafia-billiard-tricks": {
       "lastmod": "2026-11-15",
@@ -4448,6 +4868,10 @@
       "lastmod": "2026-11-15",
       "sha256": "6a5bb8714103470e64532361531ba73fb2c6286efc86f3a535aadcf6f0871149"
     },
+    "/games/math-push": {
+      "lastmod": "2026-11-27",
+      "sha256": "8813ad17f677aed9de87619399c0ed0a95b7f5174d1764c9db0dcfc1a97ba71d"
+    },
     "/games/mathematical-crossword": {
       "lastmod": "2026-11-15",
       "sha256": "0ed1219ffbf7d64f2b17abb4eb7100fd78da5b645d69526afe82c5f8f2df6189"
@@ -4455,6 +4879,10 @@
     "/games/maze-3d": {
       "lastmod": "2026-11-15",
       "sha256": "a0e8ed4d24d92567f80b8b1ed6f6b34e9b662d098ff6043f702faffa56c24141"
+    },
+    "/games/mazean-com": {
+      "lastmod": "2026-11-27",
+      "sha256": "d79413202cbb10314138c312ef16fb042504d4629e2f86c38e72c3a1c4e7475c"
     },
     "/games/mech-shooter": {
       "lastmod": "2026-11-15",
@@ -4472,6 +4900,10 @@
       "lastmod": "2026-11-15",
       "sha256": "70c82a8072a8ab3c1e0207d8eed9414438943602bf179c09b75b928af4ea7d3f"
     },
+    "/games/mega-parkour-obby-escape-run": {
+      "lastmod": "2026-11-27",
+      "sha256": "1cf0e3f11c8f7ec103a349a6ad014978f85ea33ef37f04ccc26a22b64f67eb34"
+    },
     "/games/memebattle-what-s-that-meme": {
       "lastmod": "2026-11-15",
       "sha256": "9ff608ea0dd16c6cc50871f06dd8533a168aff7e6abf69267ea0ff17019c6e1e"
@@ -4487,6 +4919,14 @@
     "/games/merge-ball": {
       "lastmod": "2026-11-15",
       "sha256": "b819222ae011fcd88cb9992ab58a865ccceaf78b1ced694626aa3dd1e29129c8"
+    },
+    "/games/merge-block-2048": {
+      "lastmod": "2026-11-27",
+      "sha256": "aa7d73201e27d47e89046e0d2937c23a731f195734f31e36976219a061da57d4"
+    },
+    "/games/merge-blocks-3d": {
+      "lastmod": "2026-11-27",
+      "sha256": "f3bd98d0123c103a71a1861f7e3c837ef8224ac224c1656d3ce0a75a8b7cde1b"
     },
     "/games/merge-body-builder": {
       "lastmod": "2026-11-15",
@@ -4596,6 +5036,10 @@
       "lastmod": "2026-11-15",
       "sha256": "b300f1b73f3b5d5757aa89dae5acdce12724f469e6cce5b9474b0706ba61cb86"
     },
+    "/games/mine-blocks": {
+      "lastmod": "2026-11-27",
+      "sha256": "9bcaa83630e77f18cab6dd52268cdb84f9882e3697b0c67059a4864997d1c492"
+    },
     "/games/mine-clone": {
       "lastmod": "2026-11-15",
       "sha256": "1207b6647404b88d62b69eae119060ae88bdff5a1ecacde00247cb0643d7600f"
@@ -4649,8 +5093,8 @@
       "sha256": "059a7c46dfd055f541002e7d4f0c8d9ad8c81300507a10dc171fa5441d095d1a"
     },
     "/games/miniblox-io": {
-      "lastmod": "2026-11-15",
-      "sha256": "cc60bf3d315dbf76d364e33ae647defe1c84a7563b0857835596ff651a174c24"
+      "lastmod": "2026-11-27",
+      "sha256": "d8a21e11891729908dcf47c5b6968255c3e45e42dfbb4ca3117928052c3d9a6f"
     },
     "/games/minimine": {
       "lastmod": "2026-11-15",
@@ -4683,6 +5127,10 @@
     "/games/mix-master": {
       "lastmod": "2026-11-15",
       "sha256": "7668653c4bf383b065996b93eda85ff7b7135e1f7cee3c151a5f51fe54201f0c"
+    },
+    "/games/mk48-io": {
+      "lastmod": "2026-11-27",
+      "sha256": "e92b8fd708935d118f385918884feaf6cc968191dd0a61191c4fa8a359a7f690"
     },
     "/games/mob-city": {
       "lastmod": "2026-11-15",
@@ -4720,6 +5168,10 @@
       "lastmod": "2026-11-15",
       "sha256": "5a954d71125971e740b9297fd0129ca1029cc8708f302d1de22c96755fcaa782"
     },
+    "/games/monster-box-bae": {
+      "lastmod": "2026-11-27",
+      "sha256": "a3213b700b366ff3731570945faf558074cb6a318740375edf5a1e9035caa597"
+    },
     "/games/monster-builder": {
       "lastmod": "2026-11-15",
       "sha256": "f4caeb760ee94137555f2a47114fbc9dd8e51216d2935efde59102cedc70a4c8"
@@ -4727,6 +5179,10 @@
     "/games/monster-cars-ultimate-simulator": {
       "lastmod": "2026-11-15",
       "sha256": "47080fdcef1878ad67bcd9103b888a173ce1e647e24d83cc6c4aacc93ee6721b"
+    },
+    "/games/monster-christmas-terror": {
+      "lastmod": "2026-11-27",
+      "sha256": "103626dcab6cd7e2658960d05fee8d34ec367edff939c56c774504442a77061e"
     },
     "/games/monster-clash": {
       "lastmod": "2026-11-15",
@@ -4751,6 +5207,10 @@
     "/games/monster-makeup-3d": {
       "lastmod": "2026-11-20",
       "sha256": "b3602d435c50576212a0e98a4f1d2820bf4bd2e6902e729b420b8ffa22be3b42"
+    },
+    "/games/monster-mash-pet-trainer": {
+      "lastmod": "2026-11-27",
+      "sha256": "68d1c994d9672fe5681c5686e07b969f49b9ba22d08a35fd1f41acd19195703a"
     },
     "/games/monster-puzzle": {
       "lastmod": "2026-11-15",
@@ -4785,8 +5245,8 @@
       "sha256": "10e639774c79277a10d31cc01794d38993c823d30be84fd85ebc9fc65487a031"
     },
     "/games/mope-io": {
-      "lastmod": "2026-11-15",
-      "sha256": "8873a1ca5627b615b2dca9f0c86b801e033acd00b9fa79febf9b9901c19f14b1"
+      "lastmod": "2026-11-27",
+      "sha256": "3bb1841ff6f436b152d9bcab71eaaa748fe7e56b9368cc2ea1f390d8cce2e168"
     },
     "/games/mopeio": {
       "lastmod": "2026-11-20",
@@ -4799,6 +5259,10 @@
     "/games/moto-maniac": {
       "lastmod": "2026-11-20",
       "sha256": "374ffbf9d3df5f2cf96e13034f968b235fd0186b61dbad2dfb8e8ee71530cac3"
+    },
+    "/games/moto-maniac-2": {
+      "lastmod": "2026-11-27",
+      "sha256": "f0a77a38604751e0d2d8f5d39a2a2d9024aa80a6583982f63ece29adac6ed8ab"
     },
     "/games/moto-road-rash-3d": {
       "lastmod": "2026-11-15",
@@ -4956,6 +5420,10 @@
       "lastmod": "2026-11-15",
       "sha256": "994793b6ea40d521aaea431bfe9af7684b3bd02fd7384ed2b4c77744fbad079e"
     },
+    "/games/netquel-com": {
+      "lastmod": "2026-11-27",
+      "sha256": "8c2ad9ed4a28d017825a52440fd13b8f522cf1d8ea47bb8ac6947a7dd5b69700"
+    },
     "/games/new-year-makeup-trends": {
       "lastmod": "2026-11-20",
       "sha256": "ecf0070672413f9e65efd7b1cda04397842ea520c165c9320137d3fcc9a9536a"
@@ -4988,6 +5456,10 @@
       "lastmod": "2026-11-15",
       "sha256": "11a3eb9248da2d1dd130497643bd197f1e345965bf05db15fa2cd40556f3d872"
     },
+    "/games/ninja-parkour-multiplayer": {
+      "lastmod": "2026-11-27",
+      "sha256": "2a00855be6f028c91088427d0fb0e1d3f47e56aed0ca16ea809f2be209a0c8d0"
+    },
     "/games/ninja-sword": {
       "lastmod": "2026-11-15",
       "sha256": "05a0d75e8f4e952ce69befc5f71b098d94334b3ef379969e03265f695ba652d0"
@@ -4995,6 +5467,10 @@
     "/games/ninja-wall-walking": {
       "lastmod": "2026-11-15",
       "sha256": "2527532fbcbc99f0aabf7837844fe5e8b5003c45b0dbcbd54252b4d8b9e9ed4c"
+    },
+    "/games/no-pain-no-gain-ragdoll-sandbox": {
+      "lastmod": "2026-11-27",
+      "sha256": "7e598e6aa785419fed7dd09a9b6d5e16559e6348d0f797da8005d0d410ba0244"
     },
     "/games/non-stop-ball": {
       "lastmod": "2026-11-15",
@@ -5007,6 +5483,22 @@
     "/games/noob-miner-2-escape-form-prison": {
       "lastmod": "2026-11-20",
       "sha256": "f8c7c733843c2bcc1bd89b0bcbccd67d3b9cbabd3c042244df5ed641406f072f"
+    },
+    "/games/noob-miner-escape-from-prison": {
+      "lastmod": "2026-11-27",
+      "sha256": "52d3215e8a6766a5300faa8ad76a15d6dda1ba29fa69c5d7bf2c447cd4c7d03f"
+    },
+    "/games/noob-snake-2048": {
+      "lastmod": "2026-11-27",
+      "sha256": "1cc6095df26d6fb82df39b351dad2ba3bcc7a5ba6bc2df8425b712c26a3486b1"
+    },
+    "/games/noob-trolls-pro": {
+      "lastmod": "2026-11-27",
+      "sha256": "fa1db65a5cb5c5cd710d50a9d32f3b396e87edc440d59358bba05248b5c980a5"
+    },
+    "/games/noob-zombie-prison-escape": {
+      "lastmod": "2026-11-27",
+      "sha256": "dc7d44f7b8f54b989aee6942380090e3e28d56167a8d633a748db58960cdb0b2"
     },
     "/games/noobwars": {
       "lastmod": "2026-11-15",
@@ -5023,6 +5515,10 @@
     "/games/nuclear-day": {
       "lastmod": "2026-11-15",
       "sha256": "e2117a1df4ae57605f02b18e0bf4516e2ae3ffa49eb4dbd188dfac995bd749ae"
+    },
+    "/games/nullify": {
+      "lastmod": "2026-11-27",
+      "sha256": "32ad20c57a8f0111b118cb5233f0fbf9840de4f899cc663b8d7958b8b43c64a5"
     },
     "/games/num-puz": {
       "lastmod": "2026-11-15",
@@ -5044,6 +5540,14 @@
       "lastmod": "2026-11-15",
       "sha256": "c388ceb63ecea307183ecd72b0c35136883b9e971c84bfce9cb26ca599ea3893"
     },
+    "/games/number-race": {
+      "lastmod": "2026-11-27",
+      "sha256": "fea22209fd1ef83204ebd88eac69a2167feea99e9c078c8cb67bfa8776c850c3"
+    },
+    "/games/number-shoot": {
+      "lastmod": "2026-11-27",
+      "sha256": "b33b1f303a0b3f87cfe6d1ac91be0994cf0980e8cc409c369474be10f3fac2e1"
+    },
     "/games/numbers-arena": {
       "lastmod": "2026-11-20",
       "sha256": "baf4e597e303db7748e63e15cb1404a051b428f532b6c766a4469805d80d80a4"
@@ -5055,6 +5559,10 @@
     "/games/nuts-puzzle-sort-by-color": {
       "lastmod": "2026-11-20",
       "sha256": "d1c7ec920c10afe6aded32bd73fa51b87d93cbe281fd6eebd571ab013cf04a9a"
+    },
+    "/games/obby-1-to-spaceflight-altitude": {
+      "lastmod": "2026-11-27",
+      "sha256": "c6f1260216625956841b4cc20bf4d06a78762df9a12a24676b1ff058a0f2cdaa"
     },
     "/games/obby-bike-trials": {
       "lastmod": "2026-11-15",
@@ -5115,6 +5623,10 @@
     "/games/offroad-rally": {
       "lastmod": "2026-11-15",
       "sha256": "edc54d4a409d0f36a0ef2f98dac64b31a1370de3760af2db2410318d3eb0444e"
+    },
+    "/games/oil-mining-3d-petrol-factory": {
+      "lastmod": "2026-11-27",
+      "sha256": "66123cc88b7908d9d3a7a0152ea6a6bb39d0b06ae9bdb36071587adff40cc79b"
     },
     "/games/om-nom-connect-classic": {
       "lastmod": "2026-11-15",
@@ -5269,8 +5781,8 @@
       "sha256": "136de2312b4fdf5fc82cb3c73bf30b2b8793f75bb5123a438fb55cab95aff932"
     },
     "/games/paper-io-2": {
-      "lastmod": "2026-11-15",
-      "sha256": "262d9128b4df9348da36469c826619c09a623c30133498cf718d828a77799b95"
+      "lastmod": "2026-11-27",
+      "sha256": "92cd5c64a932ad8d2366e51518eba970930a2c15bf6fa5f30bda7a5adbd5af13"
     },
     "/games/paper-minecraft": {
       "lastmod": "2026-11-15",
@@ -5312,9 +5824,21 @@
       "lastmod": "2026-11-15",
       "sha256": "89f0e00587db72c0f280904f480f99ac66ac756d45502b28d96356701932a923"
     },
+    "/games/penalty-rivals": {
+      "lastmod": "2026-11-27",
+      "sha256": "6d509d01e590f7796d6f42d357296740000e048fcdc8e6379b47d4f6bd073ab1"
+    },
+    "/games/penalty-shooters": {
+      "lastmod": "2026-11-27",
+      "sha256": "4276789272fac1db16a27bd0dbdc7011ea28acfe5c393fbbc61d0b8707aab668"
+    },
     "/games/penalty-shooters-2": {
       "lastmod": "2026-11-15",
       "sha256": "ef0d4ce6971e8d9be1e1397f4405252847e9c1bad0f4b37055da3bc0623437b6"
+    },
+    "/games/penalty-shooters-3": {
+      "lastmod": "2026-11-27",
+      "sha256": "d01e350dc3f81ba2d2f6ef1a1ba5d8543fcaa2162534c277f335cfa606b07523"
     },
     "/games/penalty-shootout-multi-league": {
       "lastmod": "2026-11-15",
@@ -5332,6 +5856,10 @@
       "lastmod": "2026-11-15",
       "sha256": "3b6425b56a8ca059f70bca6fff6ddcebdfae5d7eb92a8e87ce04a68738ee7bc1"
     },
+    "/games/pet-healer-vet-hospital": {
+      "lastmod": "2026-11-27",
+      "sha256": "fdf8477718b87952e4309591f2832796cb567ec37bf1ac8b6af07747961b2fbc"
+    },
     "/games/pet-home-hospital": {
       "lastmod": "2026-11-15",
       "sha256": "c13a7484731046f7af4d351d440fc552528404e2886cbd37cb122b28400d93d3"
@@ -5343,6 +5871,10 @@
     "/games/pet-salon": {
       "lastmod": "2026-11-15",
       "sha256": "f842504b9052f78f69a6b46a4b3e40c31962f439144fb0e47878492e0055cf89"
+    },
+    "/games/pet-trainer-duel": {
+      "lastmod": "2026-11-27",
+      "sha256": "2aa1856bee21fb9fc7c99ecc50b9ab5652b579c374a7d12dc291da5d64df9bac"
     },
     "/games/pets-conqueror": {
       "lastmod": "2026-11-15",
@@ -5396,6 +5928,10 @@
       "lastmod": "2026-11-15",
       "sha256": "2ec8cc7756937503ed8bdb16f66457f0a10bc8dd06acaf238ad344fc53242c56"
     },
+    "/games/pixel-apocalypse-infection-begin": {
+      "lastmod": "2026-11-27",
+      "sha256": "c058e035eb0555dba23c4aea7bb463901433a3b8a1263bd12c51b6c744d58f3b"
+    },
     "/games/pixel-battle-royale": {
       "lastmod": "2026-11-15",
       "sha256": "f296e577e699502bef6419881991d7e30ac23ecda7bc27e3aa7c5654d7172796"
@@ -5419,6 +5955,10 @@
     "/games/pixel-match": {
       "lastmod": "2026-11-15",
       "sha256": "8b969ecfbe25fa41ad5bb73d4aa76e95860025f6349dcd5f5744daf946dce399"
+    },
+    "/games/pixel-on-titan-aot": {
+      "lastmod": "2026-11-27",
+      "sha256": "f64736b9c9e4c5840e8c5b943b7e3a257c8e16698f615927c6721883e967d8ef"
     },
     "/games/pixel-path": {
       "lastmod": "2026-11-15",
@@ -5456,6 +5996,10 @@
       "lastmod": "2026-11-15",
       "sha256": "18bebc839fab0a3f8bae87263c17ec2da07ce4fea63530cf04cb64511181bbdc"
     },
+    "/games/plane-crash-ragdoll-simulator": {
+      "lastmod": "2026-11-27",
+      "sha256": "b7e53535c8efd29f876855e879b7c4e9cb19649a528f41cfcf3a820c5ddd2584"
+    },
     "/games/planet-clicker": {
       "lastmod": "2026-11-15",
       "sha256": "cc2981d0bdc5792583cb54b91ad0b1c51f4f818b9b875cd336e7acde3c9edefd"
@@ -5463,6 +6007,10 @@
     "/games/planet-clicker-2": {
       "lastmod": "2026-11-15",
       "sha256": "57aa2d47abcdaaaf47b0fc2d05d07b16e848194ffb256b96473aaf463fc2b1a2"
+    },
+    "/games/planet-evolution-idle-clicker": {
+      "lastmod": "2026-11-27",
+      "sha256": "321df707faa2fc51f1162b2bc0ec6fe462e4bade9d879dedd51172b9d99f5549"
     },
     "/games/planet-life-idle": {
       "lastmod": "2026-11-15",
@@ -5483,6 +6031,10 @@
     "/games/playground": {
       "lastmod": "2026-11-20",
       "sha256": "2277dbfc207f249d01e065d3a580049533de49830cdae5890e8b785ae56c8b2e"
+    },
+    "/games/plumber": {
+      "lastmod": "2026-11-27",
+      "sha256": "01310b75fff621146219991678799d2ed6406cfa2f864745f2f904549e2bc72c"
     },
     "/games/pocket-drift": {
       "lastmod": "2026-11-15",
@@ -5576,6 +6128,14 @@
       "lastmod": "2026-11-15",
       "sha256": "21d7197af41148fc1e0ecb3ea0561c46d586e915dde2b4ef5de1607a459f229e"
     },
+    "/games/pottery-master": {
+      "lastmod": "2026-11-27",
+      "sha256": "c2cd69e6c2946699f854a4b4b44b3965a07d160e3ae1ad0c8accc93d8fb9e66d"
+    },
+    "/games/pouring-puzzle": {
+      "lastmod": "2026-11-27",
+      "sha256": "619319a518b60dfe419f17836e83be76423695b331f3d831529e1247a079d8ca"
+    },
     "/games/power-light": {
       "lastmod": "2026-11-15",
       "sha256": "1689aa70db82ab8b105c6387b1e11f92ec3a69aa26d0a95db24327471cfabfd3"
@@ -5615,6 +6175,10 @@
     "/games/prison-life-aur": {
       "lastmod": "2026-11-20",
       "sha256": "253a4540b6da881979b23ba85cd654cd7d79d4c100ca1d90f126ac76780c101f"
+    },
+    "/games/professor-strange": {
+      "lastmod": "2026-11-27",
+      "sha256": "82bc6b758d42a40199e203aae1d9d9e571d0f1913c8196678956f0723c9ec791"
     },
     "/games/project-restoration-axt": {
       "lastmod": "2026-11-20",
@@ -5704,6 +6268,10 @@
       "lastmod": "2026-11-15",
       "sha256": "e02c6bbdd38fe2a417c28ea7b850e1821dffff7aee60f5fce3ad8dccf4e679af"
     },
+    "/games/rag-doll": {
+      "lastmod": "2026-11-27",
+      "sha256": "d6ceafe93861e4bd94f8d7917f1e60cb5a2f5b72dc80b77bc9b4d2ad87b313c0"
+    },
     "/games/ragdoll-archers": {
       "lastmod": "2026-11-15",
       "sha256": "5dd0644202012f0b4ac735ee5bd574ce7f5c842ea6e0bed889b06998fee5d52e"
@@ -5760,6 +6328,10 @@
       "lastmod": "2026-11-15",
       "sha256": "38dfe0532113fb385f7e3b1350fa93fc03b2cc1b1c62263e1f0f6bc1c7d525b5"
     },
+    "/games/ramp-car-jumping": {
+      "lastmod": "2026-11-27",
+      "sha256": "6c5a2496f6690df3cab52ab8c6280b3bae620e18e5c952aa1c7ea6c75e1b799a"
+    },
     "/games/ranch-adventures": {
       "lastmod": "2026-11-20",
       "sha256": "a4425b906dc06fa95b15430d2755d917f03f644fa7c1d4790b961435c2ac715d"
@@ -5767,6 +6339,10 @@
     "/games/rats-cooking": {
       "lastmod": "2026-11-15",
       "sha256": "27a166671e450448134960f384396b05292b48450d461c68fcd30fc552835572"
+    },
+    "/games/rcc-city-racing": {
+      "lastmod": "2026-11-27",
+      "sha256": "5a10c3941fe3e6a966890e7d2a1371b396c3b577d68444adc9a7f7144af59891"
     },
     "/games/real-flight-simulator": {
       "lastmod": "2026-11-15",
@@ -5880,6 +6456,10 @@
       "lastmod": "2026-11-20",
       "sha256": "3ca411dddd700b20e36915948029518c727b4b2b373bb5ae43ee322f754ff1b2"
     },
+    "/games/robot-unicorn-attack": {
+      "lastmod": "2026-11-27",
+      "sha256": "9bb6b75c2a27b4aa07ef77fc9c2f9be46d397fde6c0426bcc49c5f95f20c1be0"
+    },
     "/games/rock-buster": {
       "lastmod": "2026-11-15",
       "sha256": "36a4b050dc458fdc79d1851fa4dfd79de3cd76a8024b80f0e9abd51fc8f74c9e"
@@ -5945,8 +6525,8 @@
       "sha256": "90c8d56ff3c8fecb6643906b015aead7f82948652d09f3d5723fb80b9208ba3a"
     },
     "/games/rope-king": {
-      "lastmod": "2026-11-15",
-      "sha256": "e540bd36c8f4d05875418203c2ba9382deed817e135d3d2262ea66a58e34167a"
+      "lastmod": "2026-11-27",
+      "sha256": "f61c6612f1a75bb1865e5c79f747fe1357f505f9db3e9d44101862d62c0dbb8a"
     },
     "/games/rope-puzzle": {
       "lastmod": "2026-11-15",
@@ -6032,9 +6612,17 @@
       "lastmod": "2026-11-15",
       "sha256": "dd8c5da44ed1568122c839998e31cc9ef573daa847a19ced94f958c61f012145"
     },
+    "/games/same-game-collapse": {
+      "lastmod": "2026-11-27",
+      "sha256": "8bbfcd2d3384c6b750ee01fc16bea353512f882bc592246505822eced3d3be39"
+    },
     "/games/sandbox-city-cars-zombies-ragdolls": {
       "lastmod": "2026-11-15",
       "sha256": "0aecd500d498e4b2266ce03039bae1e1332f8f2bfed12688cd6c786416781736"
+    },
+    "/games/sandspiel": {
+      "lastmod": "2026-11-27",
+      "sha256": "2530a514b94bac89dc9155415657cd002f15cdd68e6a2137af72dd16890971ad"
     },
     "/games/sandtrix": {
       "lastmod": "2026-11-15",
@@ -6136,6 +6724,14 @@
       "lastmod": "2026-11-20",
       "sha256": "ef685490424055d15651989bea0978702f11e8f6bbf5282a009af871f38f72fb"
     },
+    "/games/scary-maze": {
+      "lastmod": "2026-11-27",
+      "sha256": "d44c86ca3cf09fe3e1d4a87bdfe945e9a869c02130aaa22eac55926500769972"
+    },
+    "/games/scavenger-hunt-hidden-items": {
+      "lastmod": "2026-11-27",
+      "sha256": "85653ee6efd9a319f730c3d5144e64258dd2b7b223aaac197fe7efa5be3e92da"
+    },
     "/games/scavenger-hunt-multiplayer": {
       "lastmod": "2026-11-15",
       "sha256": "f47bcda976a1abf5c0e4c082f2fde1c2ee272f5302348c5e881872e9d1fa0683"
@@ -6185,8 +6781,8 @@
       "sha256": "365da9aed365b5bd196439d32d6f386cc1f2da96a565710cc38b5ba8922ef875"
     },
     "/games/seadragonsio": {
-      "lastmod": "2026-11-15",
-      "sha256": "b14934e000d1eb7db27799e651290d396cfae0bf0bc8fdfbc9e7f8761c5bbfcd"
+      "lastmod": "2026-11-27",
+      "sha256": "dd07cc84c9a41258b02fe8b2a129742972347a7daac43fbe24cf06756e1d8d7a"
     },
     "/games/search-et": {
       "lastmod": "2026-11-15",
@@ -6200,6 +6796,10 @@
       "lastmod": "2026-11-15",
       "sha256": "58359ab00a594ab31842fd2b59a58f481bcb78ce445d92b23a7d54d80e15d57f"
     },
+    "/games/seek-and-destroy": {
+      "lastmod": "2026-11-27",
+      "sha256": "3d6b1180f8741841c4225afba550f15a3e3a93b08a7cfacf4e3a70feccf64c48"
+    },
     "/games/shape-havoc": {
       "lastmod": "2026-11-15",
       "sha256": "e86ec91bdb7479ae6c00fbae85e93f2820e6a4c10bc5e776b408fdce71e79a67"
@@ -6207,6 +6807,10 @@
     "/games/shape-shifting": {
       "lastmod": "2026-11-15",
       "sha256": "e43c4dcbf6ad6019fcbe6e2ce0b39a1f57fae3592be229270f5a080f49fe33e2"
+    },
+    "/games/sharkosaurus-rampage": {
+      "lastmod": "2026-11-27",
+      "sha256": "d03acd29e6ff2407b39671e5db7c86d108028cdf1b7220266939897416e39c34"
     },
     "/games/shaving-her-body": {
       "lastmod": "2026-11-15",
@@ -6217,8 +6821,8 @@
       "sha256": "3059d08b7162b7af4019cb5086fe10b4149dad9f1db228cad613b19c00b7b0f7"
     },
     "/games/shell-shockersio": {
-      "lastmod": "2026-11-15",
-      "sha256": "f7d90d2f34fb22e804d704f37ae1c948112b91582ee5ffad143fada35af0cf87"
+      "lastmod": "2026-11-27",
+      "sha256": "6f8106cdaabe46f996182f795ded6d279cbeafea253261521d2820ebc94dadb1"
     },
     "/games/shellshockersio": {
       "lastmod": "2026-11-15",
@@ -6231,6 +6835,14 @@
     "/games/shift-and-run": {
       "lastmod": "2026-11-15",
       "sha256": "3a6d3ee6626e6197c730dd6ab75e30a388d4e7754d37f3f8c38667409acc130c"
+    },
+    "/games/ship-ramp-jumping": {
+      "lastmod": "2026-11-27",
+      "sha256": "5e7f7e20b0cb2188efd75cb3246d50927c93d12e701e5d2b97deec26d66b48d0"
+    },
+    "/games/ships-3d": {
+      "lastmod": "2026-11-27",
+      "sha256": "13ea37ffedb353de71628f3cee469a4036d8b7895a86e40e6ff0adf3562ebdda"
     },
     "/games/shoot-hero": {
       "lastmod": "2026-11-15",
@@ -6264,6 +6876,14 @@
       "lastmod": "2026-11-15",
       "sha256": "4f90f6efad66f3116f9dbebdafcbcee5c839d97ae98cc82408217dfc97e10952"
     },
+    "/games/short-life": {
+      "lastmod": "2026-11-27",
+      "sha256": "3d4a46e2c4d9137e798103c58a60a4a63ba3d8f7f7c7da7376592606b20900d9"
+    },
+    "/games/short-life-2": {
+      "lastmod": "2026-11-27",
+      "sha256": "a7dfa726c6a51029d51550e20d066dd20b5903cd1182b875c96fe4eaaa9c1833"
+    },
     "/games/shotgun-highway": {
       "lastmod": "2026-11-15",
       "sha256": "dae571dbec8378839c67b6a7e330ad02131c6176b22c00d4dad46d5ee3b7b182"
@@ -6275,6 +6895,10 @@
     "/games/shrine-escape": {
       "lastmod": "2026-11-15",
       "sha256": "1b7701b34c044ff56620a63d1d5688ba5d586d0d2d524cfa16adaea8123b5d5a"
+    },
+    "/games/silly-walker": {
+      "lastmod": "2026-11-27",
+      "sha256": "e866baa3c9d33a5afd9505e8734b9000507050bc59d1eec122867b86c45c87ba"
     },
     "/games/simple-loot-idle": {
       "lastmod": "2026-11-15",
@@ -6301,8 +6925,8 @@
       "sha256": "02cf4e142c84b7a76d72ee454cce2a139aa867b6fa7cf4711fe893ce1708e46d"
     },
     "/games/skibidi-toilet-io": {
-      "lastmod": "2026-11-15",
-      "sha256": "e8aa2ede08b7b085a889046fc0ab233cde1b47531b7b231a34db4d5a49c72fae"
+      "lastmod": "2026-11-27",
+      "sha256": "87bc6ea30c01a796362ef3235ad9e2f220218f6a8ef7058339178a3e4872f316"
     },
     "/games/skibidi-toilet-shooting": {
       "lastmod": "2026-11-15",
@@ -6339,6 +6963,10 @@
     "/games/sky-rush": {
       "lastmod": "2026-11-15",
       "sha256": "e0b88e244593c260b90beaf83e9610de2a24df84ca33310b0a20e26104cbf3fb"
+    },
+    "/games/skyblock-survive-with-noob": {
+      "lastmod": "2026-11-27",
+      "sha256": "701e52468a69ea0b13d1c667af2079fd65b351fce1efc27aa9e651c9cfb9289a"
     },
     "/games/skydom": {
       "lastmod": "2026-11-15",
@@ -6381,8 +7009,8 @@
       "sha256": "07976ac194373f25112c4ca5d156d03717b585c1cafecbfaa92bfbe28f9053dd"
     },
     "/games/slide-io": {
-      "lastmod": "2026-11-15",
-      "sha256": "d08ba245257531cd3fa1573e60704f001a7b14eb70b45a8009b9eaa7ee6c923b"
+      "lastmod": "2026-11-27",
+      "sha256": "8ec5b33c4c21cf7dab0a88021413efac1f316d0b0f4760d4c97879e2f60f7f53"
     },
     "/games/sliding-santa": {
       "lastmod": "2026-11-15",
@@ -6460,6 +7088,10 @@
       "lastmod": "2026-11-20",
       "sha256": "ea3e45156c1a8384a152c5b2be1a05e1d50d47d2a2c29ea6625b9a68edee40b5"
     },
+    "/games/sneaker-art-rvf": {
+      "lastmod": "2026-11-27",
+      "sha256": "73d99f29a76ee2b05b266e157e49dc1259a8bf244ec9fc6a397f10d0ed0132fc"
+    },
     "/games/sneakyhero": {
       "lastmod": "2026-11-15",
       "sha256": "c79e2dcfdefb8e895c0ede9b9358b143d1fdd9b7dc4497fefde8bfaa935317ac"
@@ -6499,6 +7131,10 @@
     "/games/sniper-shot-bullet-time": {
       "lastmod": "2026-11-15",
       "sha256": "582fa213c3493aca21c72586442d74d1f247c30b06920335ed121374d75be363"
+    },
+    "/games/snow-farm-happy-new-year": {
+      "lastmod": "2026-11-27",
+      "sha256": "c031b4da32c2287e0be48ec7de776f83ded4c4fb5ae1c631c081e40c8c80791d"
     },
     "/games/snow-rider-3d": {
       "lastmod": "2026-11-15",
@@ -6604,9 +7240,25 @@
       "lastmod": "2026-11-15",
       "sha256": "601a837eb736cb374d5215019ff8afa364947c44cc99c07107039097e9564738"
     },
+    "/games/space-city-build-your-empire": {
+      "lastmod": "2026-11-27",
+      "sha256": "f1cfcfdbb81041522124b1f204f6de42b3223d9bc77b4eaf54ea326f2e6c90e4"
+    },
+    "/games/space-company": {
+      "lastmod": "2026-11-27",
+      "sha256": "84011c7e9c850794b75f8c51a52379ef42c5bb3046c2699baab91f72fdbc0041"
+    },
+    "/games/space-flight": {
+      "lastmod": "2026-11-27",
+      "sha256": "6fba076d1b1fac61865e77416dff5366cf49616b66de554ea2d96e71658a2cda"
+    },
     "/games/space-frontier": {
       "lastmod": "2026-11-15",
       "sha256": "b8002fd722e7e6fd051ac86284cd7f61bdea4ea527020c5f3a607feccb543027"
+    },
+    "/games/space-museum-escape": {
+      "lastmod": "2026-11-27",
+      "sha256": "e4e6ebc476e61abc3aaa043bd65d1232906bd5365be5e55927b9c9a02f5c1862"
     },
     "/games/space-pilot": {
       "lastmod": "2026-11-15",
@@ -6640,6 +7292,10 @@
       "lastmod": "2026-11-15",
       "sha256": "050a6380d00531c5d571f75a7bf3190f4b6a6d486466c599e9c2f95f02b21d76"
     },
+    "/games/spider-hero-street-fight": {
+      "lastmod": "2026-11-27",
+      "sha256": "f8fc7ae85aa81b82e765f3d8d540527aa89395f67879fef75ea43b01e5febc44"
+    },
     "/games/spider-solitaire": {
       "lastmod": "2026-11-15",
       "sha256": "0998244cbd77a0fc8def8dc8e2fc714ceb7a72bcc22ffafa5c1ce62602f57514"
@@ -6647,6 +7303,10 @@
     "/games/spider-solitaire-2-suits": {
       "lastmod": "2026-11-15",
       "sha256": "d369e1ee4e9a58d7ffe952d21d99f12aef888ec6a31fa6874f339b8c6055e776"
+    },
+    "/games/spiderdoll": {
+      "lastmod": "2026-11-27",
+      "sha256": "2edfbac539ca00c3a65f62e90639fa020e6333f5d81bdd034f0258aafdcaa5ca"
     },
     "/games/spin-ice-cream": {
       "lastmod": "2026-11-15",
@@ -6659,6 +7319,10 @@
     "/games/splatmans": {
       "lastmod": "2026-11-20",
       "sha256": "bb38cca74e41af6d84edb4b9a273feb4e3f3c42e49bb1df0cafbc42e85826245"
+    },
+    "/games/sportcars-crash": {
+      "lastmod": "2026-11-27",
+      "sha256": "ae8b6aee088f40cc2ccc899ccc0b829e205d8e62123cc9c85c9680689f284304"
     },
     "/games/spring-back-ball": {
       "lastmod": "2026-11-15",
@@ -6729,12 +7393,16 @@
       "sha256": "84b10f75622095a4352b0e18212402f86a7b554a83b1e48bf7a03b5e115c50f4"
     },
     "/games/stabfish-io": {
-      "lastmod": "2026-11-20",
-      "sha256": "23456bb06aa50daa652da42d83c8beba0997dd5ef834a116363f71f0900c7217"
+      "lastmod": "2026-11-27",
+      "sha256": "4cf1304755a3ad75b1d3b7d683941e0cb13c620843f47ca29f5247f23561f507"
     },
     "/games/stabfish-io-2": {
-      "lastmod": "2026-11-15",
-      "sha256": "c60e05190c13c4e9ddcd2798285cb2cfe6c64ac2d99d416c9e756cb971bdc608"
+      "lastmod": "2026-11-27",
+      "sha256": "02b43fc366369942561467bfd9a37097367082508e78afaa64dbf609d447e60f"
+    },
+    "/games/stabfish2-io-multiplayer": {
+      "lastmod": "2026-11-27",
+      "sha256": "cc08dc0ac1a0eaadc7850d1defdce67a010195fa544e74655ea0cb5c45c82efd"
     },
     "/games/stack-ball": {
       "lastmod": "2026-11-15",
@@ -6793,12 +7461,12 @@
       "sha256": "977e0e73f6a322ba95b3c1a4e8649e8522291b2ea72ca97986285667a131f785"
     },
     "/games/state-io-wars": {
-      "lastmod": "2026-11-15",
-      "sha256": "e44d92ee7307bd2926cb755f1adeade2a8dc4db9bc0582a2e192afa470239460"
+      "lastmod": "2026-11-27",
+      "sha256": "a9f310fb475a5cdc3080421bf61ac8bc574b51aa4a54b9d53ecc4056ead1bddc"
     },
     "/games/stateio": {
-      "lastmod": "2026-11-15",
-      "sha256": "24fccff92070ab48aa5019aec3d5c151b6d61ab5db79275b127f38f4954467f3"
+      "lastmod": "2026-11-27",
+      "sha256": "b1ac0c86fd75489201a557f5766eff33a89f05127a3b26ca4f7c5369c4c98aea"
     },
     "/games/stealing-the-diamond": {
       "lastmod": "2026-11-15",
@@ -6816,6 +7484,14 @@
       "lastmod": "2026-11-20",
       "sha256": "6f02d111dd86d4725afe0990d6dc79a3dd528df44587d852305e4e8374d41e31"
     },
+    "/games/stick-archers-battle": {
+      "lastmod": "2026-11-27",
+      "sha256": "b045b7b1830f1a77e9e498ccd7a1769e36fea3e4a1e7b0556fafa3f2aa6a38ea"
+    },
+    "/games/stick-crush": {
+      "lastmod": "2026-11-27",
+      "sha256": "a37d1e829e0aa093703f12fea88266bc57a45f194a4cd716d390e20bf8ae7516"
+    },
     "/games/stick-epic-fighter": {
       "lastmod": "2026-11-15",
       "sha256": "e1a979b972623380bb3f8eb6bc210454ed2a4f34da47100154ec4fb76bba63c1"
@@ -6823,6 +7499,10 @@
     "/games/stick-fighter-3d": {
       "lastmod": "2026-11-15",
       "sha256": "c624ff60a9144d15ec4fd821f922042597aa31db3d28cfbd888afcbfc8697062"
+    },
+    "/games/stick-figure-penalty-2": {
+      "lastmod": "2026-11-27",
+      "sha256": "d59686923e3fca1bbb1d6881c5a8f7ed094f24121bd5e480178e730509fc4338"
     },
     "/games/stick-guys-defense": {
       "lastmod": "2026-11-15",
@@ -6840,6 +7520,10 @@
       "lastmod": "2026-11-15",
       "sha256": "e751a3404d844a6ec9465a6b4ee38b2d77fcced84cafed4bc92771135f073ee8"
     },
+    "/games/stickman-annihilation-2": {
+      "lastmod": "2026-11-27",
+      "sha256": "3efbb285ae9f52af01c32eae41a9e62511d4a8ee1d19726f83be27c36bb3deda"
+    },
     "/games/stickman-archer-the-wizard-hero": {
       "lastmod": "2026-11-20",
       "sha256": "f2822f9505ae3bafc7c4af94fa0bea47da1edba7ee135c58e4671e21764bcda9"
@@ -6848,9 +7532,17 @@
       "lastmod": "2026-11-20",
       "sha256": "941ecb7f649573303b6c8e495ec18dacaff6ab90007ff6f2ee773308c27c85ef"
     },
+    "/games/stickman-bullet-warriors": {
+      "lastmod": "2026-11-27",
+      "sha256": "8c12102d8c7ee6c68eaf1b938b5339ac3e20f3d20a915664f1d20289d314032f"
+    },
     "/games/stickman-destruction": {
-      "lastmod": "2026-11-15",
-      "sha256": "0dcd53b474341b4aa838d57c08153aaac3c212e029012b81ddb0bd85f2b3471d"
+      "lastmod": "2026-11-27",
+      "sha256": "1207fd2fff9d274097f0185d5f773449f232df44a2a44a6d429ab58cd76a7a83"
+    },
+    "/games/stickman-destruction-3-heroes": {
+      "lastmod": "2026-11-27",
+      "sha256": "f52713a1d0256c476d1511898f26d1f8be596171018b9eb0ad5595c4a7f0f4a9"
     },
     "/games/stickman-epic": {
       "lastmod": "2026-11-15",
@@ -6948,9 +7640,21 @@
       "lastmod": "2026-11-15",
       "sha256": "204884dde4b99a3fdf4abcb6725d8fc25e883dbdb0584b4fb2771c55a9487ef3"
     },
+    "/games/strike-force-heroes": {
+      "lastmod": "2026-11-27",
+      "sha256": "78d519e75ba50a1b29fc279625e77bdd1c64a64b331b9829662a50b2f16b970d"
+    },
+    "/games/strike-force-heroes-2": {
+      "lastmod": "2026-11-27",
+      "sha256": "66aca49d2fac9ab381d976ecb2a7d75c97a1cffca5ce5f820c94234530ff1bc7"
+    },
     "/games/strike-sniper": {
       "lastmod": "2026-11-15",
       "sha256": "77959adfa771b4eeec37ee746d266f62697ef0813a10cd4073c275e5fc5ad4cb"
+    },
+    "/games/strikeforce-kitty": {
+      "lastmod": "2026-11-27",
+      "sha256": "1b1d1d91bee4242533e1043dd23f36a08c1ad8436602b6243dbeda1536f5a30a"
     },
     "/games/striker-dummies": {
       "lastmod": "2026-11-15",
@@ -7088,6 +7792,10 @@
       "lastmod": "2026-11-15",
       "sha256": "fb86a51a6469af384f68d17bc7b03d0e1c0dc05341b28bfccfa117caad315df2"
     },
+    "/games/super-onion-boy-2": {
+      "lastmod": "2026-11-27",
+      "sha256": "21c1139ab1649b5fc20e31040a6b6bf6b6d87fb3aa8a70921dca2d81971cb68c"
+    },
     "/games/super-robo-adventure": {
       "lastmod": "2026-11-15",
       "sha256": "20ffd76a73c6f0d140d5d3706a2614d754b0776b291a0358caf3ddc6162c0a15"
@@ -7111,6 +7819,10 @@
     "/games/supercars-drift": {
       "lastmod": "2026-11-15",
       "sha256": "37e9a3d3756838296f8e54d9a9bb508ccb439742e5e6709d8257c8edcc7a1fcb"
+    },
+    "/games/superhero-race": {
+      "lastmod": "2026-11-27",
+      "sha256": "b6257a25089a81d5d98a9f6b797797e2f6efa4dfb2adaef8b05f33136bc6a6d1"
     },
     "/games/supermarket-empire": {
       "lastmod": "2026-11-20",
@@ -7160,6 +7872,10 @@
       "lastmod": "2026-11-15",
       "sha256": "9a762b69edae18a9f3c3439ba0f2529212c1d107ceb0132cc9d60ba989217112"
     },
+    "/games/survive-in-the-forest": {
+      "lastmod": "2026-11-27",
+      "sha256": "878f468564e58abebbd33b443f93ae5fd16fb844e144d90695ca3d63b0384cec"
+    },
     "/games/sweet-primtess-dress-up-salon": {
       "lastmod": "2026-11-15",
       "sha256": "ea335ef8e31880ed0239eefe8a3f96d553d7efcc39f8070317afdb4080a5463f"
@@ -7179,6 +7895,10 @@
     "/games/swipe-to-eliminate": {
       "lastmod": "2026-11-15",
       "sha256": "f5d006702adbe366defffe32e075809964007ca06501c21ccdec736f089687c5"
+    },
+    "/games/switch-wheel-race-master": {
+      "lastmod": "2026-11-27",
+      "sha256": "05ed804cf0ef5a26856a5213d301a31447404105b44aa780c9fa850d309a5a80"
     },
     "/games/sword-master-flash": {
       "lastmod": "2026-11-15",
@@ -7264,6 +7984,10 @@
       "lastmod": "2026-11-20",
       "sha256": "2ba2a025b6fe4ca2bbea28a34de7d69c26b21a312a9ea2844e32a2f9399712a0"
     },
+    "/games/tanks-battlefield-desert": {
+      "lastmod": "2026-11-27",
+      "sha256": "166797a0099fc8289ce376c4ecb546159e91833aa9e4475c57f674ae1752e74c"
+    },
     "/games/tanks-of-the-galaxy": {
       "lastmod": "2026-11-15",
       "sha256": "050bc08c1e9a74849a0888a55ec0efa981185deff6c37e7d7fcaf1a153de9be2"
@@ -7328,6 +8052,10 @@
       "lastmod": "2026-11-15",
       "sha256": "aad5f7cd7e5b54f3304a573756bbed6f1d6329648306325f8f222a1040478ba2"
     },
+    "/games/the-box-of-secrets": {
+      "lastmod": "2026-11-27",
+      "sha256": "c0eb3b32b7403dc77ef04891f070b74dc88e60ec6897699c4b3dfb920392d03a"
+    },
     "/games/the-chick-chase": {
       "lastmod": "2026-11-15",
       "sha256": "9e7428577e2a5ff73d68bcf7d168a54e9a94539a0e8ed9b62324026b6015a896"
@@ -7355,6 +8083,18 @@
     "/games/the-last-io": {
       "lastmod": "2026-11-15",
       "sha256": "fd180de987b86102615bc0ce17729bb4855c9217fddfbcb24f4ea054eb9cf78f"
+    },
+    "/games/the-spear-stickman": {
+      "lastmod": "2026-11-27",
+      "sha256": "383262dff889c4ea3cef28d9606ef934515a88aa2d62fba9567dbd4f03764652"
+    },
+    "/games/the-superman-theme-is-aliens": {
+      "lastmod": "2026-11-27",
+      "sha256": "519c4ba9ef8fa133afc78c8ad99391aa3f57a00a9a408312372a6e1d022ba784"
+    },
+    "/games/the-unfair-platformer": {
+      "lastmod": "2026-11-27",
+      "sha256": "78edae41eb71348c07ffde7aaf171190d62f63029b888b866fb99b20dbd83656"
     },
     "/games/the-visitor": {
       "lastmod": "2026-11-15",
@@ -7472,6 +8212,10 @@
       "lastmod": "2026-11-15",
       "sha256": "fae4a0905f73960dde338c1bd46e81f64efa7fdcec411ed5be25fe38bb20c687"
     },
+    "/games/toss-the-turtle": {
+      "lastmod": "2026-11-27",
+      "sha256": "e0eabb73ac25699238c3fc675d19d247c22d9962e2ec8b103e3719c8d0284c5c"
+    },
     "/games/tot-or-trivia": {
       "lastmod": "2026-11-15",
       "sha256": "97d313ad3a167a6075d198137cc5c0b624e14871635a28acc74075dab0dfea1d"
@@ -7572,6 +8316,10 @@
       "lastmod": "2026-11-15",
       "sha256": "06289a2660a09b22cc40e640ce9452a618a3fe3ec3c300fdfe5a10411565ff70"
     },
+    "/games/turbo-dismounting": {
+      "lastmod": "2026-11-27",
+      "sha256": "b365c4fefd3fe128634bf769538e2381832eaec9bf003cee4b297e80e98c65f0"
+    },
     "/games/turbo-race-3d": {
       "lastmod": "2026-11-15",
       "sha256": "8e073bfa8e3b6eb521aec192166e406bff2897985f0d5fe36f97846327942b2f"
@@ -7611,6 +8359,10 @@
     "/games/underwater-hunting": {
       "lastmod": "2026-11-20",
       "sha256": "00fda11756e8e4fe88734ebc2f7c82f4d38dd052510bb31f95899a9b82be0837"
+    },
+    "/games/unicorn-family-simulator-magic-world": {
+      "lastmod": "2026-11-27",
+      "sha256": "f2f9f740c61958fe46f7118a7bc2964c5fddf3c75b6f3d6b0fd8311d0480aafd"
     },
     "/games/uno-online": {
       "lastmod": "2026-11-15",
@@ -7673,8 +8425,12 @@
       "sha256": "9ca3555746115b83d46bb97708d8fb893d830077615d7d1fbab8d94c27b4fafc"
     },
     "/games/void-city-io": {
-      "lastmod": "2026-11-15",
-      "sha256": "a097518be12cece4a6c5dc2cf55e24b6b2ae059bb24219d0348bffb5c6c97fec"
+      "lastmod": "2026-11-27",
+      "sha256": "e4c0c51baa76459f836fd9319b02d03144fea5846216f7ec1121e555c12c3e40"
+    },
+    "/games/volley-random": {
+      "lastmod": "2026-11-27",
+      "sha256": "9a075a4f9c9e0375c9a701aea735881a3d66afabcf2fc30d570726f383c89b82"
     },
     "/games/voxiom": {
       "lastmod": "2026-11-15",
@@ -7683,6 +8439,10 @@
     "/games/waffle-words": {
       "lastmod": "2026-11-15",
       "sha256": "7d02accc2b674f761f76177dd61d1b73a12d61dfb861fd565f554becf7ec5464"
+    },
+    "/games/war-brokers-io": {
+      "lastmod": "2026-11-27",
+      "sha256": "258699133a27b8b2476ae611df7a5acce173205af9b13706203d7f5d3c67420a"
     },
     "/games/war-lands": {
       "lastmod": "2026-11-15",
@@ -7696,6 +8456,10 @@
       "lastmod": "2026-11-15",
       "sha256": "82f1b5854f94c0f786b08bd830dc395709f0de81ed8e6adfc6d75cacefbf46c9"
     },
+    "/games/war-sea": {
+      "lastmod": "2026-11-27",
+      "sha256": "9cfcef5a1bc4d88566628df16e946c77b0e68474b5732054125eb8fa4d2c7d22"
+    },
     "/games/warbrokersio": {
       "lastmod": "2026-11-15",
       "sha256": "e51659a24940f9ee6d3fc8b0bb3efe1971bd460679487c1377b8fa1d777a55ca"
@@ -7703,6 +8467,10 @@
     "/games/warcall-io": {
       "lastmod": "2026-11-15",
       "sha256": "9375be2281ab8689749f819eda884b37604f2424245e681eda9a4dbc46e2cbe5"
+    },
+    "/games/warfare-1944": {
+      "lastmod": "2026-11-27",
+      "sha256": "c1df58a08dfc816ab9f8ffcf837b0da4832a386d17cdc585d5cfe906b52a42e9"
     },
     "/games/warlord-fantasy-rpg": {
       "lastmod": "2026-11-15",
@@ -7760,6 +8528,10 @@
       "lastmod": "2026-11-15",
       "sha256": "6301253d69baf03ca8c140375220f5b33692fb7b00a1660158514e292a9a8078"
     },
+    "/games/web-slinging-race": {
+      "lastmod": "2026-11-27",
+      "sha256": "bd2417ff72ab0498258270d283ce2154fca3367c07a4004fa60c39b080e6b01f"
+    },
     "/games/wedding-beauty-salon": {
       "lastmod": "2026-11-15",
       "sha256": "b6199679f141efaa660f35c5b7e224c2c4e2bfb298c7d07033df6f4034c8aeed"
@@ -7815,6 +8587,10 @@
     "/games/winterella": {
       "lastmod": "2026-11-15",
       "sha256": "fd688eeb3efa61ed977fec5aaca54c17335a6978a98a7543991156e4a0737d41"
+    },
+    "/games/witchy-sacrifices": {
+      "lastmod": "2026-11-27",
+      "sha256": "cad59a8772f8680f525d6f53d5156202d7376de12c53482be1609e3215497d24"
     },
     "/games/wobble-man-online": {
       "lastmod": "2026-11-15",
@@ -7908,6 +8684,10 @@
       "lastmod": "2026-11-15",
       "sha256": "643caac8e48a5e880ce90110c6ff528e703652b022589df01918b485414c4af3"
     },
+    "/games/world-cup-penalty": {
+      "lastmod": "2026-11-27",
+      "sha256": "43163fe42afadd07d4f19e9ed533e9dd8c4365b55750d792ff9b7383fcd5b36a"
+    },
     "/games/world-geography-flags-and-capitals": {
       "lastmod": "2026-11-15",
       "sha256": "58da5a5174748ec00700052962b168d825fb2028c9422bdb284c8a4e68b5d46c"
@@ -7928,6 +8708,10 @@
       "lastmod": "2026-11-15",
       "sha256": "d01ee68d177efc4b19abe9b6381cec799266cc822aca2cfe917a00a7ac07bdd3"
     },
+    "/games/worlds-hardest-game-2": {
+      "lastmod": "2026-11-27",
+      "sha256": "d88563ad94824aa812d4fef9880734bebedc7f84bcff61a9c93d176843b2791e"
+    },
     "/games/worldz": {
       "lastmod": "2026-11-15",
       "sha256": "b5121073c866a7f644f44db5b9ed6443950cde2d67799a22c157d0f90e52ef18"
@@ -7941,8 +8725,8 @@
       "sha256": "eab86bd799ee22994e7b9ac4bf8d2b17ad2b7c3d260f47bbed1961f0c0b6f859"
     },
     "/games/wormszoneio": {
-      "lastmod": "2026-11-15",
-      "sha256": "94c0ff77f0fa0cb598a85ea97e1eaee35c4737d11d82c75894bf777761d478a6"
+      "lastmod": "2026-11-27",
+      "sha256": "d9695ced6c29f97e0b95909f207d03e36632e18dbcaeffbd470568c3955466a7"
     },
     "/games/wrestle-bros": {
       "lastmod": "2026-11-15",
@@ -7993,8 +8777,8 @@
       "sha256": "84629124e8cc83c81f8000f08e4785c2a4079f23b21de29168cdf13e3456d062"
     },
     "/games/ychop-io": {
-      "lastmod": "2026-11-15",
-      "sha256": "6b8bbe1cdbb39cc2a68c8f10389d72206403b7ee8eb51d8a4cd934d6f85810fa"
+      "lastmod": "2026-11-27",
+      "sha256": "cd6c96f3d6798801a4122318d26d9a01952e74abe7487c76987637e638085d4f"
     },
     "/games/yeloli-dollhouse": {
       "lastmod": "2026-11-15",
@@ -8032,6 +8816,14 @@
       "lastmod": "2026-11-15",
       "sha256": "c68742f088f937c5ff51ada42ac65ddbaf49001b0f4dde89c390b783bff84add"
     },
+    "/games/yokai-party": {
+      "lastmod": "2026-11-27",
+      "sha256": "741bbe29a29379dc5807c14183b55530d74ae01bbe8f2deb1efae37564d0af31"
+    },
+    "/games/you-are-being-watched-horror-game": {
+      "lastmod": "2026-11-27",
+      "sha256": "950374f0e0d6aec976d908a68207a8f643d9ec44c5986f7f4f1c3dc3f6caf386"
+    },
     "/games/your-chronicle": {
       "lastmod": "2026-11-15",
       "sha256": "e73133012a418900e94ec231610058602c3c38e59b2fa60beae5fd71f24682bc"
@@ -8043,6 +8835,10 @@
     "/games/zombie-apocalypse-shooter": {
       "lastmod": "2026-11-15",
       "sha256": "b0905e459898dbdd2f76913fb18f3f890f7e29f0a83f1ecadeb09d532703ce1d"
+    },
+    "/games/zombie-drive-survivor": {
+      "lastmod": "2026-11-27",
+      "sha256": "420f4bfcb056dddeedcadfe252b16742f311b2cde51707249a3dfcfc1477e9c0"
     },
     "/games/zombie-fight": {
       "lastmod": "2026-11-15",
@@ -8092,6 +8888,14 @@
       "lastmod": "2026-11-15",
       "sha256": "3abe3b05838e5b36be69fad638158440cfb075900fe32182d72bd61b2e04caa1"
     },
+    "/games/zombies-shooter-part-1": {
+      "lastmod": "2026-11-27",
+      "sha256": "dbac79511b8414ef320815ba1ee40b450715fd436d9128d0e03c9fe8a57490b2"
+    },
+    "/games/zombies-shooter-part-2": {
+      "lastmod": "2026-11-27",
+      "sha256": "7be5682feaa987be42ede5cf3a45601c9ba1f64725c93e0c25c6605912bd933e"
+    },
     "/games/zombievsflower": {
       "lastmod": "2026-11-15",
       "sha256": "cd464c0b1f361dcf0e259367795f4799efe886da3a1624d1947e310a6b76510f"
@@ -8101,8 +8905,8 @@
       "sha256": "d44d3e5b322ebf047e76add12186367e369343e6571029abb43db43f15ab4800"
     },
     "/llms.txt": {
-      "lastmod": "2026-11-20",
-      "sha256": "af05e47c1a9ddba0e124c184283cf7670b2888506dfc604c51993b7a63761043"
+      "lastmod": "2026-11-27",
+      "sha256": "fdafe4054e55b908cfdeb17d45e4cc6ffc66ab7b862e1d2823c6dff97325ea8f"
     },
     "/privacy": {
       "lastmod": "2026-11-15",

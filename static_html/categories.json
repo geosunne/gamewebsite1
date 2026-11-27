@@ -140,6 +140,11 @@
     "url": "/categories/two-player"
   },
   {
+    "name": "Multiplayer",
+    "slug": "multiplayer",
+    "url": "/categories/multiplayer"
+  },
+  {
     "name": "io Games",
     "slug": "io-games",
     "url": "/categories/io-games"

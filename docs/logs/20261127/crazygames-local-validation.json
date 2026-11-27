@@ -1,0 +1,15 @@
+{
+  "baseline_count": 1983,
+  "added_count": 200,
+  "total_games": 2183,
+  "sitemap_urls": 2223,
+  "html_pages_checked": 2229,
+  "internal_links_checked": 143197,
+  "skipped": {
+    "not_embeddable": 623,
+    "duplicate_identity": 25,
+    "missing_game_data": 19,
+    "missing_source_controls": 1
+  },
+  "checked_at": "2026-11-27T01:15:40+00:00"
+}

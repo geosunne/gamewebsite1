@@ -44,8 +44,8 @@ Main categories:
 - https://btwgame.com/categories/dress-up
 - https://btwgame.com/categories/beauty
 - https://btwgame.com/categories/two-player
+- https://btwgame.com/categories/multiplayer
 - https://btwgame.com/categories/io-games
-- https://btwgame.com/categories/strategy
 
 Content notes:
 - Games are intended for free browser play.
