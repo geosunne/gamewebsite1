@@ -8,11 +8,36 @@ from bs4 import BeautifulSoup
 from PIL import Image
 
 from generate_static_pages import game_guide, generate_game_page, jsonld_script, prepare_catalog
-from import_crazygames_embed_games import build_game_record, build_source_guide, category_urls_from_html, discover_category_urls, fetch_game, identity_keys, validate_embed
+from import_crazygames_embed_games import build_game_record, build_source_guide, category_urls_from_html, discover_category_urls, discover_sitemap_category_urls, fetch_game, identity_keys, validate_embed
 from optimize_seo import ensure_game_schema_fields
 
 
 class ImportQualityTests(unittest.TestCase):
+    def test_published_pagination_is_discovered_without_guessing_pages(self):
+        html = ('<a href="/c/puzzle/2">Next</a><a href="/t/mobile/12">12</a>'
+                '<a href="/c/puzzle/2">Duplicate</a><a href="/c/puzzle/0">Invalid</a>'
+                '<a href="https://other.example/t/mobile/3">Other site</a>')
+        self.assertEqual(category_urls_from_html(html), [
+            "https://www.crazygames.com/c/puzzle/2", "https://www.crazygames.com/t/mobile/12",
+        ])
+
+    def test_sitemap_follows_robots_index_and_english_published_categories_only(self):
+        session = Mock()
+        session.get.side_effect = [
+            Mock(text='Sitemap: https://www.crazygames.com/published-index.xml\nSitemap: https://other.example/sitemap'),
+            Mock(text='<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><sitemap><loc>https://www.crazygames.com/en/sitemap</loc></sitemap><sitemap><loc>https://www.crazygames.com/fr/sitemap</loc></sitemap></sitemapindex>'),
+            Mock(text='<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.crazygames.com/t/mobile/2</loc></url><url><loc>https://www.crazygames.com/c/puzzle</loc></url><url><loc>https://www.crazygames.com/game/example</loc></url><url><loc>https://other.example/c/puzzle</loc></url></urlset>'),
+        ]
+        games = []
+        self.assertEqual(discover_sitemap_category_urls(session, games), [
+            'https://www.crazygames.com/t/mobile/2', 'https://www.crazygames.com/c/puzzle',
+        ])
+        self.assertEqual(games, ['example'])
+        self.assertEqual([call.args[0] for call in session.get.call_args_list], [
+            'https://www.crazygames.com/robots.txt', 'https://www.crazygames.com/published-index.xml',
+            'https://www.crazygames.com/en/sitemap',
+        ])
+
     def test_related_category_discovery_uses_published_source_tags_only(self):
         html = '<script id="__NEXT_DATA__">' + json.dumps({
             "props": {"pageProps": {"tag": {"relatedTags": [
