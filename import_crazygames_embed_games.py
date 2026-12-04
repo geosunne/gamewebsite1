@@ -14,6 +14,7 @@ from datetime import datetime, timezone
 from html import unescape
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
+import xml.etree.ElementTree as ET
 
 import requests
 from bs4 import BeautifulSoup
@@ -107,8 +108,7 @@ def category_urls_from_html(html):
     urls = []
     for link in soup.find_all("a", href=True):
         url = urljoin(CRAZYGAMES_BASE, link["href"])
-        parsed = urlsplit(url)
-        if parsed.hostname == "www.crazygames.com" and re.fullmatch(r"/(?:c|t)/[a-z0-9-]+/?", parsed.path):
+        if is_category_url(url):
             urls.append(url)
     data = extract_next_data(html)
     related = get_nested(data, ["props", "pageProps", "tag", "relatedTags"], []) if data else []
@@ -117,6 +117,52 @@ def category_urls_from_html(html):
         if isinstance(slug, str) and re.fullmatch(r"[a-z0-9-]+", slug):
             kind = "c" if tag.get("isCategory") is True else "t"
             urls.append(f"{CRAZYGAMES_BASE}/{kind}/{slug}")
+    return list(dict.fromkeys(urls))
+
+
+def is_category_url(url):
+    parsed = urlsplit(url)
+    return (parsed.scheme == "https" and parsed.netloc == "www.crazygames.com"
+            and not parsed.query and not parsed.fragment
+            and re.fullmatch(r"/(?:c|t)/[a-z0-9-]+(?:/[1-9][0-9]*)?/?", parsed.path) is not None)
+
+
+def discover_sitemap_category_urls(session, game_slugs=None):
+    """Follow the provider's robots/index links to published English pagination."""
+    robots = session.get(f"{CRAZYGAMES_BASE}/robots.txt", timeout=20)
+    robots.raise_for_status()
+    sitemap_urls = re.findall(r"^Sitemap:\s*(\S+)", robots.text, re.I | re.M)
+    urls = []
+
+    def collect(root):
+        for node in root.findall("{*}url/{*}loc"):
+            url = node.text or ""
+            if is_category_url(url):
+                urls.append(url)
+            parsed = urlsplit(url)
+            match = re.fullmatch(r"/game/([a-z0-9-]+)", parsed.path)
+            if (game_slugs is not None and match and parsed.scheme == "https"
+                    and parsed.netloc == "www.crazygames.com" and not parsed.query and not parsed.fragment):
+                game_slugs.append(match.group(1))
+
+    for url in dict.fromkeys(sitemap_urls):
+        parsed = urlsplit(url)
+        if parsed.scheme != "https" or parsed.netloc != "www.crazygames.com":
+            continue
+        response = session.get(url, timeout=20)
+        response.raise_for_status()
+        root = ET.fromstring(response.text)
+        if root.tag.rsplit("}", 1)[-1] == "sitemapindex":
+            # Select only the English sitemap actually listed by the index.
+            english_urls = [node.text for node in root.findall("{*}sitemap/{*}loc")
+                            if node.text == f"{CRAZYGAMES_BASE}/en/sitemap"]
+            for english_url in dict.fromkeys(english_urls):
+                response = session.get(english_url, timeout=20)
+                response.raise_for_status()
+                english = ET.fromstring(response.text)
+                collect(english)
+        else:
+            collect(root)
     return list(dict.fromkeys(urls))
 
 
@@ -434,13 +480,33 @@ def main():
     # Older batches did not retain rejected slugs; imported slugs are already excluded.
     candidate_set = set(candidates)
     index = 0
+    sitemap_discovery_attempted = False
+    sitemap_category_urls = previous_batch.get("sitemap_category_urls", [])
+    sitemap_game_slugs = []
     while len(imported) < args.limit:
         if index >= len(candidates):
             if not args.discover_categories:
                 break
             next_urls = [url for url in dict.fromkeys(discovered_urls) if url not in scanned_urls]
             if not next_urls:
-                break
+                if sitemap_discovery_attempted:
+                    break
+                sitemap_discovery_attempted = True
+                print("Following published robots/sitemap category pagination")
+                try:
+                    sitemap_category_urls = discover_sitemap_category_urls(session, sitemap_game_slugs)
+                    discovered_urls.extend(sitemap_category_urls)
+                    # Later listing pages can be client-rendered. The same public
+                    # sitemap lists real game URLs, so use those without guessing APIs.
+                    for slug in dict.fromkeys(sitemap_game_slugs):
+                        if slug not in existing_slugs and slug not in candidate_set:
+                            candidates.append(slug)
+                            candidate_set.add(slug)
+                    print(f"Published sitemap: {len(sitemap_category_urls)} listing pages, {len(set(sitemap_game_slugs))} game URLs")
+                except Exception as error:
+                    scan_errors.append({"url": f"{CRAZYGAMES_BASE}/robots.txt", "error": str(error)})
+                    print(f"  failed: {error}")
+                continue
             # Expand one published category at a time, stopping once the target is met.
             url = next_urls[0]
             scanned_urls.add(url)
@@ -501,8 +567,10 @@ def main():
                 "resumed_from_count": len(previous_games),
                 "checked": checked,
                 "checked_slugs": sorted(checked_slugs),
-                "scanned_urls": sorted(scanned_urls),
-                "scan_errors": scan_errors,
+                "scanned_urls": sorted(scanned_urls | set(previous_batch.get("scanned_urls", []))),
+                "sitemap_category_urls": sitemap_category_urls,
+                "sitemap_game_candidates": len(set(sitemap_game_slugs)),
+                "scan_errors": previous_batch.get("scan_errors", []) + scan_errors,
                 "added_count": len(imported),
                 "added_slugs": [game["slug"] for game in imported],
                 "skipped": skipped,
