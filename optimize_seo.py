@@ -3,8 +3,8 @@ import json
 import os
 import re
 from bs4 import BeautifulSoup
-from generate_static_pages import game_guide, build_original_summary, build_unique_page_title, site_absolute_url
-from site_icons import SOCIAL_IMAGE, SOCIAL_IMAGE_ALT, ensure_site_icons, ensure_social_meta
+from generate_static_pages import game_guide, build_original_summary, build_unique_page_title, site_absolute_url, write_cf_headers
+from site_icons import SOCIAL_IMAGE, SOCIAL_IMAGE_ALT, ensure_discovery_links, ensure_site_icons, ensure_social_meta, write_site_manifest
 
 SITE_URL = "https://btwgame.com"
 SITE_IMAGE = f"{SITE_URL}/assets/icons/favicon-512x512.png"
@@ -134,14 +134,16 @@ def optimize_index_html():
 
     soup = BeautifulSoup(content, 'html.parser')
     ensure_site_icons(soup)
+    ensure_discovery_links(soup)
     with open('static_html/all_games.json', encoding='utf-8') as catalog_file:
         game_count = len(json.load(catalog_file)['games'])
-    home_description = f"Explore {game_count:,} free browser games at BTW game. Find game controls, play guides, and action, puzzle, racing, sports, and casual games."
+    home_title = "BTW game - Play Free Online Browser Games"
+    home_description = f"Play {game_count:,} free browser games on BTW game. Explore action, puzzle, racing, sports, and casual games with controls and play notes."
 
     # Update title
     title_tag = soup.find('title')
     if title_tag:
-        title_tag.string = "BTW game - Free Online Games for Quick Breaks"
+        title_tag.string = home_title
 
     # Update meta description
     meta_desc = soup.find('meta', attrs={'name': 'description'})
@@ -156,7 +158,7 @@ def optimize_index_html():
     # Update Open Graph tags
     og_title = soup.find('meta', attrs={'property': 'og:title'})
     if og_title:
-        og_title['content'] = "BTW game - Free Online Games for Quick Breaks"
+        og_title['content'] = home_title
 
     og_desc = soup.find('meta', attrs={'property': 'og:description'})
     if og_desc:
@@ -168,7 +170,7 @@ def optimize_index_html():
 
     twitter_title = soup.find('meta', attrs={'name': 'twitter:title'})
     if twitter_title:
-        twitter_title['content'] = "BTW game - Free Online Games for Quick Breaks"
+        twitter_title['content'] = home_title
 
     twitter_desc = soup.find('meta', attrs={'name': 'twitter:description'})
     if twitter_desc:
@@ -179,9 +181,12 @@ def optimize_index_html():
     structured_data = {
         "@context": "https://schema.org",
         "@type": "WebSite",
+        "@id": "https://btwgame.com/#website",
         "name": "BTW game",
+        "alternateName": ["BTW game", "btw game", "By the way, play!"],
         "url": "https://btwgame.com/",
         "description": f"Browser game catalog with {game_count:,} games, controls, and play notes.",
+        "publisher": {"@id": "https://btwgame.com/#organization"},
         "potentialAction": {
             "@type": "SearchAction",
             "target": "https://btwgame.com/games?search={search_term_string}",
@@ -225,6 +230,7 @@ def optimize_games_html():
 
     soup = BeautifulSoup(content, 'html.parser')
     ensure_site_icons(soup)
+    ensure_discovery_links(soup)
 
     # Update title
     title_tag = soup.find('title')
@@ -282,6 +288,7 @@ def optimize_game_pages():
 
         soup = BeautifulSoup(content, 'html.parser')
         ensure_site_icons(soup)
+        ensure_discovery_links(soup)
 
         # Update title
         title_tag = soup.find('title')
@@ -336,26 +343,27 @@ def generate_xml_sitemap():
 
 
 def optimize_robots_txt():
-    """Optimize robots.txt for better crawling"""
+    """Optimize robots.txt for search engines and AI search crawlers."""
     print("🔧 Optimizing robots.txt...")
 
-    robots_content = '''User-agent: *
+    robots_content = '''# Content preferences for search engines and AI systems
+Content-Signal: search=yes,ai-input=yes,ai-train=yes,use=full
+
+User-agent: *
 Allow: /
-
-# Sitemap
-Sitemap: https://btwgame.com/sitemap.xml
-Sitemap: https://btwgame.com/sitemap.txt
-
-# Allow indexing of all game pages
 Allow: /games/
 Allow: /games
-
-# Allow render assets for search engines
+Allow: /best/
+Allow: /categories/
 Allow: /assets/js/
 Allow: /assets/css/
+Allow: /assets/data/catalog-index.json
+Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /*.json$
+Disallow: /md/
 
-# Allow common search engine bots
+# Search engines
 User-agent: Googlebot
 Allow: /
 
@@ -364,6 +372,41 @@ Allow: /
 
 User-agent: Slurp
 Allow: /
+
+# AI search & assistant crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemaps
+Sitemap: https://btwgame.com/sitemap.xml
+Sitemap: https://btwgame.com/sitemap.txt
 '''
 
     with open('static_html/robots.txt', 'w', encoding='utf-8') as f:
@@ -375,6 +418,8 @@ def main():
     print("🚀 Starting SEO optimization...")
 
     # Run all optimizations
+    write_site_manifest()
+    write_cf_headers()
     optimize_index_html()
     optimize_games_html()
     optimize_game_pages()

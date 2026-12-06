@@ -1,0 +1,81 @@
+# All Free Online Browser Games | BTW game
+
+Canonical URL: https://btwgame.com/games
+Browse 2,383 free browser games across 33 categories.
+
+## Categories
+- [Action](https://btwgame.com/categories/action)
+- [Adventure](https://btwgame.com/categories/adventure)
+- [Arcade](https://btwgame.com/categories/arcade)
+- [Puzzle](https://btwgame.com/categories/puzzle)
+- [Match & Merge](https://btwgame.com/categories/match-and-merge)
+- [Mahjong & Card](https://btwgame.com/categories/mahjong-and-card)
+- [Word & Trivia](https://btwgame.com/categories/word-and-trivia)
+- [Racing](https://btwgame.com/categories/racing)
+- [Driving](https://btwgame.com/categories/driving)
+- [Parking](https://btwgame.com/categories/parking)
+- [Sports](https://btwgame.com/categories/sports)
+- [Soccer](https://btwgame.com/categories/soccer)
+- [Basketball](https://btwgame.com/categories/basketball)
+- [Shooter](https://btwgame.com/categories/shooter)
+- [Sniper](https://btwgame.com/categories/sniper)
+- [Horror](https://btwgame.com/categories/horror)
+- [Survival](https://btwgame.com/categories/survival)
+- [Parkour](https://btwgame.com/categories/parkour)
+- [Obby](https://btwgame.com/categories/obby)
+- [Platformer](https://btwgame.com/categories/platformer)
+- [Runner](https://btwgame.com/categories/runner)
+- [Simulation](https://btwgame.com/categories/simulation)
+- [Management](https://btwgame.com/categories/management)
+- [Idle & Clicker](https://btwgame.com/categories/idle-and-clicker)
+- [Cooking](https://btwgame.com/categories/cooking)
+- [Dress Up](https://btwgame.com/categories/dress-up)
+- [Beauty](https://btwgame.com/categories/beauty)
+- [Two Player](https://btwgame.com/categories/two-player)
+- [Multiplayer](https://btwgame.com/categories/multiplayer)
+- [io Games](https://btwgame.com/categories/io-games)
+- [Strategy](https://btwgame.com/categories/strategy)
+- [Tower Defense](https://btwgame.com/categories/tower-defense)
+- [Casual](https://btwgame.com/categories/casual)
+
+## Top Games
+- [Bloxd.io](https://btwgame.com/games/bloxdhop-io) — Two Player
+- [Space Waves](https://btwgame.com/games/space-waves) — Arcade
+- [Racing Limits](https://btwgame.com/games/racing-limits) — Two Player
+- [Ragdoll Archers](https://btwgame.com/games/ragdoll-archers) — Shooter
+- [EvoWars.io](https://btwgame.com/games/evowarsio) — io Games
+- [BuildNow GG](https://btwgame.com/games/buildnow-gg) — Two Player
+- [Cubes 2048.io](https://btwgame.com/games/cubes-2048-io) — Management
+- [Traffic Rider](https://btwgame.com/games/traffic-rider-vvq) — Racing
+- [Sky Riders](https://btwgame.com/games/sky-riders-buk) — Driving
+- [Rally Racer Dirt](https://btwgame.com/games/rally-racer-dirt) — Two Player
+- [Count Masters: Stickman Games](https://btwgame.com/games/count-masters-stickman-games) — Runner
+- [Geometry Game](https://btwgame.com/games/geometry-dash-online) — Platformer
+- [Miniblox](https://btwgame.com/games/miniblox) — Two Player
+- [Night City Racing](https://btwgame.com/games/night-city-racing) — Two Player
+- [Thief Puzzle](https://btwgame.com/games/thief-puzzle) — Strategy
+- [Man Runner 2048](https://btwgame.com/games/man-runner-2048) — Runner
+- [Capybara Clicker](https://btwgame.com/games/capybara-clicker) — Idle & Clicker
+- [Holey.io Battle Royale](https://btwgame.com/games/holey-io-battle-royale) — Management
+- [MX Offroad Master](https://btwgame.com/games/mx-offroad-master) — Two Player
+- [Classic Sudoku](https://btwgame.com/games/classic-sudoku) — Puzzle
+- [Bullet Force](https://btwgame.com/games/bullet-force-multiplayer) — Shooter
+- [Supermarket Simulator: Store Manager](https://btwgame.com/games/supermarket-simulator-cashier-game) — Management
+- [Geometry Jump](https://btwgame.com/games/geometr-jump) — Platformer
+- [Squid Game Online](https://btwgame.com/games/squid-game-online) — Two Player
+- [Super Star Car](https://btwgame.com/games/super-star-car) — Racing
+- [SkillWarz](https://btwgame.com/games/skillwarz) — Two Player
+- [8 Ball Billiards Classic](https://btwgame.com/games/8-ball-billiards-classic) — Mahjong & Card
+- [Guess Their Answer](https://btwgame.com/games/guess-their-answer) — Word & Trivia
+- [Planet Smash Destruction](https://btwgame.com/games/solar-smash) — Shooter
+- [Crazy Flips 3D](https://btwgame.com/games/crazy-flips-3d) — Sports
+- [Bridge Race](https://btwgame.com/games/bridge-race) — Racing
+- [Mr. Racer - Car Racing](https://btwgame.com/games/mr-racer-car-racing) — Racing
+- [Stickman Destruction 3 Heroes](https://btwgame.com/games/stickman-destruction-3-heroes) — Action
+- [Super Bike The Champion](https://btwgame.com/games/super-bike-the-champion) — Racing
+- [WorldGuessr Free GeoGuessr](https://btwgame.com/games/worldguessr) — Word & Trivia
+- [Sandbox City](https://btwgame.com/games/sandbox-city-cars-zombies-ragdolls) — Horror
+- [Crazy Roll 3D](https://btwgame.com/games/crazy-roll-3d) — Two Player
+- [Italian Brainrot Clicker Game](https://btwgame.com/games/italian-brainrot-clicker-usp) — Idle & Clicker
+- [Pixel Warfare](https://btwgame.com/games/pixel-warfare) — Two Player
+- [Words of Wonders](https://btwgame.com/games/words-of-wonders) — Word & Trivia

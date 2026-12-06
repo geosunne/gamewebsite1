@@ -1,0 +1,48 @@
+# Free parkour games | BTW game
+
+Canonical URL: https://btwgame.com/categories/parkour
+Total games in category: 77
+
+Parkour games focus on jumps, timing, routes, obstacles, and retries. They are ideal when you want movement skill without a long tutorial.
+
+## Popular Games
+- [Bloxd.io](https://btwgame.com/games/bloxdhop-io)
+- [Miniblox](https://btwgame.com/games/miniblox)
+- [Obby World: Squid Escape](https://btwgame.com/games/obby-world-squid-escape)
+- [Sniper Shot: Bullet Time](https://btwgame.com/games/sniper-shot-bullet-time)
+- [Ninja Parkour Multiplayer](https://btwgame.com/games/ninja-parkour-multiplayer)
+- [Rooftop Run](https://btwgame.com/games/rooftop-run)
+- [OvO Online](https://btwgame.com/games/ovo-online)
+- [Sprunky Incredibox Mods](https://btwgame.com/games/sprunky-incredibox-mods)
+- [Mega Parkour: Obby Escape Run](https://btwgame.com/games/mega-parkour-obby-escape-run)
+- [Italian Brainrot Survive Parkour](https://btwgame.com/games/italian-brainrot-survive-parkour)
+- [Obby Survive Parkour](https://btwgame.com/games/obby-survive-parkour)
+- [Noob: Zombie Prison Escape](https://btwgame.com/games/noob-zombie-prison-escape)
+- [Find The Pets](https://btwgame.com/games/find-the-pets-cph)
+- [Stickman Parkour](https://btwgame.com/games/stickman-parkour)
+- [Blocky Parkour Ninja](https://btwgame.com/games/blocky-parkour-ninja)
+- [Backflip Dive 3D](https://btwgame.com/games/backflip-dive-3d)
+- [Obby Tower Parkour Climb](https://btwgame.com/games/obby-tower-parkour-climb)
+- [Only Up Parkour](https://btwgame.com/games/only-up-parkour)
+- [Cat Warrior Parkour](https://btwgame.com/games/cat-warrior-parkour)
+- [Hot Lava Floor](https://btwgame.com/games/hot-lava-floor)
+- [Ninja Obby Parkour](https://btwgame.com/games/ninja-obby-parkour)
+- [Parkour Block 3D](https://btwgame.com/games/parkour-block-3d)
+- [Vex X3M 2](https://btwgame.com/games/vex-x3m-2)
+- [Only Up or Lava](https://btwgame.com/games/only-up-or-lava)
+- [Italian Brainrot Bike Rush](https://btwgame.com/games/italian-brainrot-bike-rush)
+- [Dead Rush](https://btwgame.com/games/dead-rush)
+- [Shape Havoc](https://btwgame.com/games/shape-havoc)
+- [Street Run Chaser](https://btwgame.com/games/street-run-chaser)
+- [Stunt Skateboard](https://btwgame.com/games/stunt-skateboard)
+- [Ski Master - Racing Game](https://btwgame.com/games/ski-master)
+
+## Obby and obstacle games
+Fail, restart, and improve the route through visible platforms and hazards.
+
+## Speed and rhythm
+Some parkour games feel closer to runner or rhythm games where timing matters most.
+
+## FAQ
+- **Are parkour games hard?** They can be, but quick restarts make them easy to practice.
+- **What categories are close to parkour?** Action, Adventure, and Casual all overlap with parkour games.

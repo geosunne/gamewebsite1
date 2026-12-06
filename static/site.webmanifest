@@ -1,0 +1,28 @@
+{
+  "name": "BTW game - Free Online Browser Games",
+  "short_name": "BTW game",
+  "description": "Free browser games for quick breaks. Play action, puzzle, racing, sports, and casual games directly in your browser.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f9ff",
+  "theme_color": "#f05a3f",
+  "icons": [
+    {
+      "src": "/assets/icons/favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icons/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

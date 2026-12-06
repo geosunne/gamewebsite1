@@ -101,6 +101,17 @@ class StaticHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
             return
 
         path = unquote(parsed_path.path)
+        clean_route = '/' if path in ('', '/') else path.rstrip('/').removesuffix('.html')
+        md_target = self.resolve_markdown_negotiation(clean_route)
+        if md_target:
+            self.send_response(200)
+            self.send_header('Content-type', 'text/markdown; charset=utf-8')
+            self.send_header('Vary', 'Accept')
+            self.end_headers()
+            if include_body:
+                with open(md_target, 'rb') as f:
+                    self.wfile.write(f.read())
+            return
 
         # Remove leading slash for file system
         if path.startswith('/'):
@@ -128,7 +139,12 @@ class StaticHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
         # Check if file exists
         if os.path.isfile(full_path):
             # Determine MIME type
-            mime_type, _ = mimetypes.guess_type(full_path)
+            if path in ('llms.txt', 'llms-full.txt') or path.endswith('.md'):
+                mime_type = 'text/markdown; charset=utf-8'
+            elif path.endswith('.webmanifest'):
+                mime_type = 'application/manifest+json; charset=utf-8'
+            else:
+                mime_type, _ = mimetypes.guess_type(full_path)
             if mime_type is None:
                 if path.endswith('.html'):
                     mime_type = 'text/html'
@@ -144,6 +160,8 @@ class StaticHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
             # Send response
             self.send_response(200)
             self.send_header('Content-type', mime_type)
+            if self.has_markdown_mirror(clean_route):
+                self.send_header('Vary', 'Accept')
             self.end_headers()
 
             # Read and send file content
@@ -153,6 +171,38 @@ class StaticHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
         else:
             # Send 404 with custom page
             self.send_404(include_body)
+
+    def markdown_mirror_path(self, clean_route):
+        mapping = {
+            '/': 'static_html/md/index.md',
+            '/games': 'static_html/md/games.md',
+            '/about': 'static_html/md/about.md',
+            '/contact': 'static_html/md/contact.md',
+            '/privacy': 'static_html/md/privacy.md',
+            '/terms': 'static_html/md/terms.md',
+            '/editorial-policy': 'static_html/md/editorial-policy.md',
+        }
+        if clean_route in mapping:
+            return mapping[clean_route]
+        if clean_route.startswith('/best/') or clean_route.startswith('/categories/'):
+            candidate = os.path.join('static_html', 'md', clean_route.lstrip('/') + '.md')
+            return candidate
+        return None
+
+    def has_markdown_mirror(self, clean_route):
+        candidate = self.markdown_mirror_path(clean_route)
+        return bool(candidate and os.path.isfile(candidate))
+
+    def resolve_markdown_negotiation(self, clean_route):
+        accept = (self.headers.get('Accept') or '').lower()
+        if 'text/markdown' not in accept:
+            return None
+        if 'text/html' in accept and accept.index('text/html') < accept.index('text/markdown'):
+            return None
+        candidate = self.markdown_mirror_path(clean_route)
+        if candidate and os.path.isfile(candidate):
+            return candidate
+        return None
 
     def get_clean_url_redirect(self, parsed_path):
         """Return clean URL target for legacy .html paths."""

@@ -1,53 +1,76 @@
 # BTW game
 
-BTW game means By the way, play! It is a free browser-game catalog for quick breaks, casual players, kids, and students.
+> BTW game means By the way, play! It is a free browser-game catalog for quick breaks, casual players, kids, and students.
 
-Canonical site: https://btwgame.com
-Sitemap: https://btwgame.com/sitemap.xml
-All games: https://btwgame.com/games
+- Canonical site: https://btwgame.com/
+- Full LLM reference: https://btwgame.com/llms-full.txt
+- Sitemap: https://btwgame.com/sitemap.xml
+- All games catalog: https://btwgame.com/games (2,383 browser games across 33 categories)
+- Markdown content negotiation: send `Accept: text/markdown` on `/`, `/games`, `/best/*`, `/categories/*`, and site policy pages.
 
-Important pages:
-- https://btwgame.com/about
-- https://btwgame.com/editorial-policy
-- https://btwgame.com/best/free-online-games
-- https://btwgame.com/best/browser-games-for-school
-- https://btwgame.com/best/quick-games
-- https://btwgame.com/best/mobile-browser-games
-- https://btwgame.com/best/no-download-games
+## Core & Best-Game Guides
+- [About BTW game](https://btwgame.com/about): Brand mission and how the catalog works.
+- [Editorial Policy](https://btwgame.com/editorial-policy): Ranking transparency, NEW window (14 days), and verification scope.
+- [Contact](https://btwgame.com/contact): Report broken embeds or publisher inquiries.
+- [Best free online games](https://btwgame.com/best/free-online-games): Find free browser games on BTW game, with controls, source details, and game-specific play notes.
+- [Best Unblocked Browser Games](https://btwgame.com/best/unblocked-games): Play free HTML5 browser games on desktop and Chromebook with no downloads from BTW game, clear controls, and quick breaks.
+- [Best browser games for school breaks](https://btwgame.com/best/browser-games-for-school): Quick browser games for students and school breaks, with simple controls and short sessions.
+- [Best quick games](https://btwgame.com/best/quick-games): Quick games for short breaks, fast retries, and instant browser play on BTW game.
+- [Best mobile browser games](https://btwgame.com/best/mobile-browser-games): Mobile-friendly browser games that are easy to sample on phones, tablets, and desktop browsers.
+- [Best no-download games](https://btwgame.com/best/no-download-games): No-download games that open directly in the browser for fast free play on BTW game.
+- [Best Two-Player Browser Games](https://btwgame.com/best/two-player-games): Play free two-player and local multiplayer browser games with a friend on one keyboard or online at BTW game.
+- [Best Free .io Browser Games](https://btwgame.com/best/io-games): Jump into fast-paced free .io browser games with instant lobbies, arena action, and quick restarts on BTW game.
 
-Main categories:
-- https://btwgame.com/categories/action
-- https://btwgame.com/categories/adventure
-- https://btwgame.com/categories/arcade
-- https://btwgame.com/categories/puzzle
-- https://btwgame.com/categories/match-and-merge
-- https://btwgame.com/categories/mahjong-and-card
-- https://btwgame.com/categories/word-and-trivia
-- https://btwgame.com/categories/racing
-- https://btwgame.com/categories/driving
-- https://btwgame.com/categories/parking
-- https://btwgame.com/categories/sports
-- https://btwgame.com/categories/soccer
-- https://btwgame.com/categories/basketball
-- https://btwgame.com/categories/shooter
-- https://btwgame.com/categories/sniper
-- https://btwgame.com/categories/horror
-- https://btwgame.com/categories/survival
-- https://btwgame.com/categories/parkour
-- https://btwgame.com/categories/obby
-- https://btwgame.com/categories/platformer
-- https://btwgame.com/categories/runner
-- https://btwgame.com/categories/simulation
-- https://btwgame.com/categories/management
-- https://btwgame.com/categories/idle-and-clicker
-- https://btwgame.com/categories/cooking
-- https://btwgame.com/categories/dress-up
-- https://btwgame.com/categories/beauty
-- https://btwgame.com/categories/two-player
-- https://btwgame.com/categories/multiplayer
-- https://btwgame.com/categories/io-games
+## All Categories (33)
+- [Action](https://btwgame.com/categories/action) (649 games): Action games on BTW game focus on quick decisions, movement, timing, and short bursts of pressure. Open a game, learn the controls, and jump into a fast browser session.
+- [Adventure](https://btwgame.com/categories/adventure) (54 games): Adventure games are about exploring, escaping, solving problems, and discovering what happens next. They fit casual players who want a quick journey with browser-friendly controls.
+- [Arcade](https://btwgame.com/categories/arcade) (327 games): Arcade games are quick to understand, fast to replay, and built around simple goals that feel good in short browser sessions.
+- [Puzzle](https://btwgame.com/categories/puzzle) (714 games): Puzzle games give you a slower browser break: match pieces, solve patterns, plan moves, and look for the cleanest answer.
+- [Match & Merge](https://btwgame.com/categories/match-and-merge) (356 games): Match and merge games are about spotting patterns, combining pieces, clearing boards, and building satisfying chains.
+- [Mahjong & Card](https://btwgame.com/categories/mahjong-and-card) (100 games): Mahjong, solitaire, chess, and card-style games give you slower decisions, clear boards, and familiar rules in the browser.
+- [Word & Trivia](https://btwgame.com/categories/word-and-trivia) (50 games): Word and trivia games focus on letters, clues, questions, memory, and quick knowledge checks.
+- [Racing](https://btwgame.com/categories/racing) (350 games): Racing games are built for speed, clean turns, stunts, traffic runs, and quick restarts. Pick a car, bike, or vehicle game and play instantly.
+- [Driving](https://btwgame.com/categories/driving) (266 games): Driving games cover cars, trucks, buses, bikes, taxis, traffic runs, drifting, and open vehicle challenges.
+- [Parking](https://btwgame.com/categories/parking) (22 games): Parking games are precise driving challenges where turns, timing, spacing, and careful movement matter.
+- [Sports](https://btwgame.com/categories/sports) (108 games): Sports games turn familiar rules into quick browser matches, shots, races, and arcade-style competitions.
+- [Soccer](https://btwgame.com/categories/soccer) (50 games): Soccer games turn shots, passes, penalties, tournaments, and arcade matches into fast browser play.
+- [Basketball](https://btwgame.com/categories/basketball) (28 games): Basketball games focus on shots, hoops, timing, dunks, arcade matches, and quick scoring challenges.
+- [Shooter](https://btwgame.com/categories/shooter) (309 games): Shooter games focus on aim, awareness, and fast reactions. The best first picks have clear controls and quick rounds.
+- [Sniper](https://btwgame.com/categories/sniper) (34 games): Sniper games slow shooter play down into aim, timing, target selection, and accuracy challenges.
+- [Horror](https://btwgame.com/categories/horror) (102 games): Horror games use suspense, monsters, escape routes, haunted spaces, and tense moments for players who want a scarier challenge.
+- [Survival](https://btwgame.com/categories/survival) (263 games): Survival games focus on staying alive, adapting, fighting hazards, collecting resources, or outlasting enemies.
+- [Parkour](https://btwgame.com/categories/parkour) (77 games): Parkour games focus on jumps, timing, routes, obstacles, and retries. They are ideal when you want movement skill without a long tutorial.
+- [Obby](https://btwgame.com/categories/obby) (26 games): Obby games are obstacle-course challenges built around jumps, routes, timing, and frequent retries.
+- [Platformer](https://btwgame.com/categories/platformer) (135 games): Platformer games focus on jumping, routes, hazards, timing, and moving through stages with readable controls.
+- [Runner](https://btwgame.com/categories/runner) (181 games): Runner games are built around movement, dodging, collecting, and quick reactions through a forward-moving challenge.
+- [Simulation](https://btwgame.com/categories/simulation) (358 games): Simulation games let you try a role, vehicle, job, or small world. They are good when you want control and discovery instead of constant pressure.
+- [Management](https://btwgame.com/categories/management) (182 games): Management games are about running systems, upgrading businesses, serving customers, organizing resources, and making better choices over time.
+- [Idle & Clicker](https://btwgame.com/categories/idle-and-clicker) (243 games): Idle and clicker games turn taps, upgrades, and small choices into steady progress you can check in short sessions.
+- [Cooking](https://btwgame.com/categories/cooking) (48 games): Cooking games are about timing, orders, recipes, and serving customers. They are playful routine games with clear goals and quick feedback.
+- [Dress Up](https://btwgame.com/categories/dress-up) (83 games): Dress up games focus on outfits, styling, characters, colors, and playful fashion choices.
+- [Beauty](https://btwgame.com/categories/beauty) (72 games): Beauty games cover makeup, salons, nails, spa routines, makeovers, and creative styling.
+- [Two Player](https://btwgame.com/categories/two-player) (141 games): Two player games are made for shared play, local duels, quick matches, and competitive rounds with simple controls.
+- [Multiplayer](https://btwgame.com/categories/multiplayer) (221 games): Multiplayer games focus on shared competition, online arenas, co-op moments, and fast browser rounds.
+- [io Games](https://btwgame.com/categories/io-games) (19 games): Io games are quick competitive browser games with simple rules and fast restarts. They work well for short sessions and easy sharing.
+- [Strategy](https://btwgame.com/categories/strategy) (433 games): Strategy games ask you to plan, react, defend, build, or choose the next move. They are useful when you want more thinking in a browser game.
+- [Tower Defense](https://btwgame.com/categories/tower-defense) (86 games): Tower defense games ask you to place, upgrade, and plan defenses against waves of enemies or hazards.
+- [Casual](https://btwgame.com/categories/casual) (617 games): Casual games are simple to open, easy to understand, and good for short breaks at home, school, or between tasks.
 
-Content notes:
-- Games are intended for free browser play.
-- Game pages include category, controls when available, FAQ, and related games.
-- Best-game pages are recommendation guides based on category fit, quick access, and casual play usefulness.
+## Popular Browser Games
+- [Bloxd.io](https://btwgame.com/games/bloxdhop-io) — Two Player
+- [Space Waves](https://btwgame.com/games/space-waves) — Arcade
+- [Racing Limits](https://btwgame.com/games/racing-limits) — Two Player
+- [Ragdoll Archers](https://btwgame.com/games/ragdoll-archers) — Shooter
+- [EvoWars.io](https://btwgame.com/games/evowarsio) — io Games
+- [BuildNow GG](https://btwgame.com/games/buildnow-gg) — Two Player
+- [Cubes 2048.io](https://btwgame.com/games/cubes-2048-io) — Management
+- [Traffic Rider](https://btwgame.com/games/traffic-rider-vvq) — Racing
+- [Sky Riders](https://btwgame.com/games/sky-riders-buk) — Driving
+- [Rally Racer Dirt](https://btwgame.com/games/rally-racer-dirt) — Two Player
+- [Count Masters: Stickman Games](https://btwgame.com/games/count-masters-stickman-games) — Runner
+- [Geometry Game](https://btwgame.com/games/geometry-dash-online) — Platformer
+
+## Content & Accuracy Notes
+- Browsing BTW game requires no account and no site download; individual third-party game providers may have their own account or device requirements.
+- Game pages provide category placement, controls when confirmed from source listings, device support notes, FAQ, and related games.
+- Unconfirmed controls are explicitly labeled as awaiting confirmation rather than invented.

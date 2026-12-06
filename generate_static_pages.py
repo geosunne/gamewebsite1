@@ -18,7 +18,16 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from catalog_quality import clean_source_text, normalize_source_metrics, catalog_popularity, source_rating, has_blocked_embed, apply_catalog_provenance, catalog_datetime, merge_catalog_record
 from site_content_dates import seed_content_dates
-from site_icons import BRAND_MARK, SOCIAL_IMAGE, SOCIAL_IMAGE_ALT, render_site_icons, render_social_meta, copy_root_favicon
+from site_icons import (
+    BRAND_MARK,
+    SOCIAL_IMAGE,
+    SOCIAL_IMAGE_ALT,
+    copy_root_favicon,
+    render_discovery_links,
+    render_site_icons,
+    render_social_meta,
+    write_site_manifest,
+)
 from site_retirements import write_retired_game_routes
 
 with Path(__file__).with_name("game_content_overrides.json").open(encoding="utf-8") as guide_file:
@@ -30,8 +39,9 @@ BASE_URL = "http://localhost:8000"
 SITE_URL = "https://btwgame.com"
 SITE_NAME = "BTW game"
 SITE_IMAGE = f"{SITE_URL}/assets/icons/favicon-512x512.png"
-INITIAL_CATALOG_CARD_COUNT = 120
-CATALOG_PAGE_SIZE = 120
+INITIAL_CATALOG_CARD_COUNT = 60
+CATALOG_PAGE_SIZE = 60
+CATEGORY_INITIAL_CARD_COUNT = 96
 THUMBNAIL_CACHE_DIR = "static/assets/thumbnails"
 THUMBNAIL_WIDTH = 320
 THUMBNAIL_HEIGHT = 200
@@ -250,10 +260,13 @@ GEO_STATIC_PAGES = [
     "/terms",
     "/editorial-policy",
     "/best/free-online-games",
+    "/best/unblocked-games",
     "/best/browser-games-for-school",
     "/best/quick-games",
     "/best/mobile-browser-games",
     "/best/no-download-games",
+    "/best/two-player-games",
+    "/best/io-games",
 ]
 
 BEST_PAGE_DEFINITIONS = [
@@ -273,6 +286,25 @@ BEST_PAGE_DEFINITIONS = [
         "faq": [
             ("Are these online games free?", "Yes. BTW game focuses on free browser games that can be opened without a download."),
             ("Do I need an account?", "You can browse BTW game without an account. Individual game providers may require an account to play."),
+        ],
+    },
+    {
+        "slug": "unblocked-games",
+        "title": "Best Unblocked Browser Games",
+        "description": "Play free HTML5 browser games on desktop and Chromebook with no downloads from BTW game, clear controls, and quick breaks.",
+        "h1": "Best unblocked browser games",
+        "intro": "These HTML5 browser games open directly in modern desktop and Chromebook browsers without installing plugins or launchers from BTW game. Always follow your school, library, or workplace rules.",
+        "selectors": {
+            "categories": ["Puzzle", "Casual", "Arcade", "Runner", "Word & Trivia", "Sports"],
+        },
+        "sections": [
+            ("Built for standard web browsers", "Every pick on this page runs through standard HTML5 browser embeds rather than Flash or desktop installers, making them practical for quick breaks on laptops and Chromebooks."),
+            ("Easy to pause and resume", "Puzzle, word, arcade, and casual titles let you jump in for a few minutes and step away cleanly when break time ends."),
+        ],
+        "faq": [
+            ("Do these browser games require downloads or plugins?", "No. BTW game lists HTML5 browser games that open directly inside modern web browsers without installing software from our site."),
+            ("Can I play these games on a Chromebook?", "Most picks work on desktop and Chromebook browsers, though individual game compatibility and local network policies depend on the provider and your device settings."),
+            ("Do I need an account to browse BTW game?", "No account is needed to browse BTW game. Individual third-party game providers may offer optional or required accounts."),
         ],
     },
     {
@@ -345,6 +377,42 @@ BEST_PAGE_DEFINITIONS = [
         "faq": [
             ("What is a no-download game?", "A no-download game opens in the browser without installing a separate app from BTW game."),
             ("Are no-download games free?", "The games listed on BTW game are presented as free browser games."),
+        ],
+    },
+    {
+        "slug": "two-player-games",
+        "title": "Best Two-Player Browser Games",
+        "description": "Play free two-player and local multiplayer browser games with a friend on one keyboard or online at BTW game.",
+        "h1": "Best two-player browser games",
+        "intro": "Two-player browser games make it easy to jump into head-to-head sports, racing, and party matches with a friend right from the browser.",
+        "selectors": {
+            "categories": ["Two Player", "Multiplayer", "Sports", "Racing"],
+        },
+        "sections": [
+            ("Shared keyboard & quick matches", "Many two-player titles use WASD for player one and arrow keys for player two, so you can start a match in seconds."),
+            ("Competitive & cooperative picks", "Browse sports duels, chaotic physics battles, and quick racing heats depending on how competitive you want the session to be."),
+        ],
+        "faq": [
+            ("Can two people play on one keyboard?", "Many two-player browser games support shared-keyboard controls like WASD and Arrow keys. Check each game's controls card before starting."),
+            ("Are these two-player games free to play?", "Yes. These picks open as free browser games without downloading an installer from BTW game."),
+        ],
+    },
+    {
+        "slug": "io-games",
+        "title": "Best Free .io Browser Games",
+        "description": "Jump into fast-paced free .io browser games with instant lobbies, arena action, and quick restarts on BTW game.",
+        "h1": "Best free .io browser games",
+        "intro": ".io games are lightweight multiplayer arena games built for fast matchmaking, clear progression loops, and instant restarts right in your browser.",
+        "selectors": {
+            "categories": ["io Games", "Multiplayer", "Action", "Shooter"],
+        },
+        "sections": [
+            ("Instant arena loops", "Good .io games drop you straight into the arena with simple movement rules and clear visual feedback."),
+            ("Tips for new rounds", "Use your first minute to test camera speed, movement responsiveness, and safe farming routes before taking risky fights."),
+        ],
+        "faq": [
+            ("What are .io games?", ".io games are browser-based multiplayer or arena games designed for quick rounds, simple controls, and fast restarts."),
+            ("Do .io games require an account?", "You can browse BTW game without an account. Some individual multiplayer game providers offer optional or required accounts for saving progress."),
         ],
     },
 ]
@@ -845,8 +913,18 @@ def build_unique_page_title(title, category_name, slug=None):
     guide = GAME_GUIDES.get(slug, {})
     if guide.get("page_title"):
         return f"{guide['page_title']} | BTW game"
+    clean_title = clean_text(title or "Game")
     category = clean_text(category_name or "Browser")
-    return f"{title} browser guide and quick play notes | BTW game"
+    candidates = [
+        f"Play {clean_title} Online Free - {category} Game | BTW game",
+        f"Play {clean_title} Online Free | BTW game",
+        f"{clean_title} - Free Online Game | BTW game",
+        f"{clean_title} | BTW game",
+    ]
+    for candidate in candidates:
+        if len(candidate) <= 60:
+            return candidate
+    return candidates[-1]
 
 def describe_play_style(category_name, tags):
     tag_text = ", ".join(clean_text(tag).lower() for tag in (tags or [])[:3] if tag)
@@ -1555,8 +1633,9 @@ def render_header(active=""):
             <ul class="nav-links" id="navLinks">
                 <li><a href="/"{' aria-current="page"' if active == 'home' else ''}>Home</a></li>
                 <li><a href="/games"{' aria-current="page"' if active == 'games' else ''}>All games</a></li>
+                <li><a href="/best/free-online-games"{' aria-current="page"' if active == 'best' else ''}>Best games</a></li>
+                <li><a href="/best/unblocked-games"{' aria-current="page"' if active == 'unblocked' else ''}>Unblocked</a></li>
                 <li><a href="/games?filter=new">New</a></li>
-                <li><a href="/games?filter=featured">Featured</a></li>
             </ul>
         </nav>
     </header>
@@ -1571,10 +1650,18 @@ def render_footer():
                 <li><a href="/">Home</a></li>
                 <li><a href="/games">All games</a></li>
                 <li><a href="/best/free-online-games">Best games</a></li>
+                <li><a href="/best/unblocked-games">Unblocked</a></li>
+                <li><a href="/best/browser-games-for-school">School games</a></li>
+                <li><a href="/best/quick-games">Quick games</a></li>
+                <li><a href="/best/mobile-browser-games">Mobile games</a></li>
+                <li><a href="/best/no-download-games">No-download</a></li>
+                <li><a href="/best/two-player-games">Two player</a></li>
+                <li><a href="/best/io-games">.io games</a></li>
                 <li><a href="/about">About</a></li>
                 <li><a href="/editorial-policy">Editorial policy</a></li>
-                <li><a href="/games?filter=new">New games</a></li>
-                <li><a href="/games?filter=featured">Featured</a></li>
+                <li><a href="/contact">Contact</a></li>
+                <li><a href="/privacy">Privacy</a></li>
+                <li><a href="/terms">Terms</a></li>
             </ul>
         </div>
     </footer>
@@ -1601,6 +1688,7 @@ def render_head(title, description, canonical_path, og_image=SOCIAL_IMAGE, extra
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     {render_site_icons()}
+    {render_discovery_links()}
     <meta name="description" content="{html_escape(truncate(description, 160), quote=True)}">
     <meta name="keywords" content="free online games, browser games, BTW game, no download games, instant play games">
     <meta name="author" content="BTW game">
@@ -1635,6 +1723,7 @@ def site_entity_jsonld():
     website_jsonld = {
         "@context": "https://schema.org",
         "@type": "WebSite",
+        "@id": f"{SITE_URL}/#website",
         "name": SITE_NAME,
         "alternateName": ["BTW game", "btw game", "By the way, play!"],
         "url": f"{SITE_URL}/",
@@ -1671,8 +1760,10 @@ def render_side_rail(active_category=None, categories=None):
                 <ul class="rail-links">
                     <li><a href="/"><span class="rail-icon">⌂</span>Home</a></li>
                     <li><a href="/games"><span class="rail-icon">▦</span>All games</a></li>
+                    <li><a href="/best/free-online-games"><span class="rail-icon">★</span>Best games</a></li>
+                    <li><a href="/best/unblocked-games"><span class="rail-icon">✓</span>Unblocked</a></li>
                     <li><a href="/games?filter=new"><span class="rail-icon">✦</span>New games</a></li>
-                    <li><a href="/games?filter=featured"><span class="rail-icon">★</span>Featured</a></li>
+                    <li><a href="/games?filter=featured"><span class="rail-icon">◆</span>Featured</a></li>
                 </ul>
             </section>
             <section class="rail-panel">
@@ -1684,15 +1775,33 @@ def render_side_rail(active_category=None, categories=None):
         </aside>
     '''
 
-def collection_jsonld(name, description, url, games, faq_items=None):
+def breadcrumb_jsonld(items):
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": index + 1,
+                "name": name,
+                "item": item_url,
+            }
+            for index, (name, item_url) in enumerate(items)
+        ],
+    }
+
+def collection_jsonld(name, description, url, games, faq_items=None, breadcrumbs=None):
     scripts = [
         {
             "@context": "https://schema.org",
             "@type": "CollectionPage",
+            "@id": f"{url}#webpage",
             "name": name,
             "description": description,
             "url": url,
-            "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": SITE_URL}
+            "inLanguage": "en",
+            "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            "publisher": {"@id": f"{SITE_URL}/#organization"},
         },
         {
             "@context": "https://schema.org",
@@ -1709,6 +1818,8 @@ def collection_jsonld(name, description, url, games, faq_items=None):
             ]
         }
     ]
+    if breadcrumbs:
+        scripts.append(breadcrumb_jsonld(breadcrumbs))
     if faq_items:
         scripts.append({
             "@context": "https://schema.org",
@@ -1722,10 +1833,7 @@ def collection_jsonld(name, description, url, games, faq_items=None):
                 for question, answer in faq_items
             ]
         })
-    return "\n".join(
-        f'<script type="application/ld+json">{json.dumps(script, ensure_ascii=False)}</script>'
-        for script in scripts
-    )
+    return "\n".join(jsonld_script(script) for script in scripts)
 
 def render_category_guide_html(category, games, available_categories=None):
     guide = category_guide(category)
@@ -1796,11 +1904,8 @@ def render_home_geo_section():
         ("Is BTW game suitable for kids and students?", "BTW game is designed for casual players, kids, and students, but players should follow family or school rules and choose age-appropriate games."),
     ]
     best_links = [
-        ("/best/free-online-games", "Best free online games"),
-        ("/best/browser-games-for-school", "Browser games for school breaks"),
-        ("/best/quick-games", "Quick games"),
-        ("/best/mobile-browser-games", "Mobile browser games"),
-        ("/best/no-download-games", "No-download games"),
+        (f"/best/{item['slug']}", item["title"])
+        for item in BEST_PAGE_DEFINITIONS
     ]
     return f'''
                 <section class="geo-answer-section content-band" aria-labelledby="homeGeoTitle">
@@ -1867,7 +1972,7 @@ def generate_index_page(games):
     extra_jsonld = site_entity_jsonld() + "\n" + jsonld_script(faq_jsonld)
     return f'''<!DOCTYPE html>
 <html lang="en">
-{render_head("BTW game - Free Online Games for Quick Breaks", f"Explore {len(games):,} free browser games at BTW game. Find game controls, play guides, and action, puzzle, racing, sports, and casual games.", "/", SOCIAL_IMAGE, extra_jsonld)}
+{render_head("BTW game - Play Free Online Browser Games", f"Play {len(games):,} free browser games on BTW game. Explore action, puzzle, racing, sports, and casual games with controls and play notes.", "/", SOCIAL_IMAGE, extra_jsonld)}
 <body>
     {render_header("home")}
     <main>
@@ -1877,7 +1982,7 @@ def generate_index_page(games):
                 <section class="content-band game-shelf priority-shelf" aria-labelledby="popular-games-title">
                     <div class="section-header">
                         <div>
-                            <h1 class="section-title" id="popular-games-title">Hot games</h1>
+                            <h1 class="section-title" id="popular-games-title">Free Online Browser Games</h1>
                             <p class="section-note">Popular picks using available source votes, source popularity, and catalog play counts. See our <a href="/editorial-policy">selection notes</a>.</p>
                         </div>
                         <a href="/games" class="view-all-btn">View all</a>
@@ -1906,22 +2011,20 @@ def generate_index_page(games):
 </body>
 </html>'''
 
-def generate_games_page(games):
-    categories = get_all_categories(games)
-    initial_games = games[:INITIAL_CATALOG_CARD_COUNT]
-    game_cards = "\n".join(render_game_card(game, priority=index < 8) for index, game in enumerate(initial_games))
-    catalog_links = render_catalog_links(games)
-    catalog_data = []
+def build_catalog_index_entries(games, categories=None):
+    categories = categories if categories is not None else get_all_categories(games)
+    entries = []
     for game in games:
         title = clean_text(game.get('title') or 'Untitled game')
         slug = normalize_slug(game.get('slug') or game.get('id') or title)
-        catalog_data.append({
+        matched_cats = [category_slug(cat) for cat in categories if matches_category(game, cat)]
+        entries.append({
             "title": title,
             "slug": slug,
             "thumbnail_url": clean_text(game.get('thumbnail_url') or game.get('thumbnail') or ''),
             "category_name": clean_text(game.get('category_name') or game.get('category') or 'Games'),
-            "tags": clean_value(game.get('standardized_tags') or game.get('tags') or []),
-            "description": truncate(game.get('description') or '', 120),
+            "cats": matched_cats,
+            "tags": clean_value(game.get('standardized_tags') or game.get('tags') or [])[:6],
             "rating": source_rating(game),
             "total_plays": game.get('total_plays') or 0,
             "catalog_popularity": catalog_popularity(game),
@@ -1930,7 +2033,22 @@ def generate_games_page(games):
             "is_featured": bool(game.get('is_featured') or game.get('isFeatured')),
             "fallback": get_fallback_label(title),
         })
-    catalog_json = json.dumps(catalog_data, ensure_ascii=False, separators=(',', ':')).replace("</", "<\\/")
+    return entries
+
+def write_catalog_index_json(games, output_dir="static_html"):
+    entries = build_catalog_index_entries(games)
+    target = Path(output_dir) / "assets/data/catalog-index.json"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps(entries, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return entries
+
+def generate_games_page(games):
+    categories = get_all_categories(games)
+    initial_games = games[:INITIAL_CATALOG_CARD_COUNT]
+    game_cards = "\n".join(render_game_card(game, priority=index < 8) for index, game in enumerate(initial_games))
+    catalog_links = render_catalog_links(games)
+    initial_entries = build_catalog_index_entries(initial_games, categories)
+    catalog_json = json.dumps(initial_entries, ensure_ascii=False, separators=(',', ':')).replace("</", "<\\/")
     all_guide = {
         "title": "Free online games by category",
         "intro": "Find browser games for short breaks and casual play. Pick a category and check each game's controls, device support, and play notes.",
@@ -1943,8 +2061,14 @@ def generate_games_page(games):
             ("Which category should I try first?", "Use Action or Parkour for movement, Puzzle for slower thinking, Racing for speed, and Cooking or Casual for lighter play."),
         ],
     }
-    extra_jsonld = collection_jsonld("All Games | BTW game", all_guide["intro"], f"{SITE_URL}/games", games, all_guide["faq"])
-    guide_html = render_category_guide_html("all", games[:24]).replace(category_guide("all").get("title", "Free all games"), all_guide["title"])
+    extra_jsonld = collection_jsonld(
+        "All Games | BTW game",
+        all_guide["intro"],
+        f"{SITE_URL}/games",
+        games,
+        all_guide["faq"],
+        breadcrumbs=[("Home", f"{SITE_URL}/"), ("All Games", f"{SITE_URL}/games")],
+    )
     sections = "\n".join(f'<article class="guide-section"><h3>{html_escape(title)}</h3><p>{html_escape(body)}</p></article>' for title, body in all_guide["sections"])
     guide_html = f'''
         <section class="category-guide" aria-labelledby="categoryGuideTitle">
@@ -1996,7 +2120,7 @@ def generate_games_page(games):
                     <div class="no-results" id="noResults" style="display: none;"><h2>No games found</h2><p>Try a broader search or switch back to All games.</p></div>
                 </section>
                 <details class="catalog-link-index">
-                    <summary>All game links</summary>
+                    <summary>All game links ({len(games)})</summary>
                     <ul>{catalog_links}</ul>
                 </details>
                 {guide_html}
@@ -2008,7 +2132,9 @@ def generate_games_page(games):
     {render_nav_script()}
     <script type="application/json" id="catalogData">{catalog_json}</script>
     <script>
-        const catalogData = JSON.parse(document.getElementById('catalogData').textContent);
+        let catalogData = JSON.parse(document.getElementById('catalogData').textContent);
+        let fullCatalogLoaded = false;
+        const totalCatalogCount = {len(games)};
         const gamesGrid = document.getElementById('gamesGrid');
         const searchInput = document.getElementById('searchInput');
         const sortSelect = document.getElementById('sortSelect');
@@ -2069,7 +2195,7 @@ def generate_games_page(games):
                 }}
                 if (mode === 'featured' && !game.is_featured) return false;
                 if (!query) return true;
-                return [game.title, game.description, game.category_name, ...(game.tags || [])]
+                return [game.title, game.category_name, ...(game.tags || [])]
                     .filter(Boolean)
                     .join(' ')
                     .toLowerCase()
@@ -2082,17 +2208,42 @@ def generate_games_page(games):
         function renderCatalog() {{
             const visibleGames = filteredGames.slice(0, visibleLimit);
             gamesGrid.innerHTML = visibleGames.map(gameCard).join('');
-            resultsCount.textContent = `${{filteredGames.length}} games found`;
+            const isDefaultView = !fullCatalogLoaded && !searchInput.value.trim() && !new URLSearchParams(window.location.search).get('filter');
+            const displayCount = isDefaultView ? totalCatalogCount : filteredGames.length;
+            resultsCount.textContent = `${{displayCount}} games found`;
             noResults.style.display = filteredGames.length ? 'none' : 'block';
-            loadMoreBtn.hidden = visibleLimit >= filteredGames.length;
+            loadMoreBtn.hidden = visibleLimit >= displayCount;
         }}
 
-        loadMoreBtn.addEventListener('click', function() {{
+        async function loadFullCatalog() {{
+            if (fullCatalogLoaded) return;
+            try {{
+                const response = await fetch('/assets/data/catalog-index.json');
+                if (!response.ok) return;
+                const entries = await response.json();
+                if (Array.isArray(entries) && entries.length) {{
+                    catalogData = entries;
+                    fullCatalogLoaded = true;
+                    applyCatalogFilters(false);
+                }}
+            }} catch (error) {{
+                // Keep initial catalog slice when offline.
+            }}
+        }}
+
+        loadMoreBtn.addEventListener('click', async function() {{
+            if (!fullCatalogLoaded) await loadFullCatalog();
             visibleLimit += pageSize;
             renderCatalog();
         }});
-        searchInput.addEventListener('input', () => applyCatalogFilters(true));
-        sortSelect.addEventListener('change', () => applyCatalogFilters(true));
+        searchInput.addEventListener('input', () => {{
+            loadFullCatalog();
+            applyCatalogFilters(true);
+        }});
+        sortSelect.addEventListener('change', () => {{
+            loadFullCatalog();
+            applyCatalogFilters(true);
+        }});
         document.addEventListener('catalog-status-changed', () => applyCatalogFilters(false));
 
         const initialSearch = new URLSearchParams(window.location.search).get('search');
@@ -2105,7 +2256,10 @@ def generate_games_page(games):
         if (initialSearch) {{
             searchInput.value = initialSearch;
         }}
-        applyCatalogFilters(true);
+        if (initialSearch || initialMode) {{
+            applyCatalogFilters(true);
+        }}
+        loadFullCatalog();
     </script>
 </body>
 </html>'''
@@ -2116,11 +2270,69 @@ def generate_category_page(category, games):
     if not category_games:
         return None
     category_games = sorted(category_games, key=catalog_popularity, reverse=True)
-    cards = "\n".join(render_game_card(game, priority=index < 18) for index, game in enumerate(category_games))
+    initial_games = category_games[:CATEGORY_INITIAL_CARD_COUNT]
+    has_more = len(category_games) > CATEGORY_INITIAL_CARD_COUNT
+    cards = "\n".join(render_game_card(game, priority=index < 18) for index, game in enumerate(initial_games))
+    cat_slug = category_slug(category)
     title = f"{guide['title']} | BTW game"
     description = guide["intro"]
-    extra_jsonld = collection_jsonld(title, description, category_full_url(category), category_games, guide["faq"])
+    extra_jsonld = collection_jsonld(
+        title,
+        description,
+        category_full_url(category),
+        category_games,
+        guide["faq"],
+        breadcrumbs=[
+            ("Home", f"{SITE_URL}/"),
+            ("All Games", f"{SITE_URL}/games"),
+            (category, category_full_url(category)),
+        ],
+    )
     categories = get_all_categories(games)
+    load_more_html = f'''
+                    <div class="catalog-actions">
+                        <button class="load-more-btn" id="categoryLoadMoreBtn" type="button">Load more {html_escape(category)} games</button>
+                    </div>''' if has_more else ''
+    link_index_html = f'''
+                <details class="catalog-link-index">
+                    <summary>All {html_escape(category)} game links ({len(category_games)})</summary>
+                    <ul>{render_catalog_links(category_games)}</ul>
+                </details>''' if has_more else ''
+    category_script = f'''
+    <script>
+        (function() {{
+            const btn = document.getElementById('categoryLoadMoreBtn');
+            const grid = document.getElementById('categoryGamesGrid');
+            if (!btn || !grid) return;
+            const categorySlug = {json.dumps(cat_slug)};
+            const pageSize = {CATALOG_PAGE_SIZE};
+            let visible = {len(initial_games)};
+            let allCategoryGames = null;
+            function esc(v) {{
+                return String(v || '').replace(/[&<>"']/g, c => ({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}}[c]));
+            }}
+            function cardHtml(g) {{
+                const img = g.thumbnail_url
+                    ? `<img src="${{esc(g.thumbnail_url)}}" alt="${{esc(g.title)}}" width="{THUMBNAIL_WIDTH}" height="{THUMBNAIL_HEIGHT}" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">`
+                    : '';
+                return `<a class="game-card" href="/games/${{esc(g.slug)}}"><div class="game-thumbnail">${{img}}<div class="thumbnail-fallback" style="${{g.thumbnail_url ? 'display:none;' : ''}}">${{esc(g.fallback || 'PLAY')}}</div><div class="game-info"><h3 class="game-title">${{esc(g.title)}}</h3></div></div></a>`;
+            }}
+            btn.addEventListener('click', async function() {{
+                if (!allCategoryGames) {{
+                    const res = await fetch('/assets/data/catalog-index.json');
+                    if (!res.ok) return;
+                    const data = await res.json();
+                    allCategoryGames = data.filter(g => Array.isArray(g.cats) && g.cats.includes(categorySlug));
+                }}
+                const nextSlice = allCategoryGames.slice(visible, visible + pageSize);
+                if (nextSlice.length) {{
+                    grid.insertAdjacentHTML('beforeend', nextSlice.map(cardHtml).join(''));
+                    visible += nextSlice.length;
+                }}
+                if (visible >= allCategoryGames.length) btn.hidden = true;
+            }});
+        }})();
+    </script>''' if has_more else ''
     return f'''<!DOCTYPE html>
 <html lang="en">
 {render_head(title, description, category_url(category), SOCIAL_IMAGE, extra_jsonld)}
@@ -2135,14 +2347,17 @@ def generate_category_page(category, games):
                     <span class="results-count">{len(category_games)} games found</span>
                 </section>
                 <section class="games-section">
-                    <div class="games-grid">{cards}</div>
+                    <div class="games-grid" id="categoryGamesGrid">{cards}</div>
+                    {load_more_html}
                 </section>
+                {link_index_html}
                 {render_category_guide_html(category, category_games, categories)}
             </div>
         </div>
     </main>
     {render_footer()}
     {render_nav_script()}
+    {category_script}
 </body>
 </html>'''
 
@@ -2178,18 +2393,27 @@ def generate_best_page(definition, games):
         if item["slug"] != definition["slug"]
     )
     canonical_path = f'/best/{definition["slug"]}'
+    active_nav = "unblocked" if definition["slug"] == "unblocked-games" else "best"
     extra_jsonld = collection_jsonld(
         f'{definition["title"]} | BTW game',
         definition["description"],
         f'{SITE_URL}{canonical_path}',
         selected_games,
-        definition["faq"]
+        definition["faq"],
+        breadcrumbs=[
+            ("Home", f"{SITE_URL}/"),
+            ("Best Games", f"{SITE_URL}/best/free-online-games"),
+            (definition["title"], f"{SITE_URL}{canonical_path}"),
+        ] if definition["slug"] != "free-online-games" else [
+            ("Home", f"{SITE_URL}/"),
+            ("Best Games", f"{SITE_URL}{canonical_path}"),
+        ],
     )
     return f'''<!DOCTYPE html>
 <html lang="en">
 {render_head(f'{definition["title"]} | BTW game', definition["description"], canonical_path, SOCIAL_IMAGE, extra_jsonld)}
 <body>
-    {render_header("games")}
+    {render_header(active_nav)}
     <main class="container">
         <div class="app-layout">
             {render_side_rail(categories=get_all_categories(games))}
@@ -2229,13 +2453,17 @@ def render_plain_content_page(slug, title, description, sections, faq_items=None
     article_jsonld = {
         "@context": "https://schema.org",
         "@type": "WebPage",
+        "@id": f"{SITE_URL}{canonical_path}#webpage",
         "name": f"{title} | BTW game",
         "description": description,
         "url": f"{SITE_URL}{canonical_path}",
-        "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": SITE_URL},
+        "inLanguage": "en",
+        "isPartOf": {"@id": f"{SITE_URL}/#website"},
         "publisher": {"@id": f"{SITE_URL}/#organization"}
     }
-    jsonld = jsonld_script(article_jsonld)
+    jsonld = jsonld_script(article_jsonld) + "\n" + jsonld_script(
+        breadcrumb_jsonld([("Home", f"{SITE_URL}/"), (title, f"{SITE_URL}{canonical_path}")])
+    )
     if faq_items:
         jsonld += "\n" + jsonld_script({
             "@context": "https://schema.org",
@@ -2269,77 +2497,83 @@ def render_plain_content_page(slug, title, description, sections, faq_items=None
 </body>
 </html>'''
 
+TRUST_PAGE_DEFINITIONS = [
+    (
+        "about",
+        "About BTW game",
+        "BTW game means By the way, play! We help casual players find fast, free browser games for quick breaks.",
+        [
+            ("What BTW game is", "BTW game is a curated browser-game catalog for casual players, kids, and students who want quick sessions without extra setup."),
+            ("What we value", "The site is designed to feel fast, playful, and trustworthy, without casino styling, dark patterns, or unnecessary barriers."),
+            ("How to use it", "Open a category, choose a game card, and play in the browser. Use the best-games guides when you want a faster recommendation."),
+        ],
+        [
+            ("What does BTW game mean?", "BTW game means By the way, play! It describes short, casual play that fits between other moments."),
+            ("Are games free?", "BTW game focuses on free browser games that can be opened from the site."),
+        ],
+    ),
+    (
+        "contact",
+        "Contact BTW game",
+        "Contact BTW game for site feedback, game listing questions, or content concerns.",
+        [
+            ("Site feedback", "Use this page as the contact reference for reporting broken games, incorrect thumbnails, category issues, or page quality problems."),
+            ("Content concerns", "If a game listing appears inaccurate or inappropriate, include the game URL and a short description of the issue."),
+            ("Publisher questions", "For game ownership or embed concerns, include the original game title, source URL, and the BTW game page URL."),
+        ],
+        [
+            ("What should I include in a report?", "Include the page URL, game title, device, browser, and a short description of the problem."),
+        ],
+    ),
+    (
+        "privacy",
+        "Privacy Policy",
+        "BTW game is a browser-game catalog. This policy summarizes the basic privacy posture of the site.",
+        [
+            ("Analytics and ads", "The site may use analytics and advertising scripts to understand traffic, improve pages, and support free access."),
+            ("Game embeds", "Some games may load from third-party providers. Those providers can have their own privacy practices."),
+            ("Data minimization", "BTW game is designed for browsing and playing games, not for collecting unnecessary account information."),
+        ],
+        [
+            ("Do I need an account?", "No. BTW game does not require an account to browse the catalog."),
+        ],
+    ),
+    (
+        "terms",
+        "Terms of Use",
+        "These terms describe basic use of BTW game as a free browser-game catalog.",
+        [
+            ("Use of the site", "Use BTW game for lawful, personal browsing and gameplay. Follow school, family, and local rules about when games are appropriate."),
+            ("Third-party games", "Game content can be provided by third-party sources. Availability, controls, and compatibility can vary by game."),
+            ("Changes", "The catalog, categories, thumbnails, and links may change as the site is improved."),
+        ],
+        [
+            ("Are all games guaranteed to work?", "No. Browser, device, network, or third-party source changes can affect individual games."),
+        ],
+    ),
+    (
+        "editorial-policy",
+        "Editorial Policy",
+        "BTW game organizes browser games with an emphasis on fast access, clear categories, and useful recommendations.",
+        [
+            ("How games are organized", "Games are grouped by category, tags, title, description, controls, and observed catalog patterns."),
+            ("How recommendations are made", "Catalog ordering uses available source votes, provider popularity, and legacy catalog play counts. These measures vary by provider and are not a directly comparable count of people playing on BTW game. Selection does not mean that every game has been fully play-tested."),
+            ("What NEW means", "NEW identifies games first added to the BTW game catalog within the last 14 days. A source release date, a metadata refresh, or a build does not reset that window."),
+            ("What our checks mean", "Source checks compare listing facts and instructions with the provider. Editorial review and player checks are separate records. A successful iframe response does not prove that the entire game, login, saving, or advertising works."),
+            ("Accuracy standards", "Game pages avoid invented ratings and avoid claiming specific mechanics unless they are present in the source data or game description."),
+        ],
+        [
+            ("Why can a category change?", "Categories can change when game data is cleaned or when a better fit is found for browsing and discovery."),
+            ("Do you invent ratings?", "No. If reliable rating data is not available, the site avoids adding fake aggregate ratings."),
+        ],
+    ),
+]
+
+
 def generate_trust_pages():
     pages = {
-        "about": render_plain_content_page(
-            "about",
-            "About BTW game",
-            "BTW game means By the way, play! We help casual players find fast, free browser games for quick breaks.",
-            [
-                ("What BTW game is", "BTW game is a curated browser-game catalog for casual players, kids, and students who want quick sessions without extra setup."),
-                ("What we value", "The site is designed to feel fast, playful, and trustworthy, without casino styling, dark patterns, or unnecessary barriers."),
-                ("How to use it", "Open a category, choose a game card, and play in the browser. Use the best-games guides when you want a faster recommendation."),
-            ],
-            [
-                ("What does BTW game mean?", "BTW game means By the way, play! It describes short, casual play that fits between other moments."),
-                ("Are games free?", "BTW game focuses on free browser games that can be opened from the site."),
-            ]
-        ),
-        "contact": render_plain_content_page(
-            "contact",
-            "Contact BTW game",
-            "Contact BTW game for site feedback, game listing questions, or content concerns.",
-            [
-                ("Site feedback", "Use this page as the contact reference for reporting broken games, incorrect thumbnails, category issues, or page quality problems."),
-                ("Content concerns", "If a game listing appears inaccurate or inappropriate, include the game URL and a short description of the issue."),
-                ("Publisher questions", "For game ownership or embed concerns, include the original game title, source URL, and the BTW game page URL."),
-            ],
-            [
-                ("What should I include in a report?", "Include the page URL, game title, device, browser, and a short description of the problem."),
-            ]
-        ),
-        "privacy": render_plain_content_page(
-            "privacy",
-            "Privacy Policy",
-            "BTW game is a browser-game catalog. This policy summarizes the basic privacy posture of the site.",
-            [
-                ("Analytics and ads", "The site may use analytics and advertising scripts to understand traffic, improve pages, and support free access."),
-                ("Game embeds", "Some games may load from third-party providers. Those providers can have their own privacy practices."),
-                ("Data minimization", "BTW game is designed for browsing and playing games, not for collecting unnecessary account information."),
-            ],
-            [
-                ("Do I need an account?", "No. BTW game does not require an account to browse the catalog."),
-            ]
-        ),
-        "terms": render_plain_content_page(
-            "terms",
-            "Terms of Use",
-            "These terms describe basic use of BTW game as a free browser-game catalog.",
-            [
-                ("Use of the site", "Use BTW game for lawful, personal browsing and gameplay. Follow school, family, and local rules about when games are appropriate."),
-                ("Third-party games", "Game content can be provided by third-party sources. Availability, controls, and compatibility can vary by game."),
-                ("Changes", "The catalog, categories, thumbnails, and links may change as the site is improved."),
-            ],
-            [
-                ("Are all games guaranteed to work?", "No. Browser, device, network, or third-party source changes can affect individual games."),
-            ]
-        ),
-        "editorial-policy": render_plain_content_page(
-            "editorial-policy",
-            "Editorial Policy",
-            "BTW game organizes browser games with an emphasis on fast access, clear categories, and useful recommendations.",
-            [
-                ("How games are organized", "Games are grouped by category, tags, title, description, controls, and observed catalog patterns."),
-                ("How recommendations are made", "Catalog ordering uses available source votes, provider popularity, and legacy catalog play counts. These measures vary by provider and are not a directly comparable count of people playing on BTW game. Selection does not mean that every game has been fully play-tested."),
-                ("What NEW means", "NEW identifies games first added to the BTW game catalog within the last 14 days. A source release date, a metadata refresh, or a build does not reset that window."),
-                ("What our checks mean", "Source checks compare listing facts and instructions with the provider. Editorial review and player checks are separate records. A successful iframe response does not prove that the entire game, login, saving, or advertising works."),
-                ("Accuracy standards", "Game pages avoid invented ratings and avoid claiming specific mechanics unless they are present in the source data or game description."),
-            ],
-            [
-                ("Why can a category change?", "Categories can change when game data is cleaned or when a better fit is found for browsing and discovery."),
-                ("Do you invent ratings?", "No. If reliable rating data is not available, the site avoids adding fake aggregate ratings."),
-            ]
-        ),
+        slug: render_plain_content_page(slug, title, description, sections, faq_items)
+        for slug, title, description, sections, faq_items in TRUST_PAGE_DEFINITIONS
     }
     for slug, html in pages.items():
         write_html_file(f"static_html/{slug}.html", html)
@@ -2354,48 +2588,297 @@ def generate_best_pages(games):
         generated.append(definition["slug"])
     return generated
 
-def generate_llms_txt(games):
+def write_cf_headers(output_dir="static_html"):
+    headers_content = """/llms.txt
+  Content-Type: text/markdown; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/llms-full.txt
+  Content-Type: text/markdown; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/site.webmanifest
+  Content-Type: application/manifest+json; charset=utf-8
+  Cache-Control: public, max-age=86400
+
+/md/*
+  Content-Type: text/markdown; charset=utf-8
+  Cache-Control: public, max-age=3600
+  X-Robots-Tag: noindex, follow
+
+/404
+  X-Robots-Tag: noindex, follow
+  Cache-Control: no-store
+
+/404.html
+  X-Robots-Tag: noindex, follow
+  Cache-Control: no-store
+
+/assets/thumbnails/*
+  Cache-Control: public, max-age=2592000, immutable
+
+/assets/icons/*
+  Cache-Control: public, max-age=604800
+
+/assets/images/*
+  Cache-Control: public, max-age=604800
+
+/assets/css/*
+  Cache-Control: public, max-age=86400
+
+/assets/js/*
+  Cache-Control: public, max-age=86400
+
+/assets/data/*
+  Cache-Control: public, max-age=3600
+"""
+    target = Path(output_dir) / "_headers"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(headers_content, encoding="utf-8")
+
+def generate_llms_txt(games, output_dir="static_html"):
     categories = get_all_categories(games)
+    popular = sorted(games, key=catalog_popularity, reverse=True)
     lines = [
         "# BTW game",
         "",
-        "BTW game means By the way, play! It is a free browser-game catalog for quick breaks, casual players, kids, and students.",
+        "> BTW game means By the way, play! It is a free browser-game catalog for quick breaks, casual players, kids, and students.",
         "",
-        "Canonical site: https://btwgame.com",
-        "Sitemap: https://btwgame.com/sitemap.xml",
-        "All games: https://btwgame.com/games",
+        f"- Canonical site: {SITE_URL}/",
+        f"- Full LLM reference: {SITE_URL}/llms-full.txt",
+        f"- Sitemap: {SITE_URL}/sitemap.xml",
+        f"- All games catalog: {SITE_URL}/games ({len(games):,} browser games across {len(categories)} categories)",
+        "- Markdown content negotiation: send `Accept: text/markdown` on `/`, `/games`, `/best/*`, `/categories/*`, and site policy pages.",
         "",
-        "Important pages:",
-        "- https://btwgame.com/about",
-        "- https://btwgame.com/editorial-policy",
-        "- https://btwgame.com/best/free-online-games",
-        "- https://btwgame.com/best/browser-games-for-school",
-        "- https://btwgame.com/best/quick-games",
-        "- https://btwgame.com/best/mobile-browser-games",
-        "- https://btwgame.com/best/no-download-games",
-        "",
-        "Main categories:",
+        "## Core & Best-Game Guides",
+        f"- [About BTW game]({SITE_URL}/about): Brand mission and how the catalog works.",
+        f"- [Editorial Policy]({SITE_URL}/editorial-policy): Ranking transparency, NEW window (14 days), and verification scope.",
+        f"- [Contact]({SITE_URL}/contact): Report broken embeds or publisher inquiries.",
     ]
-    lines.extend(f"- https://btwgame.com{category_url(category)}" for category in categories[:30])
+    for definition in BEST_PAGE_DEFINITIONS:
+        lines.append(f"- [{definition['title']}]({SITE_URL}/best/{definition['slug']}): {definition['description']}")
+    lines.extend(["", f"## All Categories ({len(categories)})"])
+    for category in categories:
+        count = sum(1 for game in games if matches_category(game, category))
+        guide = category_guide(category)
+        lines.append(f"- [{category}]({SITE_URL}{category_url(category)}) ({count} games): {guide['intro']}")
+    lines.extend(["", "## Popular Browser Games"])
+    for game in popular[:12]:
+        lines.append(f"- [{clean_text(game.get('title'))}]({game_full_url(normalize_slug(game.get('slug')))}) — {clean_text(game.get('category_name') or 'Games')}")
     lines.extend([
         "",
-        "Content notes:",
-        "- Games are intended for free browser play.",
-        "- Game pages include category, controls when available, FAQ, and related games.",
-        "- Best-game pages are recommendation guides based on category fit, quick access, and casual play usefulness.",
+        "## Content & Accuracy Notes",
+        "- Browsing BTW game requires no account and no site download; individual third-party game providers may have their own account or device requirements.",
+        "- Game pages provide category placement, controls when confirmed from source listings, device support notes, FAQ, and related games.",
+        "- Unconfirmed controls are explicitly labeled as awaiting confirmation rather than invented.",
     ])
-    with open("static_html/llms.txt", "w", encoding="utf-8") as f:
-        f.write("\n".join(lines) + "\n")
+    Path(output_dir, "llms.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+def generate_llms_full_txt(games, output_dir="static_html"):
+    categories = get_all_categories(games)
+    popular = sorted(games, key=catalog_popularity, reverse=True)
+    lines = [
+        "# BTW game — Complete Reference for AI Systems",
+        "",
+        f"Canonical URL: {SITE_URL}/",
+        f"Catalog snapshot: {len(games):,} free HTML5 browser games across {len(categories)} categories.",
+        "",
+        "## Brand & Positioning",
+        "BTW game ('By the way, play!') is an independent free browser-game directory designed for quick play breaks on desktop, Chromebook, and mobile web browsers.",
+        "- No BTW game account or app installer is required to browse the catalog.",
+        "- Games run inside third-party HTML5 browser embeds; individual providers control account prompts, saving, and device support.",
+        "- Every game page pairs the playable embed with source-checked facts, controls (or an explicit unconfirmed notice), FAQ, and related picks.",
+        "",
+        "## Best-Game Curated Guides",
+    ]
+    for definition in BEST_PAGE_DEFINITIONS:
+        picks = select_best_games(games, definition)[:10]
+        lines.extend([
+            f"### {definition['title']} ({SITE_URL}/best/{definition['slug']})",
+            definition["intro"],
+            "",
+            "Featured picks: " + ", ".join(
+                f"[{clean_text(game.get('title'))}]({game_full_url(normalize_slug(game.get('slug')))})"
+                for game in picks
+            ),
+            "",
+        ])
+        for question, answer in definition["faq"]:
+            lines.append(f"- **Q: {question}** {answer}")
+        lines.append("")
+
+    lines.extend(["## Categories Directory", ""])
+    for category in categories:
+        cat_games = sorted([g for g in games if matches_category(g, category)], key=catalog_popularity, reverse=True)
+        guide = category_guide(category)
+        top_names = ", ".join(clean_text(g.get("title")) for g in cat_games[:6])
+        lines.append(f"### {category} ({len(cat_games)} games) — {SITE_URL}{category_url(category)}")
+        lines.append(guide["intro"])
+        if top_names:
+            lines.append(f"Notable titles: {top_names}.")
+        lines.append("")
+
+    lines.extend(["## Top Popular Games", ""])
+    for game in popular[:25]:
+        lines.append(
+            f"- [{clean_text(game.get('title'))}]({game_full_url(normalize_slug(game.get('slug')))}) "
+            f"({clean_text(game.get('category_name') or 'Games')}): {truncate(game.get('description') or '', 140)}"
+        )
+
+    lines.extend(["", "## Editorial Policy & Trust"])
+    for slug, title, description, sections, _ in TRUST_PAGE_DEFINITIONS:
+        if slug in {"about", "editorial-policy"}:
+            lines.append(f"### {title} ({SITE_URL}/{slug})")
+            lines.append(description)
+            for heading, body in sections:
+                lines.append(f"- **{heading}**: {body}")
+            lines.append("")
+
+    Path(output_dir, "llms-full.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+def generate_markdown_mirrors(games, output_dir="static_html"):
+    md_root = Path(output_dir) / "md"
+    if md_root.exists():
+        shutil.rmtree(md_root)
+    (md_root / "best").mkdir(parents=True, exist_ok=True)
+    (md_root / "categories").mkdir(parents=True, exist_ok=True)
+
+    categories = get_all_categories(games)
+    popular = sorted(games, key=catalog_popularity, reverse=True)
+
+    # 1. Home page markdown
+    home_lines = [
+        "# BTW game — Play Free Online Browser Games",
+        "",
+        f"Canonical URL: {SITE_URL}/",
+        f"BTW game ('By the way, play!') catalogs {len(games):,} free browser games across {len(categories)} categories for quick breaks.",
+        "",
+        "## Popular Picks",
+    ]
+    home_lines.extend(
+        f"- [{clean_text(g.get('title'))}]({game_full_url(normalize_slug(g.get('slug')))}) ({clean_text(g.get('category_name') or 'Games')})"
+        for g in popular[:24]
+    )
+    home_lines.extend(["", "## Curated Guides"])
+    home_lines.extend(
+        f"- [{item['title']}]({SITE_URL}/best/{item['slug']}): {item['description']}"
+        for item in BEST_PAGE_DEFINITIONS
+    )
+    home_lines.extend(["", "## Categories"])
+    home_lines.extend(
+        f"- [{cat}]({SITE_URL}{category_url(cat)})"
+        for cat in categories
+    )
+    home_lines.extend([
+        "",
+        "## FAQ",
+        "- **What is BTW game?** BTW game is a free browser game catalog for quick breaks. The name means By the way, play!",
+        "- **Are games on BTW game free?** Yes. BTW game focuses on free online games that open in the browser without a download from the site.",
+        "- **Do I need to install anything?** No. Open a game page and play directly in the browser when the game is available for your device.",
+    ])
+    (md_root / "index.md").write_text("\n".join(home_lines) + "\n", encoding="utf-8")
+
+    # 2. All games page markdown
+    games_lines = [
+        "# All Free Online Browser Games | BTW game",
+        "",
+        f"Canonical URL: {SITE_URL}/games",
+        f"Browse {len(games):,} free browser games across {len(categories)} categories.",
+        "",
+        "## Categories",
+    ]
+    games_lines.extend(
+        f"- [{cat}]({SITE_URL}{category_url(cat)})"
+        for cat in categories
+    )
+    games_lines.extend(["", "## Top Games"])
+    games_lines.extend(
+        f"- [{clean_text(g.get('title'))}]({game_full_url(normalize_slug(g.get('slug')))}) — {clean_text(g.get('category_name') or 'Games')}"
+        for g in popular[:40]
+    )
+    (md_root / "games.md").write_text("\n".join(games_lines) + "\n", encoding="utf-8")
+
+    # 3. Trust / static pages markdown
+    for slug, title, description, sections, faq_items in TRUST_PAGE_DEFINITIONS:
+        page_lines = [f"# {title} | BTW game", "", f"Canonical URL: {SITE_URL}/{slug}", "", description, ""]
+        for heading, body in sections:
+            page_lines.extend([f"## {heading}", body, ""])
+        if faq_items:
+            page_lines.append("## FAQ")
+            for question, answer in faq_items:
+                page_lines.append(f"- **{question}** {answer}")
+        (md_root / f"{slug}.md").write_text("\n".join(page_lines) + "\n", encoding="utf-8")
+
+    # 4. Best pages markdown
+    for definition in BEST_PAGE_DEFINITIONS:
+        picks = select_best_games(games, definition)
+        best_lines = [
+            f"# {definition['h1']} | BTW game",
+            "",
+            f"Canonical URL: {SITE_URL}/best/{definition['slug']}",
+            "",
+            definition["intro"],
+            "",
+            f"## Top {len(picks)} Picks",
+        ]
+        best_lines.extend(
+            f"- [{clean_text(g.get('title'))}]({game_full_url(normalize_slug(g.get('slug')))}) ({clean_text(g.get('category_name') or 'Games')})"
+            for g in picks
+        )
+        best_lines.append("")
+        for heading, body in definition["sections"]:
+            best_lines.extend([f"## {heading}", body, ""])
+        best_lines.append("## FAQ")
+        for question, answer in definition["faq"]:
+            best_lines.append(f"- **{question}** {answer}")
+        (md_root / "best" / f"{definition['slug']}.md").write_text("\n".join(best_lines) + "\n", encoding="utf-8")
+
+    # 5. Category pages markdown
+    for category in categories:
+        cat_games = sorted([g for g in games if matches_category(g, category)], key=catalog_popularity, reverse=True)
+        if not cat_games:
+            continue
+        guide = category_guide(category)
+        cat_lines = [
+            f"# {guide['title']} | BTW game",
+            "",
+            f"Canonical URL: {category_full_url(category)}",
+            f"Total games in category: {len(cat_games)}",
+            "",
+            guide["intro"],
+            "",
+            "## Popular Games",
+        ]
+        cat_lines.extend(
+            f"- [{clean_text(g.get('title'))}]({game_full_url(normalize_slug(g.get('slug')))})"
+            for g in cat_games[:30]
+        )
+        cat_lines.append("")
+        for heading, body in guide["sections"]:
+            cat_lines.extend([f"## {heading}", body, ""])
+        cat_lines.append("## FAQ")
+        for question, answer in guide["faq"]:
+            cat_lines.append(f"- **{question}** {answer}")
+        (md_root / "categories" / f"{category_slug(category)}.md").write_text("\n".join(cat_lines) + "\n", encoding="utf-8")
+
+def cleanup_static_artifacts(output_dir="static_html"):
+    root = Path(output_dir)
+    for unwanted in (".DS_Store", "README.md"):
+        target = root / unwanted
+        if target.exists():
+            target.unlink()
 
 def generate_listing_pages(games, sync_static_sources=True):
     games = [normalize_game_data(game) for game in games]
     games = sorted(games, key=catalog_popularity, reverse=True)
     os.makedirs('static_html/categories', exist_ok=True)
     copy_root_favicon()
+    write_site_manifest(("static", "static_html") if sync_static_sources else ("static_html",))
     if os.path.exists('static/assets'):
         if os.path.exists('static_html/assets'):
             shutil.rmtree('static_html/assets')
         shutil.copytree('static/assets', 'static_html/assets')
+    write_catalog_index_json(games)
     index_html = generate_index_page(games)
     games_html = generate_games_page(games)
     write_html_file('static_html/index.html', index_html)
@@ -2421,7 +2904,11 @@ def generate_listing_pages(games, sync_static_sources=True):
     best_pages = generate_best_pages(games)
     trust_pages = generate_trust_pages()
     generate_llms_txt(games)
-    print(f"📚 Generated index, games, {len(generated)} category pages, {len(best_pages)} best pages, and {len(trust_pages)} trust pages")
+    generate_llms_full_txt(games)
+    generate_markdown_mirrors(games)
+    write_cf_headers()
+    cleanup_static_artifacts()
+    print(f"📚 Generated index, games, {len(generated)} category pages, {len(best_pages)} best pages, {len(trust_pages)} trust pages, llms-full.txt, and markdown mirrors")
 
 def generate_404_page(games):
     cards = "\n".join(render_game_card(game) for game in sorted(games, key=catalog_popularity, reverse=True)[:6])
@@ -2451,6 +2938,7 @@ def generate_404_page(games):
             <div class="games-grid">{cards}</div>
         </section>
     </main>
+    {render_footer()}
     {render_nav_script()}
 </body>
 </html>'''
@@ -2685,6 +3173,7 @@ def generate_game_page(game_data, related_games):
     <meta name="twitter:title" content="{title_attr} | BTW game">
     <meta name="twitter:description" content="{description_attr}">
     <link rel="canonical" href="https://btwgame.com/games/{slug_attr}">
+    {render_discovery_links()}
     <link rel="stylesheet" href="/assets/css/site.css">
     {jsonld_html}
 
@@ -2703,28 +3192,7 @@ def generate_game_page(game_data, related_games):
     <script src="/assets/js/catalog-status.js" defer></script>
 </head>
 <body>
-    <header class="site-header">
-        <nav class="site-nav container" aria-label="Primary navigation">
-            {render_brand_mark()}
-            <div class="nav-search" role="search">
-                <form onsubmit="event.preventDefault(); navSearchGames();">
-                    <input type="search" class="search-bar" placeholder="Search games..." id="navSearchInput" autocomplete="off">
-                    <button class="search-btn compact" type="submit">Search</button>
-                </form>
-            </div>
-            <button class="mobile-menu" type="button" onclick="toggleMenu()" aria-label="Open navigation" aria-controls="navLinks">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="/">Home</a></li>
-                <li><a href="/games">All games</a></li>
-                <li><a href="/games?filter=new">New</a></li>
-                <li><a href="/games?filter=featured">Featured</a></li>
-            </ul>
-        </nav>
-    </header>
+    {render_header("games")}
 
     <main class="container">
         <div class="app-layout detail-app-layout">
@@ -2734,8 +3202,10 @@ def generate_game_page(game_data, related_games):
                     <ul class="rail-links">
                         <li><a href="/"><span class="rail-icon">⌂</span>Home</a></li>
                         <li><a href="/games"><span class="rail-icon">▦</span>All games</a></li>
+                        <li><a href="/best/free-online-games"><span class="rail-icon">★</span>Best games</a></li>
+                        <li><a href="/best/unblocked-games"><span class="rail-icon">✓</span>Unblocked</a></li>
                         <li><a href="/games?filter=new"><span class="rail-icon">✦</span>New games</a></li>
-                        <li><a href="/games?filter=featured"><span class="rail-icon">★</span>Featured</a></li>
+                        <li><a href="/games?filter=featured"><span class="rail-icon">◆</span>Featured</a></li>
                     </ul>
                 </section>
                 <section class="rail-panel">
@@ -2817,16 +3287,7 @@ def generate_game_page(game_data, related_games):
         </div>
     </main>
 
-    <footer class="site-footer">
-        <div class="footer-content container">
-            <p>&copy; 2026 BTW game. All rights reserved.</p>
-            <ul class="footer-links">
-                <li><a href="/">Home</a></li>
-                <li><a href="/games">All games</a></li>
-                <li><a href="/games?filter=new">New games</a></li>
-            </ul>
-        </div>
-    </footer>
+    {render_footer()}
 
     <script>
         function toggleMenu() {{
@@ -2947,8 +3408,9 @@ def build_static_catalog(games, skip_thumbnail_cache=False):
         raise RuntimeError("Could not write catalog data")
     generate_listing_pages(all_games_data)
     write_html_file('static_html/404.html', generate_404_page(all_games_data))
-    retired_count = write_retired_game_routes(all_games_data)
-    print(f"Generated edge 404 routes for {retired_count} retired games")
+    retired_count = write_retired_game_routes(all_games_data, include_markdown_routes=True)
+    cleanup_static_artifacts()
+    print(f"Generated edge 404 + Markdown negotiation routes ({retired_count} retired games)")
     print(f"Generated {len(all_games_data)} game pages and the deployment 404 page; errors: 0")
 
 

@@ -12,11 +12,13 @@ STATIC_PAGES = [
     "/terms",
     "/editorial-policy",
     "/best/free-online-games",
+    "/best/unblocked-games",
     "/best/browser-games-for-school",
     "/best/quick-games",
     "/best/mobile-browser-games",
     "/best/no-download-games",
-    "/llms.txt",
+    "/best/two-player-games",
+    "/best/io-games",
 ]
 INDEXNOW_KEY_FILE = "indexnow_key.txt"
 SITEMAP_EXCLUSIONS_FILE = "sitemap_excluded_games.json"

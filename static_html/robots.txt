@@ -1,20 +1,21 @@
+# Content preferences for search engines and AI systems
+Content-Signal: search=yes,ai-input=yes,ai-train=yes,use=full
+
 User-agent: *
 Allow: /
-
-# Sitemap
-Sitemap: https://btwgame.com/sitemap.xml
-Sitemap: https://btwgame.com/sitemap.txt
-
-# Allow indexing of all game pages
 Allow: /games/
 Allow: /games
-
-# Allow render assets for search engines
+Allow: /best/
+Allow: /categories/
 Allow: /assets/js/
 Allow: /assets/css/
+Allow: /assets/data/catalog-index.json
+Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /*.json$
+Disallow: /md/
 
-# Allow common search engine bots
+# Search engines
 User-agent: Googlebot
 Allow: /
 
@@ -23,3 +24,38 @@ Allow: /
 
 User-agent: Slurp
 Allow: /
+
+# AI search & assistant crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemaps
+Sitemap: https://btwgame.com/sitemap.xml
+Sitemap: https://btwgame.com/sitemap.txt

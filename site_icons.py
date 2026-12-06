@@ -1,4 +1,5 @@
 """Shared brand assets, favicon declarations, and social image metadata."""
+import json
 from functools import lru_cache
 from html import escape
 from pathlib import Path
@@ -9,6 +10,8 @@ from urllib.parse import urlsplit
 BRAND_MARK = "/assets/icons/favicon.svg"
 SOCIAL_IMAGE = "https://btwgame.com/assets/images/btw-game-share.png"
 SOCIAL_IMAGE_ALT = "BTW game: By the way, play! A selection of free browser games."
+LLMS_TXT_URL = "https://btwgame.com/llms.txt"
+SITE_MANIFEST_HREF = "/site.webmanifest"
 
 
 ICON_LINKS = (
@@ -29,7 +32,76 @@ ICON_LINKS = (
         "sizes": "180x180",
         "href": "/assets/icons/apple-touch-icon.png",
     },
+    {
+        "rel": "manifest",
+        "href": SITE_MANIFEST_HREF,
+    },
 )
+
+DISCOVERY_LINKS = (
+    {
+        "rel": "alternate",
+        "type": "text/markdown",
+        "href": LLMS_TXT_URL,
+        "title": "BTW game LLMs overview",
+    },
+)
+
+
+def site_manifest_payload():
+    return {
+        "name": "BTW game - Free Online Browser Games",
+        "short_name": "BTW game",
+        "description": "Free browser games for quick breaks. Play action, puzzle, racing, sports, and casual games directly in your browser.",
+        "start_url": "/",
+        "scope": "/",
+        "display": "standalone",
+        "background_color": "#f5f9ff",
+        "theme_color": "#f05a3f",
+        "icons": [
+            {
+                "src": "/assets/icons/favicon-96x96.png",
+                "sizes": "96x96",
+                "type": "image/png",
+            },
+            {
+                "src": "/assets/icons/apple-touch-icon.png",
+                "sizes": "180x180",
+                "type": "image/png",
+            },
+            {
+                "src": "/assets/icons/favicon-512x512.png",
+                "sizes": "512x512",
+                "type": "image/png",
+                "purpose": "any maskable",
+            },
+        ],
+    }
+
+
+def write_site_manifest(output_dirs=("static", "static_html")):
+    payload = json.dumps(site_manifest_payload(), ensure_ascii=False, indent=2) + "\n"
+    for directory in output_dirs:
+        target = Path(directory)
+        target.mkdir(parents=True, exist_ok=True)
+        (target / "site.webmanifest").write_text(payload, encoding="utf-8")
+
+
+def render_discovery_links():
+    return "\n    ".join(
+        "<link " + " ".join(f'{key}="{escape(value, quote=True)}"' for key, value in spec.items()) + ">"
+        for spec in DISCOVERY_LINKS
+    )
+
+
+def ensure_discovery_links(soup):
+    for spec in DISCOVERY_LINKS:
+        tag = soup.head.find("link", attrs={"rel": spec["rel"], "type": spec["type"]})
+        if tag is None:
+            tag = soup.new_tag("link")
+            soup.head.append(tag)
+        for name, value in spec.items():
+            tag[name] = value
 
 
 def render_site_icons():

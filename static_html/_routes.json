@@ -57,7 +57,16 @@
     "/games/survival-race/",
     "/games/tb-world",
     "/games/tb-world.html",
-    "/games/tb-world/"
+    "/games/tb-world/",
+    "/",
+    "/games",
+    "/about",
+    "/contact",
+    "/privacy",
+    "/terms",
+    "/editorial-policy",
+    "/best/*",
+    "/categories/*"
   ],
   "exclude": []
 }
