@@ -68,19 +68,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Beauty", "item": "https://btwgame.com/categories/beauty"}, {"@type": "ListItem", "position": 4, "name": "Make Up Queen R", "item": "https://btwgame.com/games/make-up-queen-r"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Make Up Queen R?", "acceptedAnswer": {"@type": "Answer", "text": "Make Up Queen R is a beauty game that challenges players to apply makeup and achieve a specific look that matches the model's appearance. The game typically consists of three stages, each featuring a different model with a distinct makeup style."}}, {"@type": "Question", "name": "How do I play Make Up Queen R?", "acceptedAnswer": {"@type": "Answer", "text": "Controls Use the left mouse button to interact with in-game UI."}}, {"@type": "Question", "name": "How do I control Make Up Queen R?", "acceptedAnswer": {"@type": "Answer", "text": "Use the left mouse button to interact with in-game UI. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Make Up Queen R?", "acceptedAnswer": {"@type": "Answer", "text": "Make Up Queen R is listed in the Beauty category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Make Up Queen R does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Make Up Queen R?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Make Up Queen R support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/make-up-queen-r#webpage", "url": "https://btwgame.com/games/make-up-queen-r", "name": "Play Make Up Queen R Online Free - Beauty Game | BTW game", "description": "Make Up Queen R is a beauty game that challenges players to apply makeup and achieve a specific look that matches the model's appearance. The game typic...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/make-up-queen-r#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/make-up-queen-r-2a0ba8a183db.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/make-up-queen-r", "name": "Make Up Queen R source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Make Up Queen R Online Free - Beauty Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Beauty" data-game-slug="make-up-queen-r" data-game-source="crazygames" data-game-title="Make Up Queen R" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -152,6 +163,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/beauty">More Beauty</a>
 </div>
 </div>
@@ -414,20 +426,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Make Up Queen R',
-                    'game_category': 'Beauty'
-                });
-            }
-        });
     </script>
 </body>
 </html>

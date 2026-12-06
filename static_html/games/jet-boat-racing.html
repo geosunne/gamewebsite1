@@ -68,19 +68,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Two Player", "item": "https://btwgame.com/categories/two-player"}, {"@type": "ListItem", "position": 4, "name": "Jet Boat Racing", "item": "https://btwgame.com/games/jet-boat-racing"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Jet Boat Racing?", "acceptedAnswer": {"@type": "Answer", "text": "Jet Boat Racing is a driving game that you can play with your friend locally. There are 2 game modes available, which are Free Drive and Racing."}}, {"@type": "Question", "name": "How do I play Jet Boat Racing?", "acceptedAnswer": {"@type": "Answer", "text": "Controls Single Player Mode WASD / Arrow Keys = move F = NOS R = restart position T = look back C = switch camera position Two Player Mode Player 1 WASD = move F = NOS R= restart position T = look back C = switch camera position Player 2: Arrow keys = move K = NOS P = switch camera O = restart position"}}, {"@type": "Question", "name": "How do I control Jet Boat Racing?", "acceptedAnswer": {"@type": "Answer", "text": "Single Player Mode WASD / Arrow Keys = move F = NOS R = restart position T = look back C = switch camera position Two Player Mode Player 1 WASD = move F = NOS R= restart position T = look back C = switch camera position Player 2: Arrow keys = move K = NOS P = switch camera O = restart position. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Jet Boat Racing?", "acceptedAnswer": {"@type": "Answer", "text": "Jet Boat Racing is listed in the Two Player category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Jet Boat Racing does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Jet Boat Racing?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Jet Boat Racing support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/jet-boat-racing#webpage", "url": "https://btwgame.com/games/jet-boat-racing", "name": "Play Jet Boat Racing Online Free | BTW game", "description": "Jet Boat Racing is a driving game that you can play with your friend locally. There are 2 game modes available, which are Free Drive and Racing.", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/jet-boat-racing#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/jet-boat-racing-2a07b3c99d16.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/jet-boat-racing", "name": "Jet Boat Racing source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Jet Boat Racing Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Two Player" data-game-slug="jet-boat-racing" data-game-source="crazygames" data-game-title="Jet Boat Racing" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -152,6 +163,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/two-player">More Two Player</a>
 </div>
 </div>
@@ -414,20 +426,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Jet Boat Racing',
-                    'game_category': 'Two Player'
-                });
-            }
-        });
     </script>
 </body>
 </html>

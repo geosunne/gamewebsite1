@@ -69,19 +69,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Shooter", "item": "https://btwgame.com/categories/shooter"}, {"@type": "ListItem", "position": 4, "name": "Planet Smash Destruction", "item": "https://btwgame.com/games/solar-smash"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Planet Smash Destruction?", "acceptedAnswer": {"@type": "Answer", "text": "Planet Smash Destruction is a casual game in which you wield cosmic power to create and destroy planets. You can try out different weapons, design custom planetary systems, and release black holes."}}, {"@type": "Question", "name": "How do I play Planet Smash Destruction?", "acceptedAnswer": {"@type": "Answer", "text": "Your goal in Planet Smash Destruction is to destroy planets, essentially for the fun of it. You will journey to various planets and celestial bodies with nothing but courage and weapons to accompany you. Your weapons will help you on your path to destruction, but they also help reshape planets from their original form. Planet Smash Destruction can be categorized as a sandbox game, so you get a significant amount of freedom to explore space, making each gameplay quite unique. Your imagination is the only limit to full space domination. The game starts with a view from space of Earth -- it's just sitting there waiting to be destroyed. Fret not; if all feels overwhelming while destroying your homeland, you can always press reset while repeating the mantra - it's only a game, it's only a game."}}, {"@type": "Question", "name": "How do I control Planet Smash Destruction?", "acceptedAnswer": {"@type": "Answer", "text": "Use the left mouse button to play. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Planet Smash Destruction?", "acceptedAnswer": {"@type": "Answer", "text": "Planet Smash Destruction is listed in the Shooter category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Planet Smash Destruction does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Planet Smash Destruction?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Planet Smash Destruction support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/solar-smash#webpage", "url": "https://btwgame.com/games/solar-smash", "name": "Play Planet Smash Destruction Online Free | BTW game", "description": "Planet Smash Destruction is a casual game in which you wield cosmic power to create and destroy planets. You can try out different weapons, design custo...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/solar-smash#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/solar-smash-c32944044396.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/solar-smash", "name": "Planet Smash Destruction source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Planet Smash Destruction Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Shooter" data-game-slug="solar-smash" data-game-source="crazygames" data-game-title="Planet Smash Destruction" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -153,6 +164,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/shooter">More Shooter</a>
 </div>
 </div>
@@ -415,20 +427,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Planet Smash Destruction',
-                    'game_category': 'Shooter'
-                });
-            }
-        });
     </script>
 </body>
 </html>

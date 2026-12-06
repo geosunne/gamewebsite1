@@ -70,19 +70,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Two Player", "item": "https://btwgame.com/categories/two-player"}, {"@type": "ListItem", "position": 4, "name": "War Brokers", "item": "https://btwgame.com/games/war-brokers-io"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is War Brokers?", "acceptedAnswer": {"@type": "Answer", "text": "War Brokers is a fast-paced IO shooting FPS game set in a vibrant blocky universe where intense online battles await. You will compete against other players using an extensive arsenal of weapons and vehicles, allowing for diverse combat strategies."}}, {"@type": "Question", "name": "How do I play War Brokers?", "acceptedAnswer": {"@type": "Answer", "text": "Fight as an equal In War Brokers, every player starts on an equal footing with access to the same weapons and vehicles. Fight in battles with up to 15 players on nine large-scale maps in various thrilling game modes. Choose your weapon Select from 17 finely-tuned weapons, each tailored to your unique play style. Drive an APC or tank for mobile armored warfare. Take to the skies in a helicopter or jet, delivering devastating airstrikes. Join as a gunner in air or ground vehicles. Victory hinges on player skill and strategic decisions. Complete missions Sign in to complete missions, earn crates, and purchase coins. Coins can be used to buy various in-game items, such as costumes and weapon skins. Play several game modes There are four primary game modes in War Brokers. The main game mode is classic, which features several classic game modes like TDM and Capture the Flag."}}, {"@type": "Question", "name": "How do I control War Brokers?", "acceptedAnswer": {"@type": "Answer", "text": "WASD or arrow keys to move or drive Left-click to shoot R to reload Spacebar to jump M to access the menu Tab to open leaderboard. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is War Brokers?", "acceptedAnswer": {"@type": "Answer", "text": "War Brokers is listed in the Two Player category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if War Brokers does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of War Brokers?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does War Brokers support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/war-brokers-io#webpage", "url": "https://btwgame.com/games/war-brokers-io", "name": "Play War Brokers Online Free - Two Player Game | BTW game", "description": "War Brokers is a fast-paced IO shooting FPS game set in a vibrant blocky universe where intense online battles await. You will compete against other pla...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/war-brokers-io#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/war-brokers-io-14b067e8ec0a.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/war-brokers-io", "name": "War Brokers source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play War Brokers Online Free - Two Player Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Two Player" data-game-slug="war-brokers-io" data-game-source="crazygames" data-game-title="War Brokers" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -154,6 +165,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/two-player">More Two Player</a>
 </div>
 </div>
@@ -416,20 +428,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'War Brokers',
-                    'game_category': 'Two Player'
-                });
-            }
-        });
     </script>
 </body>
 </html>

@@ -64,19 +64,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Soccer", "item": "https://btwgame.com/categories/soccer"}, {"@type": "ListItem", "position": 4, "name": "Neymar Can Play", "item": "https://btwgame.com/games/neymar-can-play"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I know before opening Neymar Can Play?", "acceptedAnswer": {"@type": "Answer", "text": "Neymar Can Play is a browser game listing in the Soccer category. Check the controls, loading notes, and related games before starting if you are on a restricted network."}}, {"@type": "Question", "name": "How do I control Neymar Can Play?", "acceptedAnswer": {"@type": "Answer", "text": "Position: Move the mouse left or right to position the player relative to the ball. Shoot: Left-click to shoot when you are ready to take your shot on goal. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Neymar Can Play?", "acceptedAnswer": {"@type": "Answer", "text": "Neymar Can Play is listed in the Soccer category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Neymar Can Play does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Neymar Can Play?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Neymar Can Play support?", "acceptedAnswer": {"@type": "Answer", "text": "Device support has not been confirmed from the source listing. Check the provider's current requirements before playing."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/neymar-can-play#webpage", "url": "https://btwgame.com/games/neymar-can-play", "name": "Play Neymar Can Play Online Free - Soccer Game | BTW game", "description": "Neymar Can Play is a soccer browser game on BTW game. Check the controls below and open the embedded player to start.", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/neymar-can-play#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/neymar-can-play-b9671dc45d72.webp"}, "citation": {"@type": "WebPage", "url": "https://minigame.com/en/game/neymar-can-play/info", "name": "Neymar Can Play source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Neymar Can Play Online Free - Soccer Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Soccer" data-game-slug="neymar-can-play" data-game-source="minigame" data-game-title="Neymar Can Play" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -148,6 +159,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/soccer">More Soccer</a>
 </div>
 </div>
@@ -404,20 +416,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Neymar Can Play',
-                    'game_category': 'Soccer'
-                });
-            }
-        });
     </script>
 </body>
 </html>

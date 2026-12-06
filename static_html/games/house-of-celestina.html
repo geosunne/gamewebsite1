@@ -68,19 +68,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Horror", "item": "https://btwgame.com/categories/horror"}, {"@type": "ListItem", "position": 4, "name": "House of Celestina", "item": "https://btwgame.com/games/house-of-celestina"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is House of Celestina?", "acceptedAnswer": {"@type": "Answer", "text": "House of Celestina is a 3D survival horror game that can keep you on the edge of your seat, but only for so long, as the game's objective is to find the key to escape. The game is designed to explore the House of Celestina, where you'll find clues and keys to help you figure out where you are and how to get out."}}, {"@type": "Question", "name": "How do I play House of Celestina?", "acceptedAnswer": {"@type": "Answer", "text": "You have been kidnapped and find yourself in the house of the evil Celestina. Why are you there, and what are her plans? There is no time to think it through, or she is likely to sneak up on you. You must move around the house, scouring every dark corridor, room, and corner, all in the dark, with only the narrow light from a flashlight to guide you. Each level is a different puzzle to solve. You will receive clues along the way, sometimes from past victims of Celestina who didn’t make it out, to help you find what you are ultimately looking for - the keys to escape this house of ghouls. Be wary, as Celestina and her spooky companions will pop up when you least expect them, and when she does, your blood pressure will go through the roof! To lower your blood pressure, you need to press the space bar like your life depends on it because it does. If you don’t lower your blood pressure on time, it’s game over for you. Can you survive this creepy game and escape with your life?"}}, {"@type": "Question", "name": "How do I control House of Celestina?", "acceptedAnswer": {"@type": "Answer", "text": "WASD to move Space to interact E to open doors Left mouse button to pick up the key. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is House of Celestina?", "acceptedAnswer": {"@type": "Answer", "text": "House of Celestina is listed in the Horror category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if House of Celestina does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of House of Celestina?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does House of Celestina support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/house-of-celestina#webpage", "url": "https://btwgame.com/games/house-of-celestina", "name": "Play House of Celestina Online Free - Horror Game | BTW game", "description": "House of Celestina is a 3D survival horror game that can keep you on the edge of your seat, but only for so long, as the game's objective is to find the...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/house-of-celestina#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/house-of-celestina-1fa6273be790.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/house-of-celestina", "name": "House of Celestina source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play House of Celestina Online Free - Horror Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Horror" data-game-slug="house-of-celestina" data-game-source="crazygames" data-game-title="House of Celestina" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -152,6 +163,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/horror">More Horror</a>
 </div>
 </div>
@@ -414,20 +426,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'House of Celestina',
-                    'game_category': 'Horror'
-                });
-            }
-        });
     </script>
 </body>
 </html>

@@ -67,19 +67,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Strategy", "item": "https://btwgame.com/categories/strategy"}, {"@type": "ListItem", "position": 4, "name": "War Lands", "item": "https://btwgame.com/games/war-lands"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is War Lands?", "acceptedAnswer": {"@type": "Answer", "text": "War Lands is an ARPG-style game with roguelike gameplay. Battle your way through a series of levels picking up buffs and loot, all while decimating hordes of enemies."}}, {"@type": "Question", "name": "How do I play War Lands?", "acceptedAnswer": {"@type": "Answer", "text": "Controls WASD/arrow keys - Move Left mouse button - Attack Right mouse button - Second skill Space bar - Dodge / Rush / Teleport B - Inventory C - Info P - Pause"}}, {"@type": "Question", "name": "How do I control War Lands?", "acceptedAnswer": {"@type": "Answer", "text": "WASD/arrow keys - Move Left mouse button - Attack Right mouse button - Second skill Space bar - Dodge / Rush / Teleport B - Inventory C - Info P - Pause. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is War Lands?", "acceptedAnswer": {"@type": "Answer", "text": "War Lands is listed in the Strategy category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if War Lands does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of War Lands?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does War Lands support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/war-lands#webpage", "url": "https://btwgame.com/games/war-lands", "name": "Play War Lands Online Free - Strategy Game | BTW game", "description": "War Lands is an ARPG-style game with roguelike gameplay. Battle your way through a series of levels picking up buffs and loot, all while decimating hord...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/war-lands#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/war-lands-b09f1eea3027.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/war-lands", "name": "War Lands source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play War Lands Online Free - Strategy Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Strategy" data-game-slug="war-lands" data-game-source="crazygames" data-game-title="War Lands" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -151,6 +162,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/strategy">More Strategy</a>
 </div>
 </div>
@@ -413,20 +425,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'War Lands',
-                    'game_category': 'Strategy'
-                });
-            }
-        });
     </script>
 </body>
 </html>

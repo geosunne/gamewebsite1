@@ -67,19 +67,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Horror", "item": "https://btwgame.com/categories/horror"}, {"@type": "ListItem", "position": 4, "name": "911: Cannibal", "item": "https://btwgame.com/games/911-cannibal"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is 911: Cannibal?", "acceptedAnswer": {"@type": "Answer", "text": "911: Cannibal is a spine-chilling horror game where you have to escape the house of a maniacal cannibal. Playing as a kidnapped teenager, your mission is to find items that help you escape by solving various puzzles, all while covering your tracks to avoid detection."}}, {"@type": "Question", "name": "How do I play 911: Cannibal?", "acceptedAnswer": {"@type": "Answer", "text": "Controls PC Control WASD = move F / left-click = interact 1-5 = use inventory items C = crouch H = hint P = pause Mobile Control Use in-game joysticks and buttons on the screen. Camera sensitivity can be changed in the settings."}}, {"@type": "Question", "name": "How do I control 911: Cannibal?", "acceptedAnswer": {"@type": "Answer", "text": "PC Control WASD = move F / left-click = interact 1-5 = use inventory items C = crouch H = hint P = pause Mobile Control Use in-game joysticks and buttons on the screen. Camera sensitivity can be changed in the settings. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is 911: Cannibal?", "acceptedAnswer": {"@type": "Answer", "text": "911: Cannibal is listed in the Horror category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if 911: Cannibal does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of 911: Cannibal?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does 911: Cannibal support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/911-cannibal#webpage", "url": "https://btwgame.com/games/911-cannibal", "name": "Play 911: Cannibal Online Free - Horror Game | BTW game", "description": "911: Cannibal is a spine-chilling horror game where you have to escape the house of a maniacal cannibal. Playing as a kidnapped teenager, your mission i...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/911-cannibal#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/911-cannibal-0b999bdb43fb.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/911-cannibal", "name": "911: Cannibal source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play 911: Cannibal Online Free - Horror Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Horror" data-game-slug="911-cannibal" data-game-source="crazygames" data-game-title="911: Cannibal" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -151,6 +162,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/horror">More Horror</a>
 </div>
 </div>
@@ -413,20 +425,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': '911: Cannibal',
-                    'game_category': 'Horror'
-                });
-            }
-        });
     </script>
 </body>
 </html>

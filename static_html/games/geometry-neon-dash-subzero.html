@@ -68,19 +68,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Platformer", "item": "https://btwgame.com/categories/platformer"}, {"@type": "ListItem", "position": 4, "name": "Geometry Dash Subzero", "item": "https://btwgame.com/games/geometry-neon-dash-subzero"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Geometry Dash Subzero?", "acceptedAnswer": {"@type": "Answer", "text": "Geometry Dash Subzero is a side-scrolling avoid game, another excellent title from the Geometry Dash series. Your task is to take control of your small yet speedy geometric cube and try to make your way through a series of (significantly) challenging levels!"}}, {"@type": "Question", "name": "How do I play Geometry Dash Subzero?", "acceptedAnswer": {"@type": "Answer", "text": "Geometry Neon Dash Subzero is not for the faint of heart. It is a high-speed action platformer game that requires timing, stealth, and memory. Guide your cube through levels upon levels, donned in dazzling neon lights while maintaining a constant jumping motion to avoid obstacles below, above, and even straight on. Be sure to time your jumps perfectly, or you will have to start from the beginning. As you progress, you must also try to collect white orbs that you can use to purchase new cube models from the store. Your points will be tallied at the end of each level, measuring your time, the number of jumps taken, and the number of level attempts. All factors into your points."}}, {"@type": "Question", "name": "How do I control Geometry Dash Subzero?", "acceptedAnswer": {"@type": "Answer", "text": "Use the up arrow key / space / left-click button to dodge the obstacles. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Geometry Dash Subzero?", "acceptedAnswer": {"@type": "Answer", "text": "Geometry Dash Subzero is listed in the Platformer category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Geometry Dash Subzero does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Geometry Dash Subzero?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Geometry Dash Subzero support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/geometry-neon-dash-subzero#webpage", "url": "https://btwgame.com/games/geometry-neon-dash-subzero", "name": "Play Geometry Dash Subzero Online Free | BTW game", "description": "Geometry Dash Subzero is a side-scrolling avoid game, another excellent title from the Geometry Dash series. Your task is to take control of your small...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/geometry-neon-dash-subzero#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/geometry-neon-dash-subzero-9fb1670bf260.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/geometry-neon-dash-subzero", "name": "Geometry Dash Subzero source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Geometry Dash Subzero Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Platformer" data-game-slug="geometry-neon-dash-subzero" data-game-source="crazygames" data-game-title="Geometry Dash Subzero" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -152,6 +163,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/platformer">More Platformer</a>
 </div>
 </div>
@@ -414,20 +426,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Geometry Dash Subzero',
-                    'game_category': 'Platformer'
-                });
-            }
-        });
     </script>
 </body>
 </html>

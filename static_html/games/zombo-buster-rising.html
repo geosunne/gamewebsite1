@@ -68,19 +68,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Survival", "item": "https://btwgame.com/categories/survival"}, {"@type": "ListItem", "position": 4, "name": "Zombo Buster Rising Remastered", "item": "https://btwgame.com/games/zombo-buster-rising"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Zombo Buster Rising Remastered?", "acceptedAnswer": {"@type": "Answer", "text": "Zombo Buster Rising is a remastered shooting defense game for modern browsers. As hordes of zombies continue to terrorize survivors, your mission is to protect the entrance by shooting them down."}}, {"@type": "Question", "name": "How do I play Zombo Buster Rising Remastered?", "acceptedAnswer": {"@type": "Answer", "text": "Controls Use the left mouse button to select the level, upgrade the items, and shoot the zombies."}}, {"@type": "Question", "name": "How do I control Zombo Buster Rising Remastered?", "acceptedAnswer": {"@type": "Answer", "text": "Use the left mouse button to select the level, upgrade the items, and shoot the zombies. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Zombo Buster Rising Remastered?", "acceptedAnswer": {"@type": "Answer", "text": "Zombo Buster Rising Remastered is listed in the Survival category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Zombo Buster Rising Remastered does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Zombo Buster Rising Remastered?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Zombo Buster Rising Remastered support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/zombo-buster-rising#webpage", "url": "https://btwgame.com/games/zombo-buster-rising", "name": "Play Zombo Buster Rising Remastered Online Free | BTW game", "description": "Zombo Buster Rising is a remastered shooting defense game for modern browsers. As hordes of zombies continue to terrorize survivors, your mission is to...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/zombo-buster-rising#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/zombo-buster-rising-57aef707294c.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/zombo-buster-rising", "name": "Zombo Buster Rising Remastered source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Zombo Buster Rising Remastered Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Survival" data-game-slug="zombo-buster-rising" data-game-source="crazygames" data-game-title="Zombo Buster Rising Remastered" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -152,6 +163,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/survival">More Survival</a>
 </div>
 </div>
@@ -414,20 +426,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Zombo Buster Rising Remastered',
-                    'game_category': 'Survival'
-                });
-            }
-        });
     </script>
 </body>
 </html>

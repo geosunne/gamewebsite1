@@ -69,19 +69,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Management", "item": "https://btwgame.com/categories/management"}, {"@type": "ListItem", "position": 4, "name": "Fish Eat Getting Big", "item": "https://btwgame.com/games/fish-eat-getting-big"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Fish Eat Getting Big?", "acceptedAnswer": {"@type": "Answer", "text": "Fish Eat Getting Big is a casual IO game where you swim around the ocean, munching your way through smaller fish to grow in size! These classic IO gameplay dynamics can be quite addictive, so get ready to challenge yourself to eat or be eaten."}}, {"@type": "Question", "name": "How do I play Fish Eat Getting Big?", "acceptedAnswer": {"@type": "Answer", "text": "Hunt the sea for fish Explore the ocean's depths and encounter a wide variety of fish species. You can eat any fish with a smaller number than yours. If you try to eat a fish with a higher number, you’ll die and have to start again. Grow into a fearsome predator As you progress, your fish will become fiercer, larger, and more predatory. Continue chomping away at various aquatic creations until more exotic sea life starts to appear. You can keep munching on every living being in the ocean until you make a mistake and die. Buy and upgrade skins Every time you die, you earn gold that you can use to purchase new oceanic backgrounds and fish types. The amount of gold you earn reflects your score at the time of death. There are also coins scattered around the sea to collect. Invite your friends You can bring up to two friends into the game and battle it out to be the biggest fish in the sea! Each player can choose a unique fish and jump into the game to compete against each other."}}, {"@type": "Question", "name": "How do I control Fish Eat Getting Big?", "acceptedAnswer": {"@type": "Answer", "text": "Player 1 Use WASD to move. Player 2 Use the arrow keys to move. Player 3 Drag the left mouse button to move. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Fish Eat Getting Big?", "acceptedAnswer": {"@type": "Answer", "text": "Fish Eat Getting Big is listed in the Management category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Fish Eat Getting Big does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Fish Eat Getting Big?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Fish Eat Getting Big support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/fish-eat-getting-big#webpage", "url": "https://btwgame.com/games/fish-eat-getting-big", "name": "Play Fish Eat Getting Big Online Free | BTW game", "description": "Fish Eat Getting Big is a casual IO game where you swim around the ocean, munching your way through smaller fish to grow in size! These classic IO gamep...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/fish-eat-getting-big#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/fish-eat-getting-big-5424e9b86e8e.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/fish-eat-getting-big", "name": "Fish Eat Getting Big source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Fish Eat Getting Big Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Management" data-game-slug="fish-eat-getting-big" data-game-source="crazygames" data-game-title="Fish Eat Getting Big" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -153,6 +164,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/management">More Management</a>
 </div>
 </div>
@@ -415,20 +427,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Fish Eat Getting Big',
-                    'game_category': 'Management'
-                });
-            }
-        });
     </script>
 </body>
 </html>

@@ -68,19 +68,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Racing", "item": "https://btwgame.com/categories/racing"}, {"@type": "ListItem", "position": 4, "name": "Cow Defender", "item": "https://btwgame.com/games/cow-defender"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Cow Defender?", "acceptedAnswer": {"@type": "Answer", "text": "Cow Defender is an awesome 3D third person driving and shooting game with a unique twist. Instead of racing or battling against other players in an arena, you must hop in your vehicle and save your cows from the evil alien invaders!"}}, {"@type": "Question", "name": "How do I play Cow Defender?", "acceptedAnswer": {"@type": "Answer", "text": "Controls WASD or arrow keys to drive Left click to shoot Shift to boost speed Space bar to jump"}}, {"@type": "Question", "name": "How do I control Cow Defender?", "acceptedAnswer": {"@type": "Answer", "text": "WASD or arrow keys to drive Left click to shoot Shift to boost speed Space bar to jump. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Cow Defender?", "acceptedAnswer": {"@type": "Answer", "text": "Cow Defender is listed in the Racing category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Cow Defender does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Cow Defender?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Cow Defender support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/cow-defender#webpage", "url": "https://btwgame.com/games/cow-defender", "name": "Play Cow Defender Online Free - Racing Game | BTW game", "description": "Cow Defender is an awesome 3D third person driving and shooting game with a unique twist. Instead of racing or battling against other players in an aren...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/cow-defender#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/cow-defender-8e796cadf430.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/cow-defender", "name": "Cow Defender source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Cow Defender Online Free - Racing Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Racing" data-game-slug="cow-defender" data-game-source="crazygames" data-game-title="Cow Defender" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -152,6 +163,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/racing">More Racing</a>
 </div>
 </div>
@@ -414,20 +426,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Cow Defender',
-                    'game_category': 'Racing'
-                });
-            }
-        });
     </script>
 </body>
 </html>

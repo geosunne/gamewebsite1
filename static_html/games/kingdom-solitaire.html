@@ -68,19 +68,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Mahjong & Card", "item": "https://btwgame.com/categories/mahjong-and-card"}, {"@type": "ListItem", "position": 4, "name": "Kingdom Solitaire", "item": "https://btwgame.com/games/kingdom-solitaire"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Kingdom Solitaire?", "acceptedAnswer": {"@type": "Answer", "text": "Kingdom Solitaire is a captivating journey where you, as Tony the butler, restore a majestic castle by mastering challenging solitaire levels. Delight in vibrant artwork, unique cards, and exciting mechanics while uncovering a heartwarming tale of a queen and her beloved pets."}}, {"@type": "Question", "name": "How do I play Kingdom Solitaire?", "acceptedAnswer": {"@type": "Answer", "text": "Controls Use the left mouse button to play."}}, {"@type": "Question", "name": "How do I control Kingdom Solitaire?", "acceptedAnswer": {"@type": "Answer", "text": "Use the left mouse button to play. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Kingdom Solitaire?", "acceptedAnswer": {"@type": "Answer", "text": "Kingdom Solitaire is listed in the Mahjong & Card category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Kingdom Solitaire does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Kingdom Solitaire?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Kingdom Solitaire support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/kingdom-solitaire#webpage", "url": "https://btwgame.com/games/kingdom-solitaire", "name": "Play Kingdom Solitaire Online Free | BTW game", "description": "Kingdom Solitaire is a captivating journey where you, as Tony the butler, restore a majestic castle by mastering challenging solitaire levels. Delight i...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/kingdom-solitaire#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/kingdom-solitaire-db404a470c17.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/kingdom-solitaire", "name": "Kingdom Solitaire source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Kingdom Solitaire Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Mahjong &amp; Card" data-game-slug="kingdom-solitaire" data-game-source="crazygames" data-game-title="Kingdom Solitaire" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -152,6 +163,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/mahjong-and-card">More Mahjong &amp; Card</a>
 </div>
 </div>
@@ -414,20 +426,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Kingdom Solitaire',
-                    'game_category': 'Mahjong &amp; Card'
-                });
-            }
-        });
     </script>
 </body>
 </html>

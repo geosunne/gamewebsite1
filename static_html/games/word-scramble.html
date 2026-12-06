@@ -69,19 +69,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Word & Trivia", "item": "https://btwgame.com/categories/word-and-trivia"}, {"@type": "ListItem", "position": 4, "name": "Word Scramble", "item": "https://btwgame.com/games/word-scramble"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Word Scramble?", "acceptedAnswer": {"@type": "Answer", "text": "Word Scramble is a classic word game where you unscramble letters to find words. Find one word after the next and see how many you can find before the timer runs out!"}}, {"@type": "Question", "name": "How do I play Word Scramble?", "acceptedAnswer": {"@type": "Answer", "text": "The gameplay in Word Scramble is relatively easy. All you need to do is click and drag letters from a series of tiles to rearrange them into a word. You may spot the word immediately and move the tiles to suit. Or you may need a bit more help to make sense of the tiles, in which case, you can choose to move the letters around until something \"clicks\" and you spot a word, or if you are really stumped, click the hint button and get the definition of the word - there isn't a better hint than that! Once you know the word, move the letters to form a valid word, and then click submit. The main caveat is the timer. You must form the word before the timer runs out; otherwise, the game will end, and you will have to start over again! The words vary from easy to difficult, and the game gets trickier over time. Use your problem-solving skills to determine as many as possible and get your highest score yet!"}}, {"@type": "Question", "name": "How do I control Word Scramble?", "acceptedAnswer": {"@type": "Answer", "text": "Use the left button of your mouse to play this game. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Word Scramble?", "acceptedAnswer": {"@type": "Answer", "text": "Word Scramble is listed in the Word & Trivia category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Word Scramble does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Word Scramble?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Word Scramble support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/word-scramble#webpage", "url": "https://btwgame.com/games/word-scramble", "name": "Play Word Scramble Online Free | BTW game", "description": "Word Scramble is a classic word game where you unscramble letters to find words. Find one word after the next and see how many you can find before the t...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/word-scramble#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/word-scramble-43b9cbd62e33.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/word-scramble", "name": "Word Scramble source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Word Scramble Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Word &amp; Trivia" data-game-slug="word-scramble" data-game-source="crazygames" data-game-title="Word Scramble" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -153,6 +164,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/word-and-trivia">More Word &amp; Trivia</a>
 </div>
 </div>
@@ -415,20 +427,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Word Scramble',
-                    'game_category': 'Word &amp; Trivia'
-                });
-            }
-        });
     </script>
 </body>
 </html>

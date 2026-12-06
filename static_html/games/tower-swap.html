@@ -71,19 +71,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Tower Defense", "item": "https://btwgame.com/categories/tower-defense"}, {"@type": "ListItem", "position": 4, "name": "Tower Swap", "item": "https://btwgame.com/games/tower-swap"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Tower Swap?", "acceptedAnswer": {"@type": "Answer", "text": "Tower Swap is a clever puzzle game combining match-3 mechanics with addictive tower defense gameplay. Stop the dragons from reaching your castle by building your defenses through tactical tile-matching decisions"}}, {"@type": "Question", "name": "How do I play Tower Swap?", "acceptedAnswer": {"@type": "Answer", "text": "Controls Tap or click and drag only. Any tile can be swapped even if it doesn't make a match."}}, {"@type": "Question", "name": "How do I control Tower Swap?", "acceptedAnswer": {"@type": "Answer", "text": "Tap or click and drag only. Any tile can be swapped even if it doesn't make a match. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Tower Swap?", "acceptedAnswer": {"@type": "Answer", "text": "Tower Swap is listed in the Tower Defense category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Tower Swap does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Tower Swap?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Tower Swap support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/tower-swap#webpage", "url": "https://btwgame.com/games/tower-swap", "name": "Play Tower Swap Online Free - Tower Defense Game | BTW game", "description": "Tower Swap is a clever puzzle game combining match-3 mechanics with addictive tower defense gameplay. Stop the dragons from reaching your castle by buil...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/tower-swap#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/tower-swap-3291ce10df8b.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/tower-swap", "name": "Tower Swap source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Tower Swap Online Free - Tower Defense Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Tower Defense" data-game-slug="tower-swap" data-game-source="crazygames" data-game-title="Tower Swap" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -155,6 +166,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/tower-defense">More Tower Defense</a>
 </div>
 </div>
@@ -417,20 +429,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Tower Swap',
-                    'game_category': 'Tower Defense'
-                });
-            }
-        });
     </script>
 </body>
 </html>

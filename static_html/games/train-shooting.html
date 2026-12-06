@@ -66,19 +66,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Tower Defense", "item": "https://btwgame.com/categories/tower-defense"}, {"@type": "ListItem", "position": 4, "name": "Train Shooting", "item": "https://btwgame.com/games/train-shooting"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I know before opening Train Shooting?", "acceptedAnswer": {"@type": "Answer", "text": "Train Shooting is a browser game listing in the Tower Defense category. Check the controls, loading notes, and related games before starting if you are on a restricted network."}}, {"@type": "Question", "name": "How do I control Train Shooting?", "acceptedAnswer": {"@type": "Answer", "text": "Mouse/Touch: Simply tap or click the buttons at the bottom of the screen to buy, merge, and upgrade your carriages. The train movement and shooting are entirely automatic. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Train Shooting?", "acceptedAnswer": {"@type": "Answer", "text": "Train Shooting is listed in the Tower Defense category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Train Shooting does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Train Shooting?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Train Shooting support?", "acceptedAnswer": {"@type": "Answer", "text": "Device support has not been confirmed from the source listing. Check the provider's current requirements before playing."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/train-shooting#webpage", "url": "https://btwgame.com/games/train-shooting", "name": "Play Train Shooting Online Free | BTW game", "description": "Train Shooting is a tower defense browser game on BTW game. Check the controls below and open the embedded player to start.", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/train-shooting#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/train-shooting-46240a477e64.webp"}, "citation": {"@type": "WebPage", "url": "https://minigame.com/en/game/train-shooting/info", "name": "Train Shooting source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Train Shooting Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Tower Defense" data-game-slug="train-shooting" data-game-source="minigame" data-game-title="Train Shooting" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -150,6 +161,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/tower-defense">More Tower Defense</a>
 </div>
 </div>
@@ -406,20 +418,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Train Shooting',
-                    'game_category': 'Tower Defense'
-                });
-            }
-        });
     </script>
 </body>
 </html>

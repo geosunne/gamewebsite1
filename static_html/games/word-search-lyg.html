@@ -69,19 +69,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Word & Trivia", "item": "https://btwgame.com/categories/word-and-trivia"}, {"@type": "ListItem", "position": 4, "name": "Daily Word Search", "item": "https://btwgame.com/games/word-search-lyg"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Daily Word Search?", "acceptedAnswer": {"@type": "Answer", "text": "Word Search is a daily puzzle game for word enthusiasts and puzzle lovers alike. With three new word search puzzles every day, plus endless randomly generated ones, the fun never ends."}}, {"@type": "Question", "name": "How do I play Daily Word Search?", "acceptedAnswer": {"@type": "Answer", "text": "Controls Drag the left mouse button across the letters of a word."}}, {"@type": "Question", "name": "How do I control Daily Word Search?", "acceptedAnswer": {"@type": "Answer", "text": "Drag the left mouse button across the letters of a word. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Daily Word Search?", "acceptedAnswer": {"@type": "Answer", "text": "Daily Word Search is listed in the Word & Trivia category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Daily Word Search does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Daily Word Search?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Daily Word Search support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/word-search-lyg#webpage", "url": "https://btwgame.com/games/word-search-lyg", "name": "Play Daily Word Search Online Free | BTW game", "description": "Word Search is a daily puzzle game for word enthusiasts and puzzle lovers alike. With three new word search puzzles every day, plus endless randomly gen...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/word-search-lyg#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/word-search-lyg-81d3cb3e57da.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/word-search-lyg", "name": "Daily Word Search source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Daily Word Search Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Word &amp; Trivia" data-game-slug="word-search-lyg" data-game-source="crazygames" data-game-title="Daily Word Search" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -153,6 +164,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/word-and-trivia">More Word &amp; Trivia</a>
 </div>
 </div>
@@ -415,20 +427,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Daily Word Search',
-                    'game_category': 'Word &amp; Trivia'
-                });
-            }
-        });
     </script>
 </body>
 </html>

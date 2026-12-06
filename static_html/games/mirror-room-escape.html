@@ -70,19 +70,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Puzzle", "item": "https://btwgame.com/categories/puzzle"}, {"@type": "ListItem", "position": 4, "name": "Mirror Room Escape", "item": "https://btwgame.com/games/mirror-room-escape"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Mirror Room Escape?", "acceptedAnswer": {"@type": "Answer", "text": "Mirror Room Escape is a puzzle adventure where you must navigate a mysterious room filled with reflective illusions. Solve intricate challenges by deciphering clues hidden within the mirrors and testing your wits and perception."}}, {"@type": "Question", "name": "How do I play Mirror Room Escape?", "acceptedAnswer": {"@type": "Answer", "text": "Step into a room filled with mirrors and intricate puzzles, where every reflection holds a clue. Your goal is to decipher the hidden patterns, align the mirrors correctly, and unlock the path to escape. This first-person pov game will have you nudging at door knobs and circling the room looking for the next clue. Start by analyzing the mirror with digit tiles: observe how numbers reflect and use them to crack the passcode. As you progress, you'll encounter color-coded symbols, stepping platforms, and a locked drawer requiring precise rotations. Each puzzle builds upon the last, challenging you to interpret mirrored hints, decipher sequences, and manipulate objects strategically. Use collected mirrors to reveal new clues, unlock compartments, and align reflections. Rotate objects according to their mirrored angles, match colors based on their reflections, and follow step-by-step sequences to activate hidden mechanisms. Keep an eye on details like the positioning of arrows, reflections of letters, and the direction of laser beams bouncing off mirrors. With each successful puzzle solved, you'll gather keys, tools, and hints leading you closer to the final escape. Precision, observation, and logical thinking will guide you through this mind-bending mirrored maze."}}, {"@type": "Question", "name": "How do I control Mirror Room Escape?", "acceptedAnswer": {"@type": "Answer", "text": "Use the left mouse button to play. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Mirror Room Escape?", "acceptedAnswer": {"@type": "Answer", "text": "Mirror Room Escape is listed in the Puzzle category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Mirror Room Escape does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Mirror Room Escape?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Mirror Room Escape support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/mirror-room-escape#webpage", "url": "https://btwgame.com/games/mirror-room-escape", "name": "Play Mirror Room Escape Online Free - Puzzle Game | BTW game", "description": "Mirror Room Escape is a puzzle adventure where you must navigate a mysterious room filled with reflective illusions. Solve intricate challenges by decip...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/mirror-room-escape#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/mirror-room-escape-3b9993b4b109.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/mirror-room-escape", "name": "Mirror Room Escape source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Mirror Room Escape Online Free - Puzzle Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Puzzle" data-game-slug="mirror-room-escape" data-game-source="crazygames" data-game-title="Mirror Room Escape" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -154,6 +165,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/puzzle">More Puzzle</a>
 </div>
 </div>
@@ -416,20 +428,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Mirror Room Escape',
-                    'game_category': 'Puzzle'
-                });
-            }
-        });
     </script>
 </body>
 </html>

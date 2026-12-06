@@ -68,19 +68,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Strategy", "item": "https://btwgame.com/categories/strategy"}, {"@type": "ListItem", "position": 4, "name": "Stick War", "item": "https://btwgame.com/games/stick-war"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Stick War?", "acceptedAnswer": {"@type": "Answer", "text": "Stick War is a classic strategy war game featuring stick figures. This original title was released in 2009 in Flash and is now available to play in your web browser through Ruffle."}}, {"@type": "Question", "name": "How do I play Stick War?", "acceptedAnswer": {"@type": "Answer", "text": "Click the campaign to start your Stick War journey! You can create units by following the short tutorial at the start. Each stick figure can be individually controlled. Your goal is to destroy the enemy statue and move on to conquer the next nation."}}, {"@type": "Question", "name": "How do I control Stick War?", "acceptedAnswer": {"@type": "Answer", "text": "AD or left/right arrow to control character Space bar to do action. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Stick War?", "acceptedAnswer": {"@type": "Answer", "text": "Stick War is listed in the Strategy category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Stick War does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Stick War?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Stick War support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/stick-war#webpage", "url": "https://btwgame.com/games/stick-war", "name": "Play Stick War Online Free - Strategy Game | BTW game", "description": "Stick War is a classic strategy war game featuring stick figures. This original title was released in 2009 in Flash and is now available to play in your...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/stick-war#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/stick-war-67aa333f60ad.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/stick-war", "name": "Stick War source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Stick War Online Free - Strategy Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Strategy" data-game-slug="stick-war" data-game-source="crazygames" data-game-title="Stick War" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -152,6 +163,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/strategy">More Strategy</a>
 </div>
 </div>
@@ -414,20 +426,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Stick War',
-                    'game_category': 'Strategy'
-                });
-            }
-        });
     </script>
 </body>
 </html>

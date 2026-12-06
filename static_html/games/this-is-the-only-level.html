@@ -67,19 +67,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Puzzle", "item": "https://btwgame.com/categories/puzzle"}, {"@type": "ListItem", "position": 4, "name": "This Is The Only Level", "item": "https://btwgame.com/games/this-is-the-only-level"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is This Is The Only Level?", "acceptedAnswer": {"@type": "Answer", "text": "This Is The Only Level is a simple fun game where you must find a way to go to the finish point with a different twist in each level. Release Date November 2021 Developer Jmtb02 made this game."}}, {"@type": "Question", "name": "How do I play This Is The Only Level?", "acceptedAnswer": {"@type": "Answer", "text": "Controls Use a keyboard or mouse to move."}}, {"@type": "Question", "name": "How do I control This Is The Only Level?", "acceptedAnswer": {"@type": "Answer", "text": "Use a keyboard or mouse to move. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is This Is The Only Level?", "acceptedAnswer": {"@type": "Answer", "text": "This Is The Only Level is listed in the Puzzle category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if This Is The Only Level does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of This Is The Only Level?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does This Is The Only Level support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/this-is-the-only-level#webpage", "url": "https://btwgame.com/games/this-is-the-only-level", "name": "Play This Is The Only Level Online Free | BTW game", "description": "This Is The Only Level is a simple fun game where you must find a way to go to the finish point with a different twist in each level. Release Date Novem...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/this-is-the-only-level#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/this-is-the-only-level-3b64684e80ba.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/this-is-the-only-level", "name": "This Is The Only Level source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play This Is The Only Level Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Puzzle" data-game-slug="this-is-the-only-level" data-game-source="crazygames" data-game-title="This Is The Only Level" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -151,6 +162,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/puzzle">More Puzzle</a>
 </div>
 </div>
@@ -413,20 +425,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'This Is The Only Level',
-                    'game_category': 'Puzzle'
-                });
-            }
-        });
     </script>
 </body>
 </html>

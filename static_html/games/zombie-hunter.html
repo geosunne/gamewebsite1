@@ -66,19 +66,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Survival", "item": "https://btwgame.com/categories/survival"}, {"@type": "ListItem", "position": 4, "name": "Zombie Hunter", "item": "https://btwgame.com/games/zombie-hunter"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I know before opening Zombie Hunter?", "acceptedAnswer": {"@type": "Answer", "text": "Zombie Hunter is a browser game listing in the Survival category. Check the controls, loading notes, and related games before starting if you are on a restricted network."}}, {"@type": "Question", "name": "How do I control Zombie Hunter?", "acceptedAnswer": {"@type": "Answer", "text": "Surviving in Zombie Hunter is all about smart positioning and situational awareness. Here is your guide to dominating the undead: Step 1: Just Move! The moment the game starts, zombies will rush you. Use your thumb to move your character. You do not need a fire button—your hero will automatically shoot the zombies in range. Step 2: Kite the Horde. Never let the zombies surround you. Keep running in large circles (kiting) to gather the zombies into a tight group behind you, making them easier to manage. Step 3: Trigger the Barrels. Look out for red explosive barrels scattered around the stage. Don't shoot them immediately! Wait until a large group of zombies is walking right next to a barrel, then move so your auto-fire hits it for a massive multi-kill. Step 4: Grab the Airdrops. During the stage, supply drops will land from the sky. Rush to collect these airdrops! They will grant you powerful temporary buffs, such as increased fire rate, invincibility, or massive area damage, giving you the upper hand against the horde. Step 5: Survive and Clear. Keep moving, blowing up barrels, and utilizing airdrops until the zombie wave is completely wiped out to clear the level!. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Zombie Hunter?", "acceptedAnswer": {"@type": "Answer", "text": "Zombie Hunter is listed in the Survival category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Zombie Hunter does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Zombie Hunter?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Zombie Hunter support?", "acceptedAnswer": {"@type": "Answer", "text": "Device support has not been confirmed from the source listing. Check the provider's current requirements before playing."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/zombie-hunter#webpage", "url": "https://btwgame.com/games/zombie-hunter", "name": "Play Zombie Hunter Online Free - Survival Game | BTW game", "description": "Zombie Hunter is a survival browser game on BTW game. Check the controls below and open the embedded player to start.", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/zombie-hunter#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/zombie-hunter-79adb0b35f2a.webp"}, "citation": {"@type": "WebPage", "url": "https://minigame.com/en/game/zombie-hunter/info", "name": "Zombie Hunter source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Zombie Hunter Online Free - Survival Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Survival" data-game-slug="zombie-hunter" data-game-source="minigame" data-game-title="Zombie Hunter" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -150,6 +161,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/survival">More Survival</a>
 </div>
 </div>
@@ -406,20 +418,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Zombie Hunter',
-                    'game_category': 'Survival'
-                });
-            }
-        });
     </script>
 </body>
 </html>

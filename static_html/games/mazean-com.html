@@ -69,19 +69,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Two Player", "item": "https://btwgame.com/categories/two-player"}, {"@type": "ListItem", "position": 4, "name": "Mazean", "item": "https://btwgame.com/games/mazean-com"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Mazean?", "acceptedAnswer": {"@type": "Answer", "text": "Mazean is a multiplayer shooting FPS game where you command sleek robots with powerful laser guns, explosive grenades, and dynamic force fields. In this high-octane battle royale, your mission is to dismantle rival robots and seize the coveted power-up crowns to assert your dominance in the arena or die trying."}}, {"@type": "Question", "name": "How do I play Mazean?", "acceptedAnswer": {"@type": "Answer", "text": "Your mission in Mazean is to outmaneuver and outgun other players as you engage in fast-paced, futuristic combat. Choose your weapon and color of ammunition to strike your opponents with. Keep your fingers on the WASD keys and your hand on the mouse to shoot. This game is fast-paced, and you can easily be disassembled from all angles. As you roam around the maze, your opponent can pop out at any moment, so stay alert. You are on a structure on water with cliff edges that may give you vertigo. Don't worry; you won't fall off, so just concentrate on spotting the enemy. With its intense gameplay and cutting-edge visuals, Mazean challenges you to prove your prowess and rise to the top of the robot leaderboard! Don't be afraid to attack head-on, but only if you're ready to aim and shoot quickly, as opponents are quick to counterattack. The maze can be used to your advantage. Hide behind walls, and if you're not ready for offence, have your opponent find you. Be ready!"}}, {"@type": "Question", "name": "How do I control Mazean?", "acceptedAnswer": {"@type": "Answer", "text": "WASD = move Space = jump Shift = sprint Left click = shoot Right click = aim (Beam sniper only) Q = throw a Flash grenade E = deploy a temporary force field Tab = lock/unlock mouse or open settings menu. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Mazean?", "acceptedAnswer": {"@type": "Answer", "text": "Mazean is listed in the Two Player category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Mazean does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Mazean?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Mazean support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/mazean-com#webpage", "url": "https://btwgame.com/games/mazean-com", "name": "Play Mazean Online Free - Two Player Game | BTW game", "description": "Mazean is a multiplayer shooting FPS game where you command sleek robots with powerful laser guns, explosive grenades, and dynamic force fields. In this...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/mazean-com#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/mazean-com-cbe44dab753b.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/mazean-com", "name": "Mazean source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Mazean Online Free - Two Player Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Two Player" data-game-slug="mazean-com" data-game-source="crazygames" data-game-title="Mazean" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -153,6 +164,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/two-player">More Two Player</a>
 </div>
 </div>
@@ -415,20 +427,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Mazean',
-                    'game_category': 'Two Player'
-                });
-            }
-        });
     </script>
 </body>
 </html>

@@ -69,19 +69,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Racing", "item": "https://btwgame.com/categories/racing"}, {"@type": "ListItem", "position": 4, "name": "Draw Climber", "item": "https://btwgame.com/games/draw-climber"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Draw Climber?", "acceptedAnswer": {"@type": "Answer", "text": "Draw Climber is a quirky racing casual game where you control your characters by sketching their legs. Create any shape to keep moving, and if you get stuck, simply redraw to overcome obstacles."}}, {"@type": "Question", "name": "How do I play Draw Climber?", "acceptedAnswer": {"@type": "Answer", "text": "In Draw Climber, you start as a simple square block placed on a wild obstacle course filled with everything from deep holes to steep steps, tricky valleys, and towering peaks. Your goal? Outrace your opponent to the finish line—but how you get there is entirely up to your imagination. To move, you'll need to draw “legs” for your block. A small pad at the bottom center of the screen lets you sketch out any shape you want, and once you do, your block springs to life, moving according to the design. Need speed on flat terrain? Draw wheel-like legs. Climbing a steep wall? Try claws or hooks. Facing wide gaps? Long legs might just do the trick. The fun part is you’re not locked into one design—you can switch up your leg shapes at any point during the course. But be careful: legs that are too long can get trimmed down in tight spaces, so balance is key. Tip Experiment with different shapes and strategies to adapt to the terrain. At the end of each race, your final burst of speed determines how far you’ll launch—and the farther you fly, the more points you’ll rack up. Creativity, timing, and a bit of physics know-how are your best tools to come out on top."}}, {"@type": "Question", "name": "How do I control Draw Climber?", "acceptedAnswer": {"@type": "Answer", "text": "Use the Left Mouse Button to draw your legs and win the race. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Draw Climber?", "acceptedAnswer": {"@type": "Answer", "text": "Draw Climber is listed in the Racing category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Draw Climber does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Draw Climber?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Draw Climber support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/draw-climber#webpage", "url": "https://btwgame.com/games/draw-climber", "name": "Play Draw Climber Online Free - Racing Game | BTW game", "description": "Draw Climber is a quirky racing casual game where you control your characters by sketching their legs. Create any shape to keep moving, and if you get s...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/draw-climber#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/draw-climber-cc42bc375589.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/draw-climber", "name": "Draw Climber source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Draw Climber Online Free - Racing Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Racing" data-game-slug="draw-climber" data-game-source="crazygames" data-game-title="Draw Climber" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -153,6 +164,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/racing">More Racing</a>
 </div>
 </div>
@@ -415,20 +427,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Draw Climber',
-                    'game_category': 'Racing'
-                });
-            }
-        });
     </script>
 </body>
 </html>

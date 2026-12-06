@@ -69,19 +69,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Two Player", "item": "https://btwgame.com/categories/two-player"}, {"@type": "ListItem", "position": 4, "name": "cowz.io", "item": "https://btwgame.com/games/cowz-io"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is cowz.io?", "acceptedAnswer": {"@type": "Answer", "text": "Cowz.io is a chaotic action game where you battle corrupted farm animals in the once-peaceful fields of Killshire Farms. As a lone hero, you’ll slash through waves of possessed cows, gather powerful loot, and unravel bizarre secrets hidden in a land twisted by dark magic."}}, {"@type": "Question", "name": "How do I play cowz.io?", "acceptedAnswer": {"@type": "Answer", "text": "Controls Left mouse button to move, attack a monster, interact with NPCS and objects Right mouse button to use an equipped skill Press E and Q to use equipped skills Press R to drink from the bottle (restores health and mana) Press T to create a portal to town (requires a Scroll of Town Portal) Press M to open the atlas map Press S to open the character stats screen Press C or I to open your inventory Left-click items in your inventory to move and equip them Right-click a Scroll of Identify and then left-click an unidentified item to identify it"}}, {"@type": "Question", "name": "How do I control cowz.io?", "acceptedAnswer": {"@type": "Answer", "text": "Left mouse button to move, attack a monster, interact with NPCS and objects Right mouse button to use an equipped skill Press E and Q to use equipped skills Press R to drink from the bottle (restores health and mana) Press T to create a portal to town (requires a Scroll of Town Portal) Press M to open the atlas map Press S to open the character stats screen Press C or I to open your inventory Left-click items in your inventory to move and equip them Right-click a Scroll of Identify and then left-click an unidentified item to identify it. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is cowz.io?", "acceptedAnswer": {"@type": "Answer", "text": "cowz.io is listed in the Two Player category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if cowz.io does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of cowz.io?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does cowz.io support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/cowz-io#webpage", "url": "https://btwgame.com/games/cowz-io", "name": "Play cowz.io Online Free - Two Player Game | BTW game", "description": "Cowz.io is a chaotic action game where you battle corrupted farm animals in the once-peaceful fields of Killshire Farms. As a lone hero, you’ll slash th...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/cowz-io#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/cowz-io-36e38e68c838.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/cowz-io", "name": "cowz.io source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play cowz.io Online Free - Two Player Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Two Player" data-game-slug="cowz-io" data-game-source="crazygames" data-game-title="cowz.io" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -153,6 +164,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/two-player">More Two Player</a>
 </div>
 </div>
@@ -415,20 +427,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'cowz.io',
-                    'game_category': 'Two Player'
-                });
-            }
-        });
     </script>
 </body>
 </html>

@@ -70,19 +70,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Action", "item": "https://btwgame.com/categories/action"}, {"@type": "ListItem", "position": 4, "name": "Dinosaurs Merge Master", "item": "https://btwgame.com/games/dinosaurs-merge-master"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Dinosaurs Merge Master?", "acceptedAnswer": {"@type": "Answer", "text": "Dinosaurs Merge Master is a casual, cute animal game where you merge powerful dinosaurs and warriors to create a pretty unstoppable army. Carefully combine your characters to unlock stronger animals and put your creation to the test on the battlefield!"}}, {"@type": "Question", "name": "How do I play Dinosaurs Merge Master?", "acceptedAnswer": {"@type": "Answer", "text": "The main goal in Dinosaurs Merge Master is to strategically merge your dinosaurs, evolving them into even more powerful creatures. As you merge them, your newly created dinosaurs gain greater strength, ready to face off against increasingly tougher enemy dinosaurs on the battlefield. Build a prehistoric army Place your dinosaurs and human warriors on the battlefield and see how they fare against your foes. Spend the gold coinage earned from the battle on buying more units. Merge like a master Merge to create powerful new characters with more attacking power and health. Keep merging to concentrate all your power into one super unit. The cost of a new piece increases with every purchase, so merging gets tougher over time. Unlock new dinosaurs Every time you merge two new dinosaurs, you unlock a stronger dinosaur. The same goes for the human warriors! You can see your collection so far by clicking the cards icon. Travel to new lands You’ll soon be on your way to conquering new lands as you unlock more exotic and beastly dinosaurs with an insatiable appetite for your enemies' bones."}}, {"@type": "Question", "name": "How do I control Dinosaurs Merge Master?", "acceptedAnswer": {"@type": "Answer", "text": "Drag the left mouse button to merge. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Dinosaurs Merge Master?", "acceptedAnswer": {"@type": "Answer", "text": "Dinosaurs Merge Master is listed in the Action category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Dinosaurs Merge Master does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Dinosaurs Merge Master?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Dinosaurs Merge Master support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/dinosaurs-merge-master#webpage", "url": "https://btwgame.com/games/dinosaurs-merge-master", "name": "Play Dinosaurs Merge Master Online Free | BTW game", "description": "Dinosaurs Merge Master is a casual, cute animal game where you merge powerful dinosaurs and warriors to create a pretty unstoppable army. Carefully comb...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/dinosaurs-merge-master#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/dinosaurs-merge-master-2b8e8e2c829f.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/dinosaurs-merge-master", "name": "Dinosaurs Merge Master source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Dinosaurs Merge Master Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Action" data-game-slug="dinosaurs-merge-master" data-game-source="crazygames" data-game-title="Dinosaurs Merge Master" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -154,6 +165,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/action">More Action</a>
 </div>
 </div>
@@ -416,20 +428,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Dinosaurs Merge Master',
-                    'game_category': 'Action'
-                });
-            }
-        });
     </script>
 </body>
 </html>

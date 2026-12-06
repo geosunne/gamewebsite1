@@ -70,19 +70,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Horror", "item": "https://btwgame.com/categories/horror"}, {"@type": "ListItem", "position": 4, "name": "You Are Being Watched", "item": "https://btwgame.com/games/you-are-being-watched-horror-game"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is You Are Being Watched?", "acceptedAnswer": {"@type": "Answer", "text": "You Are Being Watched is a survival game where you explore all the rooms, solve puzzles, unlock areas of the map, interact, and try to collect everything you find. If you want to survive in the game you will need to look for essential items and manage them properly."}}, {"@type": "Question", "name": "How do I play You Are Being Watched?", "acceptedAnswer": {"@type": "Answer", "text": "Controls WASD = move LMB = shoot RMB = throw E = use / pick Q = grab / examine Space = jump C = crouch M = menu Tab = inventory 1234 = shortcuts"}}, {"@type": "Question", "name": "How do I control You Are Being Watched?", "acceptedAnswer": {"@type": "Answer", "text": "WASD = move LMB = shoot RMB = throw E = use / pick Q = grab / examine Space = jump C = crouch M = menu Tab = inventory 1234 = shortcuts. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is You Are Being Watched?", "acceptedAnswer": {"@type": "Answer", "text": "You Are Being Watched is listed in the Horror category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if You Are Being Watched does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of You Are Being Watched?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does You Are Being Watched support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/you-are-being-watched-horror-game#webpage", "url": "https://btwgame.com/games/you-are-being-watched-horror-game", "name": "Play You Are Being Watched Online Free | BTW game", "description": "You Are Being Watched is a survival game where you explore all the rooms, solve puzzles, unlock areas of the map, interact, and try to collect everythin...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/you-are-being-watched-horror-game#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/you-are-being-watched-horror-game-c6d60250ae48.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/you-are-being-watched-horror-game", "name": "You Are Being Watched source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play You Are Being Watched Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Horror" data-game-slug="you-are-being-watched-horror-game" data-game-source="crazygames" data-game-title="You Are Being Watched" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -154,6 +165,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/horror">More Horror</a>
 </div>
 </div>
@@ -416,20 +428,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'You Are Being Watched',
-                    'game_category': 'Horror'
-                });
-            }
-        });
     </script>
 </body>
 </html>

@@ -69,19 +69,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Casual", "item": "https://btwgame.com/categories/casual"}, {"@type": "ListItem", "position": 4, "name": "Rodha", "item": "https://btwgame.com/games/rodha"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Rodha?", "acceptedAnswer": {"@type": "Answer", "text": "Rodha is a 2D casual jumping game where you hop through 60 obstacle-filled levels, each one throwing new challenges in your path. Cannons, moving saws, and all kinds of contraptions stand between you and your destination."}}, {"@type": "Question", "name": "How do I play Rodha?", "acceptedAnswer": {"@type": "Answer", "text": "Your job in Rodha is seemingly simple. You are meant to get through each level without getting taken out. You'll be leaping over walls, spikes, and gaps, all while trying to make it to the portal at the end. Watch out for thin platforms as they vanish shortly after you land on them, so keep moving and don't linger. Checkpoints come in the form of flags scattered through each level. Run past one, and it's yours, so if you fall, you'll pick back up from there rather than starting all over. Rodha is a fast-paced game, so if you get distracted, even for a second, you will find yourself stopped in your tracks and back to the beginning. Some levels have stars hidden in them. Grab those whenever you can, as they're your ticket to unlocking new skins back in the main menu. Coins are also worth collecting throughout your run, and you can spend them in the shop on 9 unique character skins ranging from 50 to 250 coins. Rodha has a bit of a learning curve at first. You need to get used to the controls, but more importantly, to the speed. Once the timing of your jumps starts to click, the whole game opens up, so stay patient, and you will find yourself moving on from level to level in no time."}}, {"@type": "Question", "name": "How do I control Rodha?", "acceptedAnswer": {"@type": "Answer", "text": "A / left arrow key = jump to the left D / right arrow key = jump to the right Press the button twice for a double jump. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Rodha?", "acceptedAnswer": {"@type": "Answer", "text": "Rodha is listed in the Casual category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Rodha does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Rodha?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Rodha support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/rodha#webpage", "url": "https://btwgame.com/games/rodha", "name": "Play Rodha Online Free - Casual Game | BTW game", "description": "Rodha is a 2D casual jumping game where you hop through 60 obstacle-filled levels, each one throwing new challenges in your path. Cannons, moving saws,...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/rodha#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/rodha-2905143a360b.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/rodha", "name": "Rodha source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Rodha Online Free - Casual Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Casual" data-game-slug="rodha" data-game-source="crazygames" data-game-title="Rodha" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -153,6 +164,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/casual">More Casual</a>
 </div>
 </div>
@@ -415,20 +427,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Rodha',
-                    'game_category': 'Casual'
-                });
-            }
-        });
     </script>
 </body>
 </html>

@@ -70,19 +70,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Shooter", "item": "https://btwgame.com/categories/shooter"}, {"@type": "ListItem", "position": 4, "name": "Wild Archer: Castle Defense", "item": "https://btwgame.com/games/wild-archer-castle-defense"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Wild Archer: Castle Defense?", "acceptedAnswer": {"@type": "Answer", "text": "Wild Archer: Castle Defense is a casual game where you are the last surviving archer hero and defender of your kingdom, embark on an epic journey to reclaim your castle, rescue the princess, and restore your empire to its former glory! Face relentless waves of invaders, expand your castle, and build a formidable defense to thwart your enemies."}}, {"@type": "Question", "name": "How do I play Wild Archer: Castle Defense?", "acceptedAnswer": {"@type": "Answer", "text": "Controls WASD or arrow keys or drag left mouse button = move character Left mouse button = interact with in-game UI"}}, {"@type": "Question", "name": "How do I control Wild Archer: Castle Defense?", "acceptedAnswer": {"@type": "Answer", "text": "WASD or arrow keys or drag left mouse button = move character Left mouse button = interact with in-game UI. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Wild Archer: Castle Defense?", "acceptedAnswer": {"@type": "Answer", "text": "Wild Archer: Castle Defense is listed in the Shooter category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Wild Archer: Castle Defense does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Wild Archer: Castle Defense?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Wild Archer: Castle Defense support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/wild-archer-castle-defense#webpage", "url": "https://btwgame.com/games/wild-archer-castle-defense", "name": "Play Wild Archer: Castle Defense Online Free | BTW game", "description": "Wild Archer: Castle Defense is a casual game where you are the last surviving archer hero and defender of your kingdom, embark on an epic journey to rec...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/wild-archer-castle-defense#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/wild-archer-castle-defense-3e7b7d1f2d2f.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/wild-archer-castle-defense", "name": "Wild Archer: Castle Defense source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Wild Archer: Castle Defense Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Shooter" data-game-slug="wild-archer-castle-defense" data-game-source="crazygames" data-game-title="Wild Archer: Castle Defense" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -154,6 +165,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/shooter">More Shooter</a>
 </div>
 </div>
@@ -416,20 +428,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Wild Archer: Castle Defense',
-                    'game_category': 'Shooter'
-                });
-            }
-        });
     </script>
 </body>
 </html>

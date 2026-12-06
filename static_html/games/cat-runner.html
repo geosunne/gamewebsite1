@@ -64,19 +64,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Runner", "item": "https://btwgame.com/categories/runner"}, {"@type": "ListItem", "position": 4, "name": "Cat Runner", "item": "https://btwgame.com/games/cat-runner"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I know before opening Cat Runner?", "acceptedAnswer": {"@type": "Answer", "text": "Cat Runner is a browser game listing in the Runner category. Check the controls, loading notes, and related games before starting if you are on a restricted network."}}, {"@type": "Question", "name": "How do I control Cat Runner?", "acceptedAnswer": {"@type": "Answer", "text": "Arrow Keys: Move left/right Spacebar: Jump Mouse: Navigate menus. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Cat Runner?", "acceptedAnswer": {"@type": "Answer", "text": "Cat Runner is listed in the Runner category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Cat Runner does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Cat Runner?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Cat Runner support?", "acceptedAnswer": {"@type": "Answer", "text": "Device support has not been confirmed from the source listing. Check the provider's current requirements before playing."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/cat-runner#webpage", "url": "https://btwgame.com/games/cat-runner", "name": "Play Cat Runner Online Free - Runner Game | BTW game", "description": "Cat Runner is a runner browser game on BTW game. Check the controls below and open the embedded player to start.", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/cat-runner#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/cat-runner-3c39d7546b01.webp"}, "citation": {"@type": "WebPage", "url": "https://www.onlinegames.io/cat-runner/", "name": "Cat Runner source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Cat Runner Online Free - Runner Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Runner" data-game-slug="cat-runner" data-game-source="catalog" data-game-title="Cat Runner" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -148,6 +159,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/runner">More Runner</a>
 </div>
 </div>
@@ -422,20 +434,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Cat Runner',
-                    'game_category': 'Runner'
-                });
-            }
-        });
     </script>
 </body>
 </html>

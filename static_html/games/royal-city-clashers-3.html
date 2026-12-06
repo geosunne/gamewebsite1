@@ -69,19 +69,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Two Player", "item": "https://btwgame.com/categories/two-player"}, {"@type": "ListItem", "position": 4, "name": "Royal City Clashers 3", "item": "https://btwgame.com/games/royal-city-clashers-3"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Royal City Clashers 3?", "acceptedAnswer": {"@type": "Answer", "text": "Royal City Clashers 3 is the next epic title from the bloodthirsty and retro Royal City Clashers series. Trouble in Royal City never ends – this city is full of violence, lawbreaking and unruly behaviour and it is your job to try and bring order to the streets and eliminate various enemies, thugs and aliens!"}}, {"@type": "Question", "name": "How do I play Royal City Clashers 3?", "acceptedAnswer": {"@type": "Answer", "text": "Player 1 controls WASD to move Space bar or B to attack V to run N to drop weapon QE to swap weapon Player 2 controls Arrow keys to move to move Numpad 0 and 2 to attack Numpad 1 to run Numpad 3 to drop weapon Numpad 4 and 6 to swap weapon"}}, {"@type": "Question", "name": "How do I control Royal City Clashers 3?", "acceptedAnswer": {"@type": "Answer", "text": "Player 1 controls WASD to move Space bar or B to attack V to run N to drop weapon QE to swap weapon Player 2 controls Arrow keys to move to move Numpad 0 and 2 to attack Numpad 1 to run Numpad 3 to drop weapon Numpad 4 and 6 to swap weapon. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Royal City Clashers 3?", "acceptedAnswer": {"@type": "Answer", "text": "Royal City Clashers 3 is listed in the Two Player category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Royal City Clashers 3 does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Royal City Clashers 3?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Royal City Clashers 3 support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/royal-city-clashers-3#webpage", "url": "https://btwgame.com/games/royal-city-clashers-3", "name": "Play Royal City Clashers 3 Online Free | BTW game", "description": "Royal City Clashers 3 is the next epic title from the bloodthirsty and retro Royal City Clashers series. Trouble in Royal City never ends – this city is...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/royal-city-clashers-3#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/royal-city-clashers-3-8ab9a97701af.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/royal-city-clashers-3", "name": "Royal City Clashers 3 source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Royal City Clashers 3 Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Two Player" data-game-slug="royal-city-clashers-3" data-game-source="crazygames" data-game-title="Royal City Clashers 3" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -153,6 +164,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/two-player">More Two Player</a>
 </div>
 </div>
@@ -415,20 +427,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Royal City Clashers 3',
-                    'game_category': 'Two Player'
-                });
-            }
-        });
     </script>
 </body>
 </html>

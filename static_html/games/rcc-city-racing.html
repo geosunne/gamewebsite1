@@ -70,19 +70,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Racing", "item": "https://btwgame.com/categories/racing"}, {"@type": "ListItem", "position": 4, "name": "RCC City Racing", "item": "https://btwgame.com/games/rcc-city-racing"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is RCC City Racing?", "acceptedAnswer": {"@type": "Answer", "text": "RCC City Racing is a street racing game with 3D graphics. There are many different game modes to keep you entertained in this title, they range from free play where you are chased by the police around a city as they try to put a stop to joy ride at every turn to multiplayer destruction derbies."}}, {"@type": "Question", "name": "How do I play RCC City Racing?", "acceptedAnswer": {"@type": "Answer", "text": "Controls WASD or arrow keys to drive Space bar to use handbrake"}}, {"@type": "Question", "name": "How do I control RCC City Racing?", "acceptedAnswer": {"@type": "Answer", "text": "WASD or arrow keys to drive Space bar to use handbrake. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is RCC City Racing?", "acceptedAnswer": {"@type": "Answer", "text": "RCC City Racing is listed in the Racing category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if RCC City Racing does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of RCC City Racing?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does RCC City Racing support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/rcc-city-racing#webpage", "url": "https://btwgame.com/games/rcc-city-racing", "name": "Play RCC City Racing Online Free - Racing Game | BTW game", "description": "RCC City Racing is a street racing game with 3D graphics. There are many different game modes to keep you entertained in this title, they range from fre...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/rcc-city-racing#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/rcc-city-racing-86a4b30d31a7.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/rcc-city-racing", "name": "RCC City Racing source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play RCC City Racing Online Free - Racing Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Racing" data-game-slug="rcc-city-racing" data-game-source="crazygames" data-game-title="RCC City Racing" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -154,6 +165,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/racing">More Racing</a>
 </div>
 </div>
@@ -416,20 +428,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'RCC City Racing',
-                    'game_category': 'Racing'
-                });
-            }
-        });
     </script>
 </body>
 </html>

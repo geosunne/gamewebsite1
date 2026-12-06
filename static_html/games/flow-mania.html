@@ -71,19 +71,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Match & Merge", "item": "https://btwgame.com/categories/match-and-merge"}, {"@type": "ListItem", "position": 4, "name": "Flow Mania", "item": "https://btwgame.com/games/flow-mania"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Flow Mania?", "acceptedAnswer": {"@type": "Answer", "text": "Flow Mania is an epic and challenging puzzle game in which you must attempt to connect all of the colored dots on each level. This might sound easy, but you have to think hard about the way that you move the colored dots and connect them together as there is only one correct path for each level."}}, {"@type": "Question", "name": "How do I play Flow Mania?", "acceptedAnswer": {"@type": "Answer", "text": "Controls Hold left mouse button to create a line."}}, {"@type": "Question", "name": "How do I control Flow Mania?", "acceptedAnswer": {"@type": "Answer", "text": "Hold left mouse button to create a line. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Flow Mania?", "acceptedAnswer": {"@type": "Answer", "text": "Flow Mania is listed in the Match & Merge category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Flow Mania does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Flow Mania?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Flow Mania support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/flow-mania#webpage", "url": "https://btwgame.com/games/flow-mania", "name": "Play Flow Mania Online Free - Match & Merge Game | BTW game", "description": "Flow Mania is an epic and challenging puzzle game in which you must attempt to connect all of the colored dots on each level. This might sound easy, but...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/flow-mania#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/flow-mania-a16608989c0a.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/flow-mania", "name": "Flow Mania source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Flow Mania Online Free - Match &amp; Merge Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Match &amp; Merge" data-game-slug="flow-mania" data-game-source="crazygames" data-game-title="Flow Mania" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -155,6 +166,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/match-and-merge">More Match &amp; Merge</a>
 </div>
 </div>
@@ -417,20 +429,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Flow Mania',
-                    'game_category': 'Match &amp; Merge'
-                });
-            }
-        });
     </script>
 </body>
 </html>

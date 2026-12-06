@@ -1680,6 +1680,25 @@ def render_nav_script():
     </script>
     '''
 
+def render_ga_head_snippet():
+    return '''<script>
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
+    </script>'''
+
 def render_head(title, description, canonical_path, og_image=SOCIAL_IMAGE, extra_jsonld=None):
     canonical = f"{SITE_URL}{canonical_path}"
     image = og_image or SOCIAL_IMAGE
@@ -1703,13 +1722,8 @@ def render_head(title, description, canonical_path, og_image=SOCIAL_IMAGE, extra
     <link rel="canonical" href="{html_escape(canonical, quote=True)}">
     <link rel="stylesheet" href="/assets/css/site.css">
     <script src="/assets/js/catalog-status.js" defer></script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() {{ dataLayer.push(arguments); }}
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
-    </script>
+    <script src="/assets/js/analytics.js" defer></script>
+    {render_ga_head_snippet()}
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243" crossorigin="anonymous"></script>
     {jsonld}
     <title>{html_escape(title)}</title>
@@ -1973,7 +1987,7 @@ def generate_index_page(games):
     return f'''<!DOCTYPE html>
 <html lang="en">
 {render_head("BTW game - Play Free Online Browser Games", f"Play {len(games):,} free browser games on BTW game. Explore action, puzzle, racing, sports, and casual games with controls and play notes.", "/", SOCIAL_IMAGE, extra_jsonld)}
-<body>
+<body data-page-type="home">
     {render_header("home")}
     <main>
         <div class="home-layout container">
@@ -2088,7 +2102,7 @@ def generate_games_page(games):
     return f'''<!DOCTYPE html>
 <html lang="en">
 {render_head("All Games | BTW game", f"Browse {len(games):,} free browser games at BTW game. Compare game categories, controls, and play guides before choosing a game.", "/games", SOCIAL_IMAGE, extra_jsonld)}
-<body>
+<body data-page-type="catalog">
     {render_header("games")}
     <main class="container">
         <div class="app-layout">
@@ -2336,7 +2350,7 @@ def generate_category_page(category, games):
     return f'''<!DOCTYPE html>
 <html lang="en">
 {render_head(title, description, category_url(category), SOCIAL_IMAGE, extra_jsonld)}
-<body>
+<body data-page-type="category" data-category-slug="{html_escape(cat_slug, quote=True)}">
     {render_header("games")}
     <main class="container">
         <div class="app-layout">
@@ -2412,7 +2426,7 @@ def generate_best_page(definition, games):
     return f'''<!DOCTYPE html>
 <html lang="en">
 {render_head(f'{definition["title"]} | BTW game', definition["description"], canonical_path, SOCIAL_IMAGE, extra_jsonld)}
-<body>
+<body data-page-type="best" data-guide-slug="{html_escape(definition['slug'], quote=True)}">
     {render_header(active_nav)}
     <main class="container">
         <div class="app-layout">
@@ -2481,7 +2495,7 @@ def render_plain_content_page(slug, title, description, sections, faq_items=None
     return f'''<!DOCTYPE html>
 <html lang="en">
 {render_head(f'{title} | BTW game', description, canonical_path, SOCIAL_IMAGE, jsonld)}
-<body>
+<body data-page-type="trust">
     {render_header("")}
     <main class="container">
         <article class="content-page">
@@ -3177,21 +3191,16 @@ def generate_game_page(game_data, related_games):
     <link rel="stylesheet" href="/assets/css/site.css">
     {jsonld_html}
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() {{ dataLayer.push(arguments); }}
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
-    </script>
+    <!-- Google tag (gtag.js) with production-host guard -->
+    {render_ga_head_snippet()}
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"
          crossorigin="anonymous"></script>
 
     <title>{page_title_attr}</title>
     <script src="/assets/js/catalog-status.js" defer></script>
+    <script src="/assets/js/analytics.js" defer></script>
 </head>
-<body>
+<body data-page-type="game" data-game-slug="{slug_attr}" data-game-title="{title_attr}" data-game-category="{html_escape(category_name, quote=True)}" data-game-source="{html_escape(clean_text(game_data.get('source') or 'catalog'), quote=True)}">
     {render_header("games")}
 
     <main class="container">
@@ -3233,6 +3242,7 @@ def generate_game_page(game_data, related_games):
                             </div>
                             <div class="game-action-row">
                                 <a class="button-primary" href="#gameContainer">Play now</a>
+                                {('<button type="button" class="button-secondary" id="fullscreenBtn">Fullscreen</button>' if iframe_url else '')}
                                 <a class="button-secondary" href="{category_href_attr}">More {category_html}</a>
                             </div>
                         </div>
@@ -3289,25 +3299,7 @@ def generate_game_page(game_data, related_games):
 
     {render_footer()}
 
-    <script>
-        function toggleMenu() {{
-            document.getElementById('navLinks').classList.toggle('active');
-        }}
-
-        function navSearchGames() {{
-            const query = document.getElementById('navSearchInput').value.trim();
-            window.location.href = query ? `/games?search=${{encodeURIComponent(query)}}` : '/games';
-        }}
-
-        document.addEventListener('DOMContentLoaded', function() {{
-            if (typeof gtag !== 'undefined') {{
-                gtag('event', 'game_view', {{
-                    'game_name': '{title_attr}',
-                    'game_category': '{category_html}'
-                }});
-            }}
-        }});
-    </script>
+    {render_nav_script()}
 </body>
 </html>'''
 

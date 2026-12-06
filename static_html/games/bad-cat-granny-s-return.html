@@ -71,19 +71,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Horror", "item": "https://btwgame.com/categories/horror"}, {"@type": "ListItem", "position": 4, "name": "Bad Cat - Granny's Return", "item": "https://btwgame.com/games/bad-cat-granny-s-return"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Bad Cat - Granny's Return?", "acceptedAnswer": {"@type": "Answer", "text": "Bad Cat - Granny's Return is a delightful casual adventure where you embrace the life of a mischievous feline. Explore a sprawling house filled with interactive objects to climb, scratch, and topple."}}, {"@type": "Question", "name": "How do I play Bad Cat - Granny's Return?", "acceptedAnswer": {"@type": "Answer", "text": "Controls WASD = move E = interact Q = hit Space = Jump P = pause"}}, {"@type": "Question", "name": "How do I control Bad Cat - Granny's Return?", "acceptedAnswer": {"@type": "Answer", "text": "WASD = move E = interact Q = hit Space = Jump P = pause. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Bad Cat - Granny's Return?", "acceptedAnswer": {"@type": "Answer", "text": "Bad Cat - Granny's Return is listed in the Horror category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Bad Cat - Granny's Return does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Bad Cat - Granny's Return?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Bad Cat - Granny's Return support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/bad-cat-granny-s-return#webpage", "url": "https://btwgame.com/games/bad-cat-granny-s-return", "name": "Play Bad Cat - Granny's Return Online Free | BTW game", "description": "Bad Cat - Granny's Return is a delightful casual adventure where you embrace the life of a mischievous feline. Explore a sprawling house filled with int...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/bad-cat-granny-s-return#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/bad-cat-granny-s-return-c0434f3674ee.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/bad-cat-granny-s-return", "name": "Bad Cat - Granny's Return source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Bad Cat - Granny's Return Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Horror" data-game-slug="bad-cat-granny-s-return" data-game-source="crazygames" data-game-title="Bad Cat - Granny's Return" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -155,6 +166,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/horror">More Horror</a>
 </div>
 </div>
@@ -417,20 +429,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Bad Cat - Granny&#x27;s Return',
-                    'game_category': 'Horror'
-                });
-            }
-        });
     </script>
 </body>
 </html>

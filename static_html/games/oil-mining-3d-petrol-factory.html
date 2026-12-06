@@ -69,19 +69,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Idle & Clicker", "item": "https://btwgame.com/categories/idle-and-clicker"}, {"@type": "ListItem", "position": 4, "name": "Oil Mining 3D: Petrol Factory", "item": "https://btwgame.com/games/oil-mining-3d-petrol-factory"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Oil Mining 3D: Petrol Factory?", "acceptedAnswer": {"@type": "Answer", "text": "Oil Mining 3D: Petrol Factory is an idle simulation game where you step into the oil era and build your own energy empire from the ground up. Drill, refine, upgrade, and expand your way to becoming a powerful tycoon in the global oil industry."}}, {"@type": "Question", "name": "How do I play Oil Mining 3D: Petrol Factory?", "acceptedAnswer": {"@type": "Answer", "text": "Controls Use the left mouse button to interact with the in-game UI."}}, {"@type": "Question", "name": "How do I control Oil Mining 3D: Petrol Factory?", "acceptedAnswer": {"@type": "Answer", "text": "Use the left mouse button to interact with the in-game UI. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Oil Mining 3D: Petrol Factory?", "acceptedAnswer": {"@type": "Answer", "text": "Oil Mining 3D: Petrol Factory is listed in the Idle & Clicker category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Oil Mining 3D: Petrol Factory does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Oil Mining 3D: Petrol Factory?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Oil Mining 3D: Petrol Factory support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/oil-mining-3d-petrol-factory#webpage", "url": "https://btwgame.com/games/oil-mining-3d-petrol-factory", "name": "Play Oil Mining 3D: Petrol Factory Online Free | BTW game", "description": "Oil Mining 3D: Petrol Factory is an idle simulation game where you step into the oil era and build your own energy empire from the ground up. Drill, ref...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/oil-mining-3d-petrol-factory#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/oil-mining-3d-petrol-factory-a58b157e8c29.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/oil-mining-3d-petrol-factory", "name": "Oil Mining 3D: Petrol Factory source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Oil Mining 3D: Petrol Factory Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Idle &amp; Clicker" data-game-slug="oil-mining-3d-petrol-factory" data-game-source="crazygames" data-game-title="Oil Mining 3D: Petrol Factory" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -153,6 +164,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/idle-and-clicker">More Idle &amp; Clicker</a>
 </div>
 </div>
@@ -415,20 +427,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Oil Mining 3D: Petrol Factory',
-                    'game_category': 'Idle &amp; Clicker'
-                });
-            }
-        });
     </script>
 </body>
 </html>

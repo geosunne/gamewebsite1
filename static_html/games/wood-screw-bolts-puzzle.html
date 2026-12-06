@@ -68,19 +68,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Puzzle", "item": "https://btwgame.com/categories/puzzle"}, {"@type": "ListItem", "position": 4, "name": "Wood Screw: Bolts Puzzle", "item": "https://btwgame.com/games/wood-screw-bolts-puzzle"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Wood Screw: Bolts Puzzle?", "acceptedAnswer": {"@type": "Answer", "text": "Wood Screw is a clever puzzle game where you twist and remove bolts to clear wooden boards in the right order. Each level challenges your logic and timing, turning simple mechanics into brain-teasing fun."}}, {"@type": "Question", "name": "How do I play Wood Screw: Bolts Puzzle?", "acceptedAnswer": {"@type": "Answer", "text": "Controls Tap or use the left mouse button to twist bolts and use in-game buttons."}}, {"@type": "Question", "name": "How do I control Wood Screw: Bolts Puzzle?", "acceptedAnswer": {"@type": "Answer", "text": "Tap or use the left mouse button to twist bolts and use in-game buttons. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Wood Screw: Bolts Puzzle?", "acceptedAnswer": {"@type": "Answer", "text": "Wood Screw: Bolts Puzzle is listed in the Puzzle category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Wood Screw: Bolts Puzzle does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Wood Screw: Bolts Puzzle?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Wood Screw: Bolts Puzzle support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/wood-screw-bolts-puzzle#webpage", "url": "https://btwgame.com/games/wood-screw-bolts-puzzle", "name": "Play Wood Screw: Bolts Puzzle Online Free | BTW game", "description": "Wood Screw is a clever puzzle game where you twist and remove bolts to clear wooden boards in the right order. Each level challenges your logic and timi...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/wood-screw-bolts-puzzle#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/wood-screw-bolts-puzzle-15f4d4891bb9.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/wood-screw-bolts-puzzle", "name": "Wood Screw: Bolts Puzzle source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Wood Screw: Bolts Puzzle Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Puzzle" data-game-slug="wood-screw-bolts-puzzle" data-game-source="crazygames" data-game-title="Wood Screw: Bolts Puzzle" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -152,6 +163,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/puzzle">More Puzzle</a>
 </div>
 </div>
@@ -414,20 +426,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Wood Screw: Bolts Puzzle',
-                    'game_category': 'Puzzle'
-                });
-            }
-        });
     </script>
 </body>
 </html>

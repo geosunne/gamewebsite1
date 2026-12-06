@@ -63,19 +63,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Dress Up", "item": "https://btwgame.com/categories/dress-up"}, {"@type": "ListItem", "position": 4, "name": "BFFs Black Friday Collection", "item": "https://btwgame.com/games/bffs-black-friday-collection"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I know before opening BFFs Black Friday Collection?", "acceptedAnswer": {"@type": "Answer", "text": "BFFs Black Friday Collection is a browser game listing in the Dress Up category. Check the controls, loading notes, and related games before starting if you are on a restricted network."}}, {"@type": "Question", "name": "How do I control BFFs Black Friday Collection?", "acceptedAnswer": {"@type": "Answer", "text": "Mouse: Move and aim Left Click: Primary action Right Click: Secondary action WASD: Alternative movement. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is BFFs Black Friday Collection?", "acceptedAnswer": {"@type": "Answer", "text": "BFFs Black Friday Collection is listed in the Dress Up category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if BFFs Black Friday Collection does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of BFFs Black Friday Collection?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does BFFs Black Friday Collection support?", "acceptedAnswer": {"@type": "Answer", "text": "Device support has not been confirmed from the source listing. Check the provider's current requirements before playing."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/bffs-black-friday-collection#webpage", "url": "https://btwgame.com/games/bffs-black-friday-collection", "name": "Play BFFs Black Friday Collection Online Free | BTW game", "description": "BFFs Black Friday Collection is a dress up browser game on BTW game. Check the controls below and open the embedded player to start.", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/bffs-black-friday-collection#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/bffs-black-friday-collection-94a93f6ea592.webp"}, "citation": {"@type": "WebPage", "url": "https://www.onlinegames.io/bffs-black-friday-collection/", "name": "BFFs Black Friday Collection source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play BFFs Black Friday Collection Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Dress Up" data-game-slug="bffs-black-friday-collection" data-game-source="catalog" data-game-title="BFFs Black Friday Collection" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -147,6 +158,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/dress-up">More Dress Up</a>
 </div>
 </div>
@@ -413,20 +425,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'BFFs Black Friday Collection',
-                    'game_category': 'Dress Up'
-                });
-            }
-        });
     </script>
 </body>
 </html>

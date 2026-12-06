@@ -72,19 +72,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Mahjong & Card", "item": "https://btwgame.com/categories/mahjong-and-card"}, {"@type": "ListItem", "position": 4, "name": "Solitaire: The Great Journey", "item": "https://btwgame.com/games/solitaire-the-great-journey"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Solitaire: The Great Journey?", "acceptedAnswer": {"@type": "Answer", "text": "Solitaire: The Great Journey is a relaxing card game that blends classic solitaire mechanics with an adventurous twist. Match cards one above or below your stack to clear the table and move forward."}}, {"@type": "Question", "name": "How do I play Solitaire: The Great Journey?", "acceptedAnswer": {"@type": "Answer", "text": "To complete a level, you need to remove all the cards from the playing field. The cards are removed from the field according to the classic scheme: ace, king, queen, jack, ten, and so on. The more cards remain in the deck, the more coins you get at the end of the level!"}}, {"@type": "Question", "name": "How do I control Solitaire: The Great Journey?", "acceptedAnswer": {"@type": "Answer", "text": "Use the left mouse button to interact with the in-game UI. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Solitaire: The Great Journey?", "acceptedAnswer": {"@type": "Answer", "text": "Solitaire: The Great Journey is listed in the Mahjong & Card category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Solitaire: The Great Journey does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Solitaire: The Great Journey?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Solitaire: The Great Journey support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/solitaire-the-great-journey#webpage", "url": "https://btwgame.com/games/solitaire-the-great-journey", "name": "Play Solitaire: The Great Journey Online Free | BTW game", "description": "Solitaire: The Great Journey is a relaxing card game that blends classic solitaire mechanics with an adventurous twist. Match cards one above or below y...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/solitaire-the-great-journey#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/solitaire-the-great-journey-012df26d3048.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/solitaire-the-great-journey", "name": "Solitaire: The Great Journey source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Solitaire: The Great Journey Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Mahjong &amp; Card" data-game-slug="solitaire-the-great-journey" data-game-source="crazygames" data-game-title="Solitaire: The Great Journey" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -156,6 +167,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/mahjong-and-card">More Mahjong &amp; Card</a>
 </div>
 </div>
@@ -418,20 +430,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Solitaire: The Great Journey',
-                    'game_category': 'Mahjong &amp; Card'
-                });
-            }
-        });
     </script>
 </body>
 </html>

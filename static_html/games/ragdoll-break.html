@@ -67,19 +67,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Casual", "item": "https://btwgame.com/categories/casual"}, {"@type": "ListItem", "position": 4, "name": "Playground Man! Ragdoll Show!", "item": "https://btwgame.com/games/ragdoll-break"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Playground Man! Ragdoll Show!?", "acceptedAnswer": {"@type": "Answer", "text": "Playground Man! Ragdoll Show!"}}, {"@type": "Question", "name": "How do I play Playground Man! Ragdoll Show!?", "acceptedAnswer": {"@type": "Answer", "text": "Ragdoll Break is a wild physics-based adventure where chaos is pretty much the goal. Press and hold objects to move them, then release to launch them into action. Your mission? Inflict maximum damage on the stickman using anything and everything at your disposal. Drop a car on its head, hurl a ball straight at it, or send it tumbling down a flight of stairs. Some levels feature multiple stickmen: double the targets, double the strategy! Position your ragdoll in the path of speeding traffic, beneath a falling barbell, or against an unforgiving wall. Every action triggers a reaction, so experiment with different ways to unleash destruction. With realistic ragdoll physics, unpredictable puzzles, and endless ways to cause mayhem, Ragdoll Break is the ultimate test of creativity and problem-solving skills. Your challenge is to find the most devastating solutions to your ragdoll's demise."}}, {"@type": "Question", "name": "How do I control Playground Man! Ragdoll Show!?", "acceptedAnswer": {"@type": "Answer", "text": "Drag the left mouse button to move the object. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Playground Man! Ragdoll Show!?", "acceptedAnswer": {"@type": "Answer", "text": "Playground Man! Ragdoll Show! is listed in the Casual category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Playground Man! Ragdoll Show! does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Playground Man! Ragdoll Show!?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Playground Man! Ragdoll Show! support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/ragdoll-break#webpage", "url": "https://btwgame.com/games/ragdoll-break", "name": "Play Playground Man! Ragdoll Show! Online Free | BTW game", "description": "Playground Man! Ragdoll Show!", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/ragdoll-break#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/ragdoll-break-9c4932ae3f5c.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/ragdoll-break", "name": "Playground Man! Ragdoll Show! source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Playground Man! Ragdoll Show! Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Casual" data-game-slug="ragdoll-break" data-game-source="crazygames" data-game-title="Playground Man! Ragdoll Show!" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -151,6 +162,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/casual">More Casual</a>
 </div>
 </div>
@@ -413,20 +425,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Playground Man! Ragdoll Show!',
-                    'game_category': 'Casual'
-                });
-            }
-        });
     </script>
 </body>
 </html>

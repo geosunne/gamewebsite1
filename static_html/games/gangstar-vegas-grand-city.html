@@ -69,19 +69,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Driving", "item": "https://btwgame.com/categories/driving"}, {"@type": "ListItem", "position": 4, "name": "Gangster Vegas Grand City", "item": "https://btwgame.com/games/gangstar-vegas-grand-city"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Gangster Vegas Grand City?", "acceptedAnswer": {"@type": "Answer", "text": "Gangsta Vegas Grand City game - rule Las Vegas. Gangster Vegas Grand City is an epic game of exploration and destruction in which you can drive around a crowded Vegas city and cause as much mayhem as you can!"}}, {"@type": "Question", "name": "How do I play Gangster Vegas Grand City?", "acceptedAnswer": {"@type": "Answer", "text": "Controls WASD or arrow keys to move or drive F to enter a vehicle Space bar to jump or use handbrake Shift to walk or use nitro"}}, {"@type": "Question", "name": "How do I control Gangster Vegas Grand City?", "acceptedAnswer": {"@type": "Answer", "text": "WASD or arrow keys to move or drive F to enter a vehicle Space bar to jump or use handbrake Shift to walk or use nitro. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Gangster Vegas Grand City?", "acceptedAnswer": {"@type": "Answer", "text": "Gangster Vegas Grand City is listed in the Driving category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Gangster Vegas Grand City does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Gangster Vegas Grand City?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Gangster Vegas Grand City support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/gangstar-vegas-grand-city#webpage", "url": "https://btwgame.com/games/gangstar-vegas-grand-city", "name": "Play Gangster Vegas Grand City Online Free | BTW game", "description": "Gangsta Vegas Grand City game - rule Las Vegas. Gangster Vegas Grand City is an epic game of exploration and destruction in which you can drive around a...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/gangstar-vegas-grand-city#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/gangstar-vegas-grand-city-6dcae5eb58e5.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/gangstar-vegas-grand-city", "name": "Gangster Vegas Grand City source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Gangster Vegas Grand City Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Driving" data-game-slug="gangstar-vegas-grand-city" data-game-source="crazygames" data-game-title="Gangster Vegas Grand City" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -153,6 +164,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/driving">More Driving</a>
 </div>
 </div>
@@ -415,20 +427,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Gangster Vegas Grand City',
-                    'game_category': 'Driving'
-                });
-            }
-        });
     </script>
 </body>
 </html>

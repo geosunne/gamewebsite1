@@ -69,19 +69,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Survival", "item": "https://btwgame.com/categories/survival"}, {"@type": "ListItem", "position": 4, "name": "Pottery Master", "item": "https://btwgame.com/games/pottery-master"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Pottery Master?", "acceptedAnswer": {"@type": "Answer", "text": "Pottery Master is a casual art game where you paint your way to crafting perfection. Use your virtual hands to mold your clay, then your tools to shape and paint them."}}, {"@type": "Question", "name": "How do I play Pottery Master?", "acceptedAnswer": {"@type": "Answer", "text": "Pottery Master lets you learn the craft of clay without getting your hands dirty! You will be given some simple directions at the beginning of the game, so follow them carefully to properly understand the clay-making movements. Swipe up in the middle of the clay to stretch the pottery, and swipe down in the middle to shrink it. Swipe along the sides to widen and open the shape as it spins on the wheel. Each level provides a silhouette that shows the type of pottery you are meant to mold. Follow the outline closely as you shape your creation. You will be graded on this at the end of each creation. Use chisels to carve and refine the pottery, then smooth out the surface with a sponge to create a clean, even finish. Once the shape is complete, add color to your piece. Choose from classic shades like white, blue, red, and yellow, or unlock additional colors such as orange, purple, pink, mustard, fuchsia, and green. Multiple paintbrushes are available, allowing for different styles and finishes. You will craft a wide variety of pottery, including cylinder vases, bud vases, trumpet vases, amphora vases, and many more unique designs. At the end of each creation, you will receive an accuracy score along with feedback messages like Sunday Artist, Needs More Practice, or Master of the Arts, showing how closely your pottery matches the target shape."}}, {"@type": "Question", "name": "How do I control Pottery Master?", "acceptedAnswer": {"@type": "Answer", "text": "Left-click and interact with the game UI. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Pottery Master?", "acceptedAnswer": {"@type": "Answer", "text": "Pottery Master is listed in the Survival category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Pottery Master does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Pottery Master?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Pottery Master support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/pottery-master#webpage", "url": "https://btwgame.com/games/pottery-master", "name": "Play Pottery Master Online Free - Survival Game | BTW game", "description": "Pottery Master is a casual art game where you paint your way to crafting perfection. Use your virtual hands to mold your clay, then your tools to shape...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/pottery-master#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/pottery-master-658304ed0b0b.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/pottery-master", "name": "Pottery Master source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Pottery Master Online Free - Survival Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Survival" data-game-slug="pottery-master" data-game-source="crazygames" data-game-title="Pottery Master" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -153,6 +164,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/survival">More Survival</a>
 </div>
 </div>
@@ -415,20 +427,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Pottery Master',
-                    'game_category': 'Survival'
-                });
-            }
-        });
     </script>
 </body>
 </html>

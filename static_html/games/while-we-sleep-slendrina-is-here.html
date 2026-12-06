@@ -67,19 +67,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Horror", "item": "https://btwgame.com/categories/horror"}, {"@type": "ListItem", "position": 4, "name": "While We Sleep: Slendrina Is Here", "item": "https://btwgame.com/games/while-we-sleep-slendrina-is-here"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is While We Sleep: Slendrina Is Here?", "acceptedAnswer": {"@type": "Answer", "text": "While We Sleep: Slendrina Is Here is the first person horror game in which you must find keys and fight evil beings. While most of are sleeping there are others fighting to keep us all safe."}}, {"@type": "Question", "name": "How do I play While We Sleep: Slendrina Is Here?", "acceptedAnswer": {"@type": "Answer", "text": "Controls WASD or arrow keys to walk around Mouse to look around Left mouse button to fire Right mouse button to aim Mouse wheel to change weapons R to reload F to pick up items Left shift to run Left Ctrl to crouch X to prone Space bar to jump"}}, {"@type": "Question", "name": "How do I control While We Sleep: Slendrina Is Here?", "acceptedAnswer": {"@type": "Answer", "text": "WASD or arrow keys to walk around Mouse to look around Left mouse button to fire Right mouse button to aim Mouse wheel to change weapons R to reload F to pick up items Left shift to run Left Ctrl to crouch X to prone Space bar to jump. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is While We Sleep: Slendrina Is Here?", "acceptedAnswer": {"@type": "Answer", "text": "While We Sleep: Slendrina Is Here is listed in the Horror category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if While We Sleep: Slendrina Is Here does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of While We Sleep: Slendrina Is Here?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does While We Sleep: Slendrina Is Here support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/while-we-sleep-slendrina-is-here#webpage", "url": "https://btwgame.com/games/while-we-sleep-slendrina-is-here", "name": "While We Sleep: Slendrina Is Here | BTW game", "description": "While We Sleep: Slendrina Is Here is the first person horror game in which you must find keys and fight evil beings. While most of are sleeping there ar...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/while-we-sleep-slendrina-is-here#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/while-we-sleep-slendrina-is-here-2124b449a92f.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/while-we-sleep-slendrina-is-here", "name": "While We Sleep: Slendrina Is Here source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>While We Sleep: Slendrina Is Here | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Horror" data-game-slug="while-we-sleep-slendrina-is-here" data-game-source="crazygames" data-game-title="While We Sleep: Slendrina Is Here" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -151,6 +162,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/horror">More Horror</a>
 </div>
 </div>
@@ -413,20 +425,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'While We Sleep: Slendrina Is Here',
-                    'game_category': 'Horror'
-                });
-            }
-        });
     </script>
 </body>
 </html>

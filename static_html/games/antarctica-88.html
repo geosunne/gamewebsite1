@@ -68,19 +68,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Horror", "item": "https://btwgame.com/categories/horror"}, {"@type": "ListItem", "position": 4, "name": "Antarctica 88", "item": "https://btwgame.com/games/antarctica-88"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Antarctica 88?", "acceptedAnswer": {"@type": "Answer", "text": "Antarctica 88 is a horror game where you’re part of a rescue squad investigating a research station in Antarctica after communications went dark. It's up to you to solve the mystery."}}, {"@type": "Question", "name": "How do I play Antarctica 88?", "acceptedAnswer": {"@type": "Answer", "text": "Controls WASD or arrow keys = move C = crouch Space = jump F = use H = hint X = aidkit Q = previous weapon E = next weapon LMB = fire RMB = aim R = reload weapon Backspace = hide weapon I = add ammo P = pause (on mobile Joysticks and buttons on the screen. Camera sensitivity can be changed in the settings)"}}, {"@type": "Question", "name": "How do I control Antarctica 88?", "acceptedAnswer": {"@type": "Answer", "text": "WASD or arrow keys = move C = crouch Space = jump F = use H = hint X = aidkit Q = previous weapon E = next weapon LMB = fire RMB = aim R = reload weapon Backspace = hide weapon I = add ammo P = pause (on mobile Joysticks and buttons on the screen. Camera sensitivity can be changed in the settings). Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Antarctica 88?", "acceptedAnswer": {"@type": "Answer", "text": "Antarctica 88 is listed in the Horror category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Antarctica 88 does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Antarctica 88?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Antarctica 88 support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/antarctica-88#webpage", "url": "https://btwgame.com/games/antarctica-88", "name": "Play Antarctica 88 Online Free - Horror Game | BTW game", "description": "Antarctica 88 is a horror game where you’re part of a rescue squad investigating a research station in Antarctica after communications went dark. It's u...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/antarctica-88#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/antarctica-88-1582dd9878c7.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/antarctica-88", "name": "Antarctica 88 source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Antarctica 88 Online Free - Horror Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Horror" data-game-slug="antarctica-88" data-game-source="crazygames" data-game-title="Antarctica 88" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -152,6 +163,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/horror">More Horror</a>
 </div>
 </div>
@@ -414,20 +426,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Antarctica 88',
-                    'game_category': 'Horror'
-                });
-            }
-        });
     </script>
 </body>
 </html>

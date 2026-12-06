@@ -71,19 +71,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Cooking", "item": "https://btwgame.com/categories/cooking"}, {"@type": "ListItem", "position": 4, "name": "Merge Restaurant", "item": "https://btwgame.com/games/merge-restaurant"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Merge Restaurant?", "acceptedAnswer": {"@type": "Answer", "text": "Merge Restaurant is a casual food game in which you are responsible for preparing a restaurant that’s not in the best shape for opening. Redesign and transform it from a neglected space to the hottest spot in town."}}, {"@type": "Question", "name": "How do I play Merge Restaurant?", "acceptedAnswer": {"@type": "Answer", "text": "Your name is Mina, and you've got a new job. You’re in charge of a restaurant that is in a fantastic location, so it has a ton of potential, but it is in disarray as it was once shut down by a \"strange man\" and abandoned for some time. The only hitch is that this new restaurant is in worse shape than you thought, so you need to put in significant effort to clean it up. How do you clean up the restaurant? Merge Restaurant is an interactive merge game in which you combine objects to create new ones or to restore or clean them up. It’ll take some time to get this place back in shape and ready for customers, but that is your challenge. All the restaurant needs is your loving touch to breathe life back into it. You will need to wash tables, dust, replace furniture, and revamp the menu, all by merging items within the restaurant using your left mouse to click and drag. You merge to get what you need. Since the restaurant requires a lot of clean-up, you will get quite a few sponges to merge. Keep combining so you get even more useful items. The more you combine, the more unique and practical items will appear. Once you get your first restaurant in shape, you can move on to bigger and better restaurants and use your pro skills while you follow roller coaster love stories of the \"strange man\" who seemingly wants to shut your restaurant down."}}, {"@type": "Question", "name": "How do I control Merge Restaurant?", "acceptedAnswer": {"@type": "Answer", "text": "Use the mouse's left button to interact. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Merge Restaurant?", "acceptedAnswer": {"@type": "Answer", "text": "Merge Restaurant is listed in the Cooking category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Merge Restaurant does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Merge Restaurant?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Merge Restaurant support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/merge-restaurant#webpage", "url": "https://btwgame.com/games/merge-restaurant", "name": "Play Merge Restaurant Online Free - Cooking Game | BTW game", "description": "Merge Restaurant is a casual food game in which you are responsible for preparing a restaurant that’s not in the best shape for opening. Redesign and tr...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/merge-restaurant#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/merge-restaurant-2e06b0b1a77b.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/merge-restaurant", "name": "Merge Restaurant source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Merge Restaurant Online Free - Cooking Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Cooking" data-game-slug="merge-restaurant" data-game-source="crazygames" data-game-title="Merge Restaurant" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -155,6 +166,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/cooking">More Cooking</a>
 </div>
 </div>
@@ -417,20 +429,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Merge Restaurant',
-                    'game_category': 'Cooking'
-                });
-            }
-        });
     </script>
 </body>
 </html>

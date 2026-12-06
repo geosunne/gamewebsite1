@@ -66,19 +66,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Idle & Clicker", "item": "https://btwgame.com/categories/idle-and-clicker"}, {"@type": "ListItem", "position": 4, "name": "Idle Chopper", "item": "https://btwgame.com/games/idle-chopper"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Idle Chopper?", "acceptedAnswer": {"@type": "Answer", "text": "Idle Chopper is a superb game all about chopping trees! This is a fantastic idle game that you can play at your leisure – you can leave your computer and come back to the game when you wish!"}}, {"@type": "Question", "name": "How do I play Idle Chopper?", "acceptedAnswer": {"@type": "Answer", "text": "Controls Use the left mouse button to walk, chop a tree, and buy an upgrade."}}, {"@type": "Question", "name": "How do I control Idle Chopper?", "acceptedAnswer": {"@type": "Answer", "text": "Use the left mouse button to walk, chop a tree, and buy an upgrade. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Idle Chopper?", "acceptedAnswer": {"@type": "Answer", "text": "Idle Chopper is listed in the Idle & Clicker category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Idle Chopper does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Idle Chopper?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Idle Chopper support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/idle-chopper#webpage", "url": "https://btwgame.com/games/idle-chopper", "name": "Play Idle Chopper Online Free | BTW game", "description": "Idle Chopper is a superb game all about chopping trees! This is a fantastic idle game that you can play at your leisure – you can leave your computer an...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/idle-chopper#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/idle-chopper-30eb9bb915e5.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/idle-chopper", "name": "Idle Chopper source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Idle Chopper Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Idle &amp; Clicker" data-game-slug="idle-chopper" data-game-source="crazygames" data-game-title="Idle Chopper" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -150,6 +161,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/idle-and-clicker">More Idle &amp; Clicker</a>
 </div>
 </div>
@@ -412,20 +424,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Idle Chopper',
-                    'game_category': 'Idle &amp; Clicker'
-                });
-            }
-        });
     </script>
 </body>
 </html>

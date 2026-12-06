@@ -74,19 +74,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Two Player", "item": "https://btwgame.com/categories/two-player"}, {"@type": "ListItem", "position": 4, "name": "Pixel Warfare", "item": "https://btwgame.com/games/pixel-warfare"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Pixel Warfare?", "acceptedAnswer": {"@type": "Answer", "text": "Pixel Warfare is an IO multiplayer shooting game featuring blocky graphics and 8-bit music, offering a retro experience. The fast-paced, tactical gameplay delivers an exciting FPS experience, with various weapons and maps that keep you on your toes."}}, {"@type": "Question", "name": "How do I play Pixel Warfare?", "acceptedAnswer": {"@type": "Answer", "text": "Start an online battle instantly Pixel Warfare features active game rooms where you can join and instantly start fighting in online battles! Each game room has several maps and various settings so that you can find the perfect game. Use your arsenal of weaponry Pixel Warfare features a variety of weapons you can scroll through when you’ve started a match. There’s a shotgun, sniper, rocket launcher, machinegun, and many other weapons. They all contain a set amount of ammunition. You have every weapon by default, so there is no need to unlock them. Create a private room If you want full control over the game, you can start a personalized game room with custom options. Here you can choose the game mode, map, round duration, max players, weapons to allow, and more. Build up your stats Pixel Warfare will remember your kills, deaths, and K/D ratio, displaying them to you in the menu screen, so you can see how well you’re doing over time."}}, {"@type": "Question", "name": "How do I control Pixel Warfare?", "acceptedAnswer": {"@type": "Answer", "text": "Left mouse button = action Right mouse button = aim WASD = move Shift + W = run Space = jump C = crouch Z = prone Enter = chat TAB = open menu/score list 1 - 8 (keys) or mouse scroll wheel = weapon select. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Pixel Warfare?", "acceptedAnswer": {"@type": "Answer", "text": "Pixel Warfare is listed in the Two Player category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Pixel Warfare does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Pixel Warfare?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Pixel Warfare support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/pixel-warfare#webpage", "url": "https://btwgame.com/games/pixel-warfare", "name": "Play Pixel Warfare Online Free - Two Player Game | BTW game", "description": "Pixel Warfare is an IO multiplayer shooting game featuring blocky graphics and 8-bit music, offering a retro experience. The fast-paced, tactical gamepl...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/pixel-warfare#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/pixel-warfare-e2aee6e16d4a.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/pixel-warfare", "name": "Pixel Warfare source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Pixel Warfare Online Free - Two Player Game | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Two Player" data-game-slug="pixel-warfare" data-game-source="crazygames" data-game-title="Pixel Warfare" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -158,6 +169,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/two-player">More Two Player</a>
 </div>
 </div>
@@ -420,20 +432,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Pixel Warfare',
-                    'game_category': 'Two Player'
-                });
-            }
-        });
     </script>
 </body>
 </html>

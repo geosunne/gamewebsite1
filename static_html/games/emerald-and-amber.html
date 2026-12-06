@@ -68,19 +68,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Platformer", "item": "https://btwgame.com/categories/platformer"}, {"@type": "ListItem", "position": 4, "name": "Emerald and Amber", "item": "https://btwgame.com/games/emerald-and-amber"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Emerald and Amber?", "acceptedAnswer": {"@type": "Answer", "text": "Help Emerald to get to Amber. Get stuck to the platforms to reach the goal!"}}, {"@type": "Question", "name": "How do I play Emerald and Amber?", "acceptedAnswer": {"@type": "Answer", "text": "Controls A /D or arrow keys = move H/W/up arrow or space bar = jump"}}, {"@type": "Question", "name": "How do I control Emerald and Amber?", "acceptedAnswer": {"@type": "Answer", "text": "A /D or arrow keys = move H/W/up arrow or space bar = jump. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Emerald and Amber?", "acceptedAnswer": {"@type": "Answer", "text": "Emerald and Amber is listed in the Platformer category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Emerald and Amber does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Emerald and Amber?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Emerald and Amber support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android, iOS browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/emerald-and-amber#webpage", "url": "https://btwgame.com/games/emerald-and-amber", "name": "Play Emerald and Amber Online Free | BTW game", "description": "Help Emerald to get to Amber. Get stuck to the platforms to reach the goal!", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/emerald-and-amber#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/emerald-and-amber-9fcbc5fa8e99.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/emerald-and-amber", "name": "Emerald and Amber source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Emerald and Amber Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Platformer" data-game-slug="emerald-and-amber" data-game-source="crazygames" data-game-title="Emerald and Amber" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -152,6 +163,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/platformer">More Platformer</a>
 </div>
 </div>
@@ -414,20 +426,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Emerald and Amber',
-                    'game_category': 'Platformer'
-                });
-            }
-        });
     </script>
 </body>
 </html>

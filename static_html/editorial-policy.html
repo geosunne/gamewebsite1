@@ -30,12 +30,23 @@
 <link href="https://btwgame.com/editorial-policy" rel="canonical"/>
 <link href="/assets/css/site.css" rel="stylesheet"/>
 <script defer="" src="/assets/js/catalog-status.js"></script>
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/editorial-policy#webpage", "name": "Editorial Policy | BTW game", "description": "BTW game organizes browser games with an emphasis on fast access, clear categories, and useful recommendations.", "url": "https://btwgame.com/editorial-policy", "inLanguage": "en", "isPartOf": {"@id": "https://btwgame.com/#website"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "dateModified": "2026-12-06"}</script>
@@ -43,7 +54,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why can a category change?", "acceptedAnswer": {"@type": "Answer", "text": "Categories can change when game data is cleaned or when a better fit is found for browsing and discovery."}}, {"@type": "Question", "name": "Do you invent ratings?", "acceptedAnswer": {"@type": "Answer", "text": "No. If reliable rating data is not available, the site avoids adding fake aggregate ratings."}}]}</script>
 <title>Editorial Policy | BTW game</title>
 </head>
-<body>
+<body data-page-type="trust">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">

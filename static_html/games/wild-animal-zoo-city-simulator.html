@@ -68,19 +68,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Simulation", "item": "https://btwgame.com/categories/simulation"}, {"@type": "ListItem", "position": 4, "name": "Wild Animal Zoo City Simulator", "item": "https://btwgame.com/games/wild-animal-zoo-city-simulator"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Wild Animal Zoo City Simulator?", "acceptedAnswer": {"@type": "Answer", "text": "Wild Animal Zoo City Simulator is a classic rampage game from HGames who have developed other similar themed titles. The animals of the city zoo are tired of being held captive and it is your task to help them escape and cause mayhem on the city streets!"}}, {"@type": "Question", "name": "How do I play Wild Animal Zoo City Simulator?", "acceptedAnswer": {"@type": "Answer", "text": "Controls WASD to move Space bar to attack"}}, {"@type": "Question", "name": "How do I control Wild Animal Zoo City Simulator?", "acceptedAnswer": {"@type": "Answer", "text": "WASD to move Space bar to attack. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Wild Animal Zoo City Simulator?", "acceptedAnswer": {"@type": "Answer", "text": "Wild Animal Zoo City Simulator is listed in the Simulation category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Wild Animal Zoo City Simulator does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Wild Animal Zoo City Simulator?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Wild Animal Zoo City Simulator support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/wild-animal-zoo-city-simulator#webpage", "url": "https://btwgame.com/games/wild-animal-zoo-city-simulator", "name": "Play Wild Animal Zoo City Simulator Online Free | BTW game", "description": "Wild Animal Zoo City Simulator is a classic rampage game from HGames who have developed other similar themed titles. The animals of the city zoo are tir...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/wild-animal-zoo-city-simulator#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/wild-animal-zoo-city-simulator-7bd64c9d8097.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/wild-animal-zoo-city-simulator", "name": "Wild Animal Zoo City Simulator source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Wild Animal Zoo City Simulator Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Simulation" data-game-slug="wild-animal-zoo-city-simulator" data-game-source="crazygames" data-game-title="Wild Animal Zoo City Simulator" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -152,6 +163,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/simulation">More Simulation</a>
 </div>
 </div>
@@ -414,20 +426,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Wild Animal Zoo City Simulator',
-                    'game_category': 'Simulation'
-                });
-            }
-        });
     </script>
 </body>
 </html>

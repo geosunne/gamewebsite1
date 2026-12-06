@@ -925,6 +925,683 @@
       "controls": {},
       "source_check_reason": "The provider did not return a verifiable current game record.",
       "source_checked_fields": []
+    },
+    "2-player-crazy-racer": {
+      "source_url": "https://www.onlinegames.io/2-player-crazy-racer/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:38+00:00",
+      "source_checked_at": "2026-12-06T16:22:38+00:00",
+      "controls": {
+        "Move Car (Player 1)": "WASD",
+        "Speed Up (Player 1)": "Left Shift",
+        "Respawn (Player 1)": "R",
+        "Move Car (Player 2)": "Arrow Keys",
+        "Speed Up (Player 2)": "M",
+        "Respawn (Player 2)": "L"
+      }
+    },
+    "agent-walker-vs-skibidi-toilets": {
+      "source_url": "https://www.onlinegames.io/agent-walker-vs-skibidi-toilets/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:38+00:00",
+      "source_checked_at": "2026-12-06T16:22:38+00:00",
+      "controls": {
+        "Left Mouse Button": "Shoot",
+        "Right Mouse Button": "Aim",
+        "Mouse": "Look Around",
+        "WASD or the Arrow Keys": "Move",
+        "Spacebar": "Jump",
+        "R Key": "Reload",
+        "V Key": "Change Camera View",
+        "TAB": "Pause"
+      }
+    },
+    "aventador-vice-crime-city": {
+      "source_url": "https://www.onlinegames.io/aventador-vice-crime-city/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:45+00:00",
+      "source_checked_at": "2026-12-06T16:22:45+00:00",
+      "controls": {
+        "Drive": "WASD or Arrow Keys",
+        "Handbrake": "Spacebar",
+        "Nitro": "Left Shift",
+        "Camera View": "C",
+        "Slow Motion": "G"
+      }
+    },
+    "basketball-stars": {
+      "source_url": "https://www.onlinegames.io/basketball-stars/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:27:50+00:00",
+      "source_checked_at": "2026-12-06T16:27:50+00:00",
+      "controls": {
+        "Move": "Player 1: WASD / Player 2: Arrow Keys",
+        "Shoot / Steal": "Player 1: X / Player 2: L",
+        "Pump / Block": "Player 1: S / Player 2: Down Arrow",
+        "Dash": "Player 1: Double A or Double D / Player 2: Double Left or Double Right Arrow",
+        "Super Shot": "Player 1: K / Player 2: Z"
+      }
+    },
+    "battle-royale-simulator": {
+      "source_url": "https://www.onlinegames.io/battle-royale-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:37+00:00",
+      "source_checked_at": "2026-12-06T16:22:37+00:00",
+      "controls": {
+        "Controls": "WASD or Arrow Keys: Move Left Click: Shoot Right Click: Aim E Key: Weapons Menu Shift Key: Run 1-2-3 Number Keys: Change Weapons G Key: Throw a Grenade C Key: Crouch F Key: Enter/Exit Car K Key: Drop the Gun Space Key: Jump ESC/Tab Keys: Pause"
+      }
+    },
+    "block-blast": {
+      "source_url": "https://www.onlinegames.io/block-blast/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:38+00:00",
+      "source_checked_at": "2026-12-06T16:22:38+00:00",
+      "controls": {
+        "Controls": "Drag and drop blocks into the grid."
+      }
+    },
+    "blocky-combat-swat": {
+      "source_url": "https://www.onlinegames.io/blocky-combat-swat/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:43+00:00",
+      "source_checked_at": "2026-12-06T16:22:43+00:00",
+      "controls": {
+        "Controls": "Press the WASD or Arrow keys to move your player. Space to jump C to crouch E to change weapon attachments To fire, use the left mouse button. Right-click to aim. Press the R key to reload. To pause, press the Tab key. To change the weapon, use the number keys or scroll the mouse. Press the Q key to change the appearance of the weapon. Press the E key to change the weapon's attachment."
+      }
+    },
+    "cat-doctor": {
+      "source_url": "https://www.onlinegames.io/cat-doctor/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:37+00:00",
+      "source_checked_at": "2026-12-06T16:22:37+00:00",
+      "controls": {
+        "Select a Tool or Area": "Left Mouse Click",
+        "Operate on Patient": "Click and Follow On-Screen Prompts",
+        "Navigate Menus": "Mouse Click",
+        "Play on Mobile": "Tap Screen"
+      }
+    },
+    "coach-bus-drive-simulator": {
+      "source_url": "https://www.onlinegames.io/coach-bus-drive-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00",
+      "controls": {
+        "Accelerate": "W / Up Arrow",
+        "Brake": "S / Down Arrow",
+        "Steer Left / Right": "A / D",
+        "Open Doors at Stops": "Space",
+        "Horn": "H"
+      }
+    },
+    "craftmine": {
+      "source_url": "https://www.onlinegames.io/craftmine/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00",
+      "controls": {
+        "A and D": "Move",
+        "W": "Jump",
+        "Left-Click": "To dig and interact"
+      }
+    },
+    "crazy-karts": {
+      "source_url": "https://www.onlinegames.io/crazy-karts/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:36+00:00",
+      "source_checked_at": "2026-12-06T16:22:36+00:00",
+      "controls": {
+        "Drive the Kart": "WASD or Arrow Keys",
+        "Fire Weapon": "Spacebar"
+      }
+    },
+    "crazy-motorcycle": {
+      "source_url": "https://www.onlinegames.io/crazy-motorcycle/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:41+00:00",
+      "source_checked_at": "2026-12-06T16:22:41+00:00",
+      "controls": {
+        "Move (PC)": "W / A / S / D or Arrow Keys",
+        "Jump (PC)": "Spacebar",
+        "Steer (Mobile)": "On-screen joystick",
+        "Jump (Mobile)": "On-screen jump button"
+      }
+    },
+    "crazy-parking-fury": {
+      "source_url": "https://www.onlinegames.io/crazy-parking-fury/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:40+00:00",
+      "source_checked_at": "2026-12-06T16:22:40+00:00",
+      "controls": {
+        "WASD or arrow keys": "Move the car",
+        "Spacebar": "Handbrake",
+        "Enter": "Steal Car",
+        "C": "Change the Camera view",
+        "Esc": "Pause to menu"
+      }
+    },
+    "cs-online": {
+      "source_url": "https://www.onlinegames.io/cs-online/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:27:52+00:00",
+      "source_checked_at": "2026-12-06T16:27:52+00:00",
+      "controls": {
+        "WASD/ Arrow Keys": "Move",
+        "Left mouse button": "Shoot",
+        "Right mouse button": "Aim",
+        "R": "Reload",
+        "C": "Crouch",
+        "Space bar": "Jump",
+        "Hold shift": "Run",
+        "P": "Pause",
+        "1-9 key": "Change weapon",
+        "T": "Open chat",
+        "Enter": "Send message",
+        "Tab": "Open the menu"
+      }
+    },
+    "dark-ninja-hanjo": {
+      "source_url": "https://www.onlinegames.io/dark-ninja-hanjo/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:38+00:00",
+      "source_checked_at": "2026-12-06T16:22:38+00:00",
+      "controls": {
+        "Controls": "Use the WASD or the arrow keys to move Use the Space key to jump Use the Left mouse button to attack Use the Right mouse button to use the projectile Use the R key to change the projectile Use the X key to Special Move Use the E key to change the weapon Use the T key to change the power Use the C key to change the camera view Use the P key to pause"
+      }
+    },
+    "dreamlike-room": {
+      "source_url": "https://www.onlinegames.io/dreamlike-room/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:41+00:00",
+      "source_checked_at": "2026-12-06T16:22:41+00:00",
+      "controls": {
+        "Open the Shop": "Click the shop icon (top-left)",
+        "Pick Up / Place Furniture": "Click and Drag",
+        "Move an Item": "Click and Drag to reposition",
+        "Resize / Copy / Delete": "Click the related button on the selected item",
+        "Undo Last Action": "Undo button",
+        "Restart the Room": "Refresh button (right side)",
+        "On Mobile Devices": "Tap and drag with your finger"
+      }
+    },
+    "electric-man-2": {
+      "source_url": "https://www.onlinegames.io/electric-man-2/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:46+00:00",
+      "source_checked_at": "2026-12-06T16:22:46+00:00",
+      "controls": {
+        "Left-Right Arrows": "Run",
+        "Down Arrow": "Dodge",
+        "A": "Punch",
+        "S": "Kick",
+        "D": "Grab",
+        "Q": "Slow-Motion Punch",
+        "E": "Slow-Motion Grab",
+        "W": "Slow-Motion Kick"
+      }
+    },
+    "fire-and-water": {
+      "source_url": "https://www.onlinegames.io/fire-and-water/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:46+00:00",
+      "source_checked_at": "2026-12-06T16:22:46+00:00",
+      "controls": {
+        "Controls": "Use the A and D keys to move. Use the W key to jump."
+      }
+    },
+    "football-soccer-world-cup": {
+      "source_url": "https://www.onlinegames.io/football-soccer-world-cup/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:37+00:00",
+      "source_checked_at": "2026-12-06T16:22:37+00:00",
+      "controls": {
+        "Move Players": "Arrow Keys",
+        "Pass": "A",
+        "Shoot / Tackle": "S",
+        "Sprint": "D",
+        "Long Pass / Lob": "W"
+      }
+    },
+    "fortnite-z": {
+      "source_url": "https://www.onlinegames.io/fortnite-z/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00",
+      "controls": {
+        "Controls": "To move, use the WASD keys. To look around, use the mouse. To shoot, use the mouse click. To pick up things, use the E key. To build shelter, use the F key."
+      }
+    },
+    "get-on-top": {
+      "source_url": "https://www.onlinegames.io/get-on-top/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:45+00:00",
+      "source_checked_at": "2026-12-06T16:22:45+00:00",
+      "controls": {
+        "Left Player â Move / Push": "A, D keys",
+        "Left Player â Jump / Lift": "W key",
+        "Right Player â Move / Push": "Left and Right arrow keys",
+        "Right Player â Jump / Lift": "Up arrow key",
+        "Mobile controls": "On-screen directional buttons"
+      }
+    },
+    "gta-simulator": {
+      "source_url": "https://www.onlinegames.io/gta-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00",
+      "controls": {
+        "WASD or the Arrow Keys": "Move",
+        "Left Shift (or tap on the running image)": "Run Fast",
+        "E Key": "Punch or Shoot",
+        "F Key": "Enter a Car",
+        "Tap on the Aiming Icon": "Punch and Kick",
+        "Tap on the Flying Kick Image": "Give a Flying Kick",
+        "Tap on the Fist Icon": "Change Your Weapons",
+        "Tap on the Grocery Cart Image": "To Shopping",
+        "ESC Key": "Menu"
+      }
+    },
+    "highway-racer-pro": {
+      "source_url": "https://www.onlinegames.io/highway-racer-pro/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:39+00:00",
+      "source_checked_at": "2026-12-06T16:22:39+00:00",
+      "controls": {
+        "Gas": "W or Up Arrow",
+        "Steer": "AD or Left and Right Arrow Keys",
+        "Brake": "S Key or Spacebar",
+        "Nitro": "Left Shift",
+        "Honk": "K",
+        "Toggle Headlights": "L",
+        "Change Camera": "C",
+        "Pause": "Esc"
+      }
+    },
+    "hover-racer-pro": {
+      "source_url": "https://www.onlinegames.io/hover-racer-pro/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:39+00:00",
+      "source_checked_at": "2026-12-06T16:22:39+00:00",
+      "controls": {
+        "Controls": "To steer the ship, use the WASD or the Arrow keys. To use the booster, press the Left-shift key. Press the Space key to use the brake."
+      }
+    },
+    "love-tester": {
+      "source_url": "https://www.onlinegames.io/love-tester/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:44+00:00",
+      "source_checked_at": "2026-12-06T16:22:44+00:00",
+      "controls": {
+        "Enter Your Name": "Keyboard / Tap to Type",
+        "Enter Crush's Name": "Keyboard / Tap to Type",
+        "Run the Test": "Left Mouse Click on the Heart"
+      }
+    },
+    "mad-doctor": {
+      "source_url": "https://www.onlinegames.io/mad-doctor/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:44+00:00",
+      "source_checked_at": "2026-12-06T16:22:44+00:00",
+      "controls": {
+        "Controls": "Use the left mouse button to mess with the mad doctor"
+      }
+    },
+    "masked-forces-crazy-mode": {
+      "source_url": "https://www.onlinegames.io/masked-forces-crazy-mode/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:38+00:00",
+      "source_checked_at": "2026-12-06T16:22:38+00:00",
+      "controls": {
+        "Move": "WASD / Arrow Keys",
+        "Fire": "Left Click",
+        "Aim": "Right Click",
+        "Reload": "R",
+        "Change Weapon": "Mouse Scroll",
+        "Pick Up Weapon": "F",
+        "Open Menu": "Tab"
+      }
+    },
+    "merge-cakes": {
+      "source_url": "https://www.onlinegames.io/merge-cakes/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:39+00:00",
+      "source_checked_at": "2026-12-06T16:22:39+00:00",
+      "controls": {
+        "Controls": "Simply drag and release the left mouse button to move your sweets around."
+      }
+    },
+    "mergest-kingdom": {
+      "source_url": "https://www.onlinegames.io/mergest-kingdom/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:45+00:00",
+      "source_checked_at": "2026-12-06T16:22:45+00:00",
+      "controls": {
+        "Select an Item": "Click and Hold (Left Mouse Button)",
+        "Merge Items": "Drag onto Two Matching Items",
+        "Open Quest List": "Click the Map/Magnifying Glass Icon"
+      }
+    },
+    "mine-clone": {
+      "source_url": "https://www.onlinegames.io/mine-clone/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:46+00:00",
+      "source_checked_at": "2026-12-06T16:22:46+00:00",
+      "controls": {
+        "WASD/Arrow Keys": "Move",
+        "Spacebar": "Jump",
+        "1-9 Number Keys": "Switch Blocks",
+        "Left-Click": "Remove",
+        "Right-Click": "Build",
+        "E Key": "Inventory",
+        "ESC": "Pause"
+      }
+    },
+    "mob-city": {
+      "source_url": "https://www.onlinegames.io/mob-city/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:39+00:00",
+      "source_checked_at": "2026-12-06T16:22:39+00:00",
+      "controls": {
+        "Controls": "Use your Mouse to aim Use the WASD keys or the Arrow keys to move Use the Space key or the J key to jump Use the Left Mouse button or the Z key to fire Use the Right Mouse button or the X key to throw a grenade Use the Left Shift or the C key to activate Hammer Time Use the Mouse wheel or Q or E keys to cycle weapons Use the Enter key to enter the vehicle Use ESC or the P key to pause the game Use the M key to mute the audio toggle Use the V key to change the camera view"
+      }
+    },
+    "motor-tour": {
+      "source_url": "https://www.onlinegames.io/motor-tour/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:37+00:00",
+      "source_checked_at": "2026-12-06T16:22:37+00:00",
+      "controls": {
+        "W": "Move Forward",
+        "A": "Turn Left",
+        "D": "Turn Right",
+        "S": "Brake",
+        "Left Shift": "Nitro Boost",
+        "ESC": "Go Back/Pause"
+      }
+    },
+    "nuts-and-bolts-puzzle": {
+      "source_url": "https://www.onlinegames.io/nuts-and-bolts-puzzle/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:40+00:00",
+      "source_checked_at": "2026-12-06T16:22:40+00:00",
+      "controls": {
+        "Controls": "Point-and-click (or tap) to screw or unscrew"
+      }
+    },
+    "obby-bike-trials": {
+      "source_url": "https://www.onlinegames.io/obby-bike-trials/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:41+00:00",
+      "source_checked_at": "2026-12-06T16:22:41+00:00",
+      "controls": {
+        "Move (Player 1)": "W A S D (or Arrow Keys in 1 Player mode)",
+        "Jump (Player 1)": "SPACE",
+        "Run (Player 1)": "Left Shift",
+        "Camera (Player 1)": "Mouse + Right-click",
+        "Zoom (Player 1)": "Mouse Scroll",
+        "Move (Player 2)": "Arrow Keys",
+        "Jump (Player 2)": "L",
+        "Run (Player 2)": "K"
+      }
+    },
+    "ovo-online": {
+      "source_url": "https://www.onlinegames.io/ovo-online/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:40+00:00",
+      "source_checked_at": "2026-12-06T16:22:40+00:00",
+      "controls": {
+        "Move": "Left / Right Arrow Keys",
+        "Jump": "Up Arrow",
+        "Double Jump": "Up Arrow (tap twice)",
+        "Slide / Dive": "Down Arrow"
+      }
+    },
+    "penalty-challenge": {
+      "source_url": "https://www.onlinegames.io/penalty-challenge/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:45+00:00",
+      "source_checked_at": "2026-12-06T16:22:45+00:00",
+      "controls": {
+        "Controls": "To shoot the ball, swipe the mouse. To catch the ball, move the mouse."
+      }
+    },
+    "princess-influencer-salon": {
+      "source_url": "https://www.onlinegames.io/princess-influencer-salon/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:43+00:00",
+      "source_checked_at": "2026-12-06T16:22:43+00:00",
+      "controls": {
+        "Controls": "Use your mouse to do the skincare, makeup and dressing up."
+      }
+    },
+    "princess-wedding": {
+      "source_url": "https://www.onlinegames.io/princess-wedding/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:41+00:00",
+      "source_checked_at": "2026-12-06T16:22:41+00:00",
+      "controls": {
+        "Controls": "Use your mouse to choose the outfits and other stuff."
+      }
+    },
+    "rome-simulator": {
+      "source_url": "https://www.onlinegames.io/rome-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:45+00:00",
+      "source_checked_at": "2026-12-06T16:22:45+00:00",
+      "controls": {
+        "WASD or the Arrow Keys": "Move",
+        "Left-Click": "Attack",
+        "Right-Click": "Block",
+        "Left Shift": "Run",
+        "Left-Click + Left Shift": "Heavy attack",
+        "X": "Cancel trigger & cancel ledge / drop weapons",
+        "C": "Crouch",
+        "Q": "Jump",
+        "Space": "Dive roll",
+        "1-4 Number Keys": "Switch weapons",
+        "E": "Take",
+        "G": "Draw / Sheathe weapon",
+        "Tab": "Pause"
+      }
+    },
+    "rummikub": {
+      "source_url": "https://www.onlinegames.io/rummikub/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:43+00:00",
+      "source_checked_at": "2026-12-06T16:22:43+00:00",
+      "controls": {
+        "Select a tile": "Left-click",
+        "Move a tile to the board": "Click and drag",
+        "Draw a tile from the pool": "Click the pool when you can't play",
+        "Auto-arrange by groups": "Press 777",
+        "Auto-arrange by runs": "Press 789"
+      }
+    },
+    "smash-karts": {
+      "source_url": "https://www.onlinegames.io/smash-karts/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00",
+      "controls": {
+        "Up Arrow or W": "Gas",
+        "Down Arrow or S": "Brake",
+        "Left Arrow or A": "Steer Left",
+        "Right Arrow or D": "Steer Right",
+        "Space": "Fire"
+      }
+    },
+    "snake-football": {
+      "source_url": "https://www.onlinegames.io/snake-football/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:43+00:00",
+      "source_checked_at": "2026-12-06T16:22:43+00:00",
+      "controls": {
+        "Left/Right/Upper Arrow Keys": "Move",
+        "W/A/D Keys": "Move"
+      }
+    },
+    "squad-shooter": {
+      "source_url": "https://www.onlinegames.io/squad-shooter/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:44+00:00",
+      "source_checked_at": "2026-12-06T16:22:44+00:00",
+      "controls": {
+        "Move": "WASD or arrow key"
+      }
+    },
+    "stick-guys-defense": {
+      "source_url": "https://www.onlinegames.io/stick-guys-defense/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:44+00:00",
+      "source_checked_at": "2026-12-06T16:22:44+00:00",
+      "controls": {
+        "Upgrade sword units": "Click the sword icon",
+        "Upgrade archer units": "Click the archer icon",
+        "Increase gold earned": "Click the gold icon",
+        "Claim power-up": "Click when the blue bar fills"
+      }
+    },
+    "stunt-simulator-2": {
+      "source_url": "https://www.onlinegames.io/stunt-simulator-2/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:44+00:00",
+      "source_checked_at": "2026-12-06T16:22:44+00:00",
+      "controls": {
+        "WASD or the Arrow Keys": "Move",
+        "Spacebar": "Handbrake",
+        "Left-Shift": "Nitro",
+        "ESC": "Pause"
+      }
+    },
+    "supermarket-simulator": {
+      "source_url": "https://www.onlinegames.io/supermarket-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:40+00:00",
+      "source_checked_at": "2026-12-06T16:22:40+00:00",
+      "controls": {
+        "WASD / Arrow Keys": "Move around.",
+        "Shift": "Sprint",
+        "Mouse": "Look around.",
+        "E": "Interact with objects, boxes, and chat with townsfolk.",
+        "Left-Click": "Stock your shelves with goods.",
+        "Tab": "Open your main menu to access building or cleaning tools.",
+        "Esc": "Opens the settings.",
+        "M": "Brings up the map."
+      }
+    },
+    "suroi": {
+      "source_url": "https://www.onlinegames.io/suroi/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00",
+      "controls": {
+        "Movement": "WASD or Arrow Keys",
+        "Aim": "Mouse",
+        "Attack": "Left-Click",
+        "Change Weapons": "1,2,3 or Mouse Scroll",
+        "Pickup/Interact": "F",
+        "Reload": "R",
+        "Use Healing Item": "Left-Click on the item or 7-0",
+        "Cancel Action": "X",
+        "Toggle Fullscreen Map": "G or M",
+        "Toggle Minimap": "N",
+        "Use Emote Wheel": "Hold Right-Click, drag, and release",
+        "Team Ping": "Hold Right-Click and C, drag, and release",
+        "Request Item": "Hold C and click on the item",
+        "Drop Item": "Right-click on the item",
+        "Equip Last Item": "Q",
+        "Swap Gun Slots": "T",
+        "Equip Other Gun": "Space",
+        "Change Scope Zoom": "Left-Click on Scope"
+      }
+    },
+    "tank-driver-simulator": {
+      "source_url": "https://www.onlinegames.io/tank-driver-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:41+00:00",
+      "source_checked_at": "2026-12-06T16:22:41+00:00",
+      "controls": {
+        "Controls": "Use the WASD keys or the Arrow keys to drive the tank. Use the LMB to shoot cannons. Use the C key to change the camera view. Use the F key to get on/off the vehicles. Use the K key to teleport in the tank. Use the Tab key to pause."
+      }
+    },
+    "tanks-of-the-galaxy": {
+      "source_url": "https://www.onlinegames.io/tanks-of-the-galaxy/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00",
+      "controls": {
+        "W A S D / Arrow Keys": "Drive your tank",
+        "Mouse Move": "Rotate turret & aim (independent of the hull)",
+        "Left-Click / Tap": "Fire",
+        "Spacebar": "Cycle through unlocked weapons"
+      }
+    },
+    "train-simulator": {
+      "source_url": "https://www.onlinegames.io/train-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:36+00:00",
+      "source_checked_at": "2026-12-06T16:22:36+00:00",
+      "controls": {
+        "Steer / Accelerate / Brake": "WASD or Arrow Keys",
+        "Sound the Horn": "Hold H",
+        "Choose Direction at Junction": "Arrow Key (matching the turn icon)"
+      }
+    },
+    "unpacking": {
+      "source_url": "https://www.onlinegames.io/unpacking/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:27:53+00:00",
+      "source_checked_at": "2026-12-06T16:27:53+00:00",
+      "controls": {
+        "PC": "Use your mouse to navigate. Hold the left-click to drag an item.",
+        "Mobile": "Tap on the item to select. Drag it to move the item to the desired place."
+      }
+    },
+    "urban-sniper": {
+      "source_url": "https://www.onlinegames.io/urban-sniper/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00",
+      "controls": {
+        "Aim": "Right Click",
+        "Shoot": "Left Click",
+        "Navigate Menus": "Mouse"
+      }
+    },
+    "vehicles-simulator": {
+      "source_url": "https://www.onlinegames.io/vehicles-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:38+00:00",
+      "source_checked_at": "2026-12-06T16:22:38+00:00",
+      "controls": {
+        "WASD/Arrow Keys": "Move",
+        "C Key": "Change Camera View",
+        "V Key": "Enter/Change Vehicle",
+        "Spacebar": "Handbrake",
+        "T Key": "Attach Trailer"
+      }
+    },
+    "wasteland-shooters": {
+      "source_url": "https://www.onlinegames.io/wasteland-shooters/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:45+00:00",
+      "source_checked_at": "2026-12-06T16:22:45+00:00",
+      "controls": {
+        "Move": "WASD / Arrow Keys",
+        "Fire": "Left Mouse Button",
+        "Reload": "R",
+        "Jump": "Space",
+        "Switch Weapon": "Arrow Keys"
+      }
+    },
+    "worlds-hardest-game": {
+      "source_url": "https://www.onlinegames.io/worlds-hardest-game/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:37+00:00",
+      "source_checked_at": "2026-12-06T16:22:37+00:00",
+      "controls": {
+        "Controls": "WASD or the Arrow Keys: Navigate the Square"
+      }
     }
   }
 }

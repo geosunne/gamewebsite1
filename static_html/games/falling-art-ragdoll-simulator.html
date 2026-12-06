@@ -67,19 +67,30 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://btwgame.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://btwgame.com/games"}, {"@type": "ListItem", "position": 3, "name": "Simulation", "item": "https://btwgame.com/categories/simulation"}, {"@type": "ListItem", "position": 4, "name": "Falling Art Ragdoll Simulator", "item": "https://btwgame.com/games/falling-art-ragdoll-simulator"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Falling Art Ragdoll Simulator?", "acceptedAnswer": {"@type": "Answer", "text": "Falling Art Ragdoll Simulator is a game where the more spectacular the fall, the higher the score! Dive into the hilariously absurd world of falling artistry, where watching ragdoll models tumble in ridiculous ways is oddly satisfying."}}, {"@type": "Question", "name": "How do I play Falling Art Ragdoll Simulator?", "acceptedAnswer": {"@type": "Answer", "text": "Controls Use the left mouse button."}}, {"@type": "Question", "name": "How do I control Falling Art Ragdoll Simulator?", "acceptedAnswer": {"@type": "Answer", "text": "Use the left mouse button. Controls can vary by device, so check the in-game prompts too."}}, {"@type": "Question", "name": "What kind of game is Falling Art Ragdoll Simulator?", "acceptedAnswer": {"@type": "Answer", "text": "Falling Art Ragdoll Simulator is listed in the Simulation category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."}}, {"@type": "Question", "name": "What can I try if Falling Art Ragdoll Simulator does not load?", "acceptedAnswer": {"@type": "Answer", "text": "Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."}}, {"@type": "Question", "name": "Is BTW game the official publisher of Falling Art Ragdoll Simulator?", "acceptedAnswer": {"@type": "Answer", "text": "No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."}}, {"@type": "Question", "name": "Which devices does Falling Art Ragdoll Simulator support?", "acceptedAnswer": {"@type": "Answer", "text": "The source lists Desktop, Android browser support for this build. Check the controls above before starting."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://btwgame.com/games/falling-art-ragdoll-simulator#webpage", "url": "https://btwgame.com/games/falling-art-ragdoll-simulator", "name": "Play Falling Art Ragdoll Simulator Online Free | BTW game", "description": "Falling Art Ragdoll Simulator is a game where the more spectacular the fall, the higher the score! Dive into the hilariously absurd world of falling art...", "inLanguage": "en", "mainEntity": {"@id": "https://btwgame.com/games/falling-art-ragdoll-simulator#game"}, "publisher": {"@id": "https://btwgame.com/#organization"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://btwgame.com/assets/thumbnails/falling-art-ragdoll-simulator-1f256fd32579.webp"}, "citation": {"@type": "WebPage", "url": "https://www.crazygames.com/game/falling-art-ragdoll-simulator", "name": "Falling Art Ragdoll Simulator source listing"}, "dateModified": "2026-12-06"}</script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97"></script>
+<!-- Google tag (gtag.js) with production-host guard -->
 <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SM7PBYVK97');
+        (function() {
+            var host = (window.location && window.location.hostname || '').toLowerCase();
+            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+                window['ga-disable-G-SM7PBYVK97'] = true;
+                return;
+            }
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function() { window.dataLayer.push(arguments); };
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-SM7PBYVK97');
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-SM7PBYVK97';
+            document.head.appendChild(s);
+        })();
     </script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8930741225505243"></script>
 <title>Play Falling Art Ragdoll Simulator Online Free | BTW game</title>
 <script defer="" src="/assets/js/catalog-status.js"></script>
+<script defer="" src="/assets/js/analytics.js"></script>
 </head>
-<body>
+<body data-game-category="Simulation" data-game-slug="falling-art-ragdoll-simulator" data-game-source="crazygames" data-game-title="Falling Art Ragdoll Simulator" data-page-type="game">
 <header class="site-header">
 <nav aria-label="Primary navigation" class="site-nav container">
 <a aria-label="BTW game home" class="brand-mark" href="/">
@@ -151,6 +162,7 @@
 </div>
 <div class="game-action-row">
 <a class="button-primary" href="#gameContainer">Play now</a>
+<button class="button-secondary" id="fullscreenBtn" type="button">Fullscreen</button>
 <a class="button-secondary" href="/categories/simulation">More Simulation</a>
 </div>
 </div>
@@ -413,20 +425,10 @@
         function toggleMenu() {
             document.getElementById('navLinks').classList.toggle('active');
         }
-
         function navSearchGames() {
             const query = document.getElementById('navSearchInput').value.trim();
             window.location.href = query ? `/games?search=${encodeURIComponent(query)}` : '/games';
         }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof gtag !== 'undefined') {
-                gtag('event', 'game_view', {
-                    'game_name': 'Falling Art Ragdoll Simulator',
-                    'game_category': 'Simulation'
-                });
-            }
-        });
     </script>
 </body>
 </html>

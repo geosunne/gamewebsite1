@@ -1,7 +1,7 @@
 {
   "metadata": {
     "total_games": 2383,
-    "generated_at": "2026-12-06T16:23:59.860100",
+    "generated_at": "2026-12-07T00:25:06.915802",
     "website": "BTW game",
     "api_base_url": "http://localhost:8000"
   },
@@ -1163,7 +1163,11 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Enter Your Name": "Keyboard / Tap to Type",
+        "Enter Crush's Name": "Keyboard / Tap to Type",
+        "Run the Test": "Left Mouse Click on the Heart"
+      },
       "release_date": "2025-09-16T10:49:31.187642",
       "created_at": "2025-09-16T10:49:31.187646",
       "updated_at": "2025-09-16T11:06:51.227028",
@@ -1179,9 +1183,13 @@
       "catalog_added_at": "2025-09-17T17:35:44+08:00",
       "catalog_added_commit": "2b59e90204ef8427d1b77df3411d2b060f8e37e0",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/love-tester/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:44+00:00",
+      "source_checked_at": "2026-12-06T16:22:44+00:00"
     },
     {
       "category_name": "io Games",
@@ -1636,7 +1644,17 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "WASD or the Arrow Keys": "Move",
+        "Left Shift (or tap on the running image)": "Run Fast",
+        "E Key": "Punch or Shoot",
+        "F Key": "Enter a Car",
+        "Tap on the Aiming Icon": "Punch and Kick",
+        "Tap on the Flying Kick Image": "Give a Flying Kick",
+        "Tap on the Fist Icon": "Change Your Weapons",
+        "Tap on the Grocery Cart Image": "To Shopping",
+        "ESC Key": "Menu"
+      },
       "release_date": "2025-09-17T14:49:20.574186",
       "created_at": "2025-09-17T14:49:20.574188",
       "updated_at": "2025-09-17T14:55:18.168093",
@@ -1653,9 +1671,13 @@
       "catalog_added_at": "2025-09-17T23:33:27+08:00",
       "catalog_added_commit": "719d4edefa0cc4ccd4066fba7767ca474e87b105",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/gta-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00"
     },
     {
       "category_name": "Shooter",
@@ -2192,7 +2214,16 @@
         "HTML5 compatible",
         "Mobile friendly"
       ],
-      "controls": {},
+      "controls": {
+        "Move (Player 1)": "W A S D (or Arrow Keys in 1 Player mode)",
+        "Jump (Player 1)": "SPACE",
+        "Run (Player 1)": "Left Shift",
+        "Camera (Player 1)": "Mouse + Right-click",
+        "Zoom (Player 1)": "Mouse Scroll",
+        "Move (Player 2)": "Arrow Keys",
+        "Jump (Player 2)": "L",
+        "Run (Player 2)": "K"
+      },
       "release_date": "2025-09-17T14:49:20.588254",
       "created_at": "2025-09-17T14:49:20.588256",
       "updated_at": "2025-09-17T14:55:18.176108",
@@ -2210,9 +2241,13 @@
       "catalog_added_at": "2025-09-17T23:33:27+08:00",
       "catalog_added_commit": "719d4edefa0cc4ccd4066fba7767ca474e87b105",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/obby-bike-trials/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:41+00:00",
+      "source_checked_at": "2026-12-06T16:22:41+00:00"
     },
     {
       "category_name": "Racing",
@@ -2399,7 +2434,10 @@
         "HTML5 compatible",
         "Mobile friendly"
       ],
-      "controls": {},
+      "controls": {
+        "PC": "Use your mouse to navigate. Hold the left-click to drag an item.",
+        "Mobile": "Tap on the item to select. Drag it to move the item to the desired place."
+      },
       "release_date": "2025-09-17T14:49:20.593490",
       "created_at": "2025-09-17T14:49:20.593492",
       "updated_at": "2025-09-17T14:55:18.179598",
@@ -2415,9 +2453,13 @@
       "catalog_added_at": "2025-09-17T23:33:27+08:00",
       "catalog_added_commit": "719d4edefa0cc4ccd4066fba7767ca474e87b105",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/unpacking/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:27:53+00:00",
+      "source_checked_at": "2026-12-06T16:27:53+00:00"
     },
     {
       "category_name": "Racing",
@@ -2495,7 +2537,13 @@
         "HTML5 compatible",
         "Mobile friendly"
       ],
-      "controls": {},
+      "controls": {
+        "Drive": "WASD or Arrow Keys",
+        "Handbrake": "Spacebar",
+        "Nitro": "Left Shift",
+        "Camera View": "C",
+        "Slow Motion": "G"
+      },
       "release_date": "2025-09-17T14:49:20.597967",
       "created_at": "2025-09-17T14:49:20.597970",
       "updated_at": "2025-09-17T14:55:18.181910",
@@ -2515,9 +2563,13 @@
       "catalog_added_at": "2025-09-17T23:33:27+08:00",
       "catalog_added_commit": "719d4edefa0cc4ccd4066fba7767ca474e87b105",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/aventador-vice-crime-city/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:45+00:00",
+      "source_checked_at": "2026-12-06T16:22:45+00:00"
     },
     {
       "category_name": "Basketball",
@@ -2542,7 +2594,13 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Move": "Player 1: WASD / Player 2: Arrow Keys",
+        "Shoot / Steal": "Player 1: X / Player 2: L",
+        "Pump / Block": "Player 1: S / Player 2: Down Arrow",
+        "Dash": "Player 1: Double A or Double D / Player 2: Double Left or Double Right Arrow",
+        "Super Shot": "Player 1: K / Player 2: Z"
+      },
       "release_date": "2025-09-17T14:49:20.599471",
       "created_at": "2025-09-17T14:49:20.599473",
       "updated_at": "2025-09-17T14:55:18.182550",
@@ -2559,9 +2617,13 @@
       "catalog_added_at": "2025-09-17T23:33:27+08:00",
       "catalog_added_commit": "719d4edefa0cc4ccd4066fba7767ca474e87b105",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/basketball-stars/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:27:50+00:00",
+      "source_checked_at": "2026-12-06T16:27:50+00:00"
     },
     {
       "category_name": "Mahjong & Card",
@@ -3052,7 +3114,13 @@
         "Play in browser",
         "Multiplayer support"
       ],
-      "controls": {},
+      "controls": {
+        "Up Arrow or W": "Gas",
+        "Down Arrow or S": "Brake",
+        "Left Arrow or A": "Steer Left",
+        "Right Arrow or D": "Steer Right",
+        "Space": "Fire"
+      },
       "release_date": "2025-09-18T08:53:50.839833",
       "created_at": "2025-09-18T08:53:50.839835",
       "updated_at": "2025-10-13T01:35:03.954517",
@@ -3072,9 +3140,13 @@
       "catalog_added_at": "2025-09-18T17:20:23+08:00",
       "catalog_added_commit": "fb8c41fa6e42f9a2c75f2c57752bc70407e80cd6",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/smash-karts/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00"
     },
     {
       "category_name": "Cooking",
@@ -3656,7 +3728,13 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Left Player â Move / Push": "A, D keys",
+        "Left Player â Jump / Lift": "W key",
+        "Right Player â Move / Push": "Left and Right arrow keys",
+        "Right Player â Jump / Lift": "Up arrow key",
+        "Mobile controls": "On-screen directional buttons"
+      },
       "release_date": "2025-09-18T08:53:50.855434",
       "created_at": "2025-09-18T08:53:50.855437",
       "updated_at": "2025-10-13T01:35:03.963868",
@@ -3672,9 +3750,13 @@
       "catalog_added_at": "2025-09-18T17:20:23+08:00",
       "catalog_added_commit": "fb8c41fa6e42f9a2c75f2c57752bc70407e80cd6",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/get-on-top/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:45+00:00",
+      "source_checked_at": "2026-12-06T16:22:45+00:00"
     },
     {
       "category_name": "Arcade",
@@ -4768,7 +4850,12 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Move": "Left / Right Arrow Keys",
+        "Jump": "Up Arrow",
+        "Double Jump": "Up Arrow (tap twice)",
+        "Slide / Dive": "Down Arrow"
+      },
       "release_date": "2025-10-12T02:17:36.237202",
       "created_at": "2025-10-12T02:17:36.237203",
       "updated_at": "2025-10-13T01:35:03.980002",
@@ -4785,9 +4872,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/ovo-online/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:40+00:00",
+      "source_checked_at": "2026-12-06T16:22:40+00:00"
     },
     {
       "category_name": "Racing",
@@ -5600,7 +5691,13 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "WASD/Arrow Keys": "Move",
+        "C Key": "Change Camera View",
+        "V Key": "Enter/Change Vehicle",
+        "Spacebar": "Handbrake",
+        "T Key": "Attach Trailer"
+      },
       "release_date": "2025-10-13T01:31:59.203122",
       "created_at": "2025-10-13T01:31:59.203126",
       "updated_at": "2025-10-13T01:35:03.990558",
@@ -5618,9 +5715,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/vehicles-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:38+00:00",
+      "source_checked_at": "2026-12-06T16:22:38+00:00"
     },
     {
       "category_name": "Driving",
@@ -5649,7 +5750,16 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "Gas": "W or Up Arrow",
+        "Steer": "AD or Left and Right Arrow Keys",
+        "Brake": "S Key or Spacebar",
+        "Nitro": "Left Shift",
+        "Honk": "K",
+        "Toggle Headlights": "L",
+        "Change Camera": "C",
+        "Pause": "Esc"
+      },
       "release_date": "2025-10-13T01:31:59.205935",
       "created_at": "2025-10-13T01:31:59.205937",
       "updated_at": "2025-10-13T01:35:03.991876",
@@ -5666,9 +5776,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/highway-racer-pro/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:39+00:00",
+      "source_checked_at": "2026-12-06T16:22:39+00:00"
     },
     {
       "category_name": "Management",
@@ -6390,7 +6504,26 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Movement": "WASD or Arrow Keys",
+        "Aim": "Mouse",
+        "Attack": "Left-Click",
+        "Change Weapons": "1,2,3 or Mouse Scroll",
+        "Pickup/Interact": "F",
+        "Reload": "R",
+        "Use Healing Item": "Left-Click on the item or 7-0",
+        "Cancel Action": "X",
+        "Toggle Fullscreen Map": "G or M",
+        "Toggle Minimap": "N",
+        "Use Emote Wheel": "Hold Right-Click, drag, and release",
+        "Team Ping": "Hold Right-Click and C, drag, and release",
+        "Request Item": "Hold C and click on the item",
+        "Drop Item": "Right-click on the item",
+        "Equip Last Item": "Q",
+        "Swap Gun Slots": "T",
+        "Equip Other Gun": "Space",
+        "Change Scope Zoom": "Left-Click on Scope"
+      },
       "release_date": "2025-10-13T01:31:59.223893",
       "created_at": "2025-10-13T01:31:59.223894",
       "updated_at": "2025-10-13T01:35:04.002095",
@@ -6408,9 +6541,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/suroi/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00"
     },
     {
       "category_name": "Basketball",
@@ -6753,7 +6890,20 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "WASD/ Arrow Keys": "Move",
+        "Left mouse button": "Shoot",
+        "Right mouse button": "Aim",
+        "R": "Reload",
+        "C": "Crouch",
+        "Space bar": "Jump",
+        "Hold shift": "Run",
+        "P": "Pause",
+        "1-9 key": "Change weapon",
+        "T": "Open chat",
+        "Enter": "Send message",
+        "Tab": "Open the menu"
+      },
       "release_date": "2025-10-13T01:31:59.232069",
       "created_at": "2025-10-13T01:31:59.232070",
       "updated_at": "2025-10-13T01:35:04.006464",
@@ -6771,9 +6921,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/cs-online/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:27:52+00:00",
+      "source_checked_at": "2026-12-06T16:27:52+00:00"
     },
     {
       "category_name": "Racing",
@@ -7006,7 +7160,9 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "Drag and drop blocks into the grid."
+      },
       "release_date": "2025-10-13T01:31:59.239114",
       "created_at": "2025-10-13T01:31:59.239115",
       "updated_at": "2025-10-13T01:35:04.012010",
@@ -7025,9 +7181,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/block-blast/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:38+00:00",
+      "source_checked_at": "2026-12-06T16:22:38+00:00"
     },
     {
       "category_name": "Shooter",
@@ -7289,7 +7449,9 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "Use your Mouse to aim Use the WASD keys or the Arrow keys to move Use the Space key or the J key to jump Use the Left Mouse button or the Z key to fire Use the Right Mouse button or the X key to throw a grenade Use the Left Shift or the C key to activate Hammer Time Use the Mouse wheel or Q or E keys to cycle weapons Use the Enter key to enter the vehicle Use ESC or the P key to pause the game Use the M key to mute the audio toggle Use the V key to change the camera view"
+      },
       "release_date": "2025-10-13T01:31:59.244598",
       "created_at": "2025-10-13T01:31:59.244599",
       "updated_at": "2025-10-13T01:35:04.015782",
@@ -7308,9 +7470,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/mob-city/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:39+00:00",
+      "source_checked_at": "2026-12-06T16:22:39+00:00"
     },
     {
       "category_name": "Racing",
@@ -7575,7 +7741,14 @@
         "HTML5 compatible",
         "Mobile friendly"
       ],
-      "controls": {},
+      "controls": {
+        "W": "Move Forward",
+        "A": "Turn Left",
+        "D": "Turn Right",
+        "S": "Brake",
+        "Left Shift": "Nitro Boost",
+        "ESC": "Go Back/Pause"
+      },
       "release_date": "2025-10-13T01:31:59.249410",
       "created_at": "2025-10-13T01:31:59.249412",
       "updated_at": "2025-10-13T01:35:04.020428",
@@ -7592,9 +7765,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/motor-tour/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:37+00:00",
+      "source_checked_at": "2026-12-06T16:22:37+00:00"
     },
     {
       "category_name": "Puzzle",
@@ -7623,7 +7800,12 @@
         "HTML5 compatible",
         "Mobile friendly"
       ],
-      "controls": {},
+      "controls": {
+        "Move (PC)": "W / A / S / D or Arrow Keys",
+        "Jump (PC)": "Spacebar",
+        "Steer (Mobile)": "On-screen joystick",
+        "Jump (Mobile)": "On-screen jump button"
+      },
       "release_date": "2025-10-13T01:31:59.250394",
       "created_at": "2025-10-13T01:31:59.250395",
       "updated_at": "2025-10-13T01:35:04.021063",
@@ -7641,9 +7823,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/crazy-motorcycle/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:41+00:00",
+      "source_checked_at": "2026-12-06T16:22:41+00:00"
     },
     {
       "category_name": "Sniper",
@@ -8113,7 +8299,16 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "WASD / Arrow Keys": "Move around.",
+        "Shift": "Sprint",
+        "Mouse": "Look around.",
+        "E": "Interact with objects, boxes, and chat with townsfolk.",
+        "Left-Click": "Stock your shelves with goods.",
+        "Tab": "Open your main menu to access building or cleaning tools.",
+        "Esc": "Opens the settings.",
+        "M": "Brings up the map."
+      },
       "release_date": "2025-10-13T01:31:59.261005",
       "created_at": "2025-10-13T01:31:59.261007",
       "updated_at": "2025-10-13T01:35:04.028258",
@@ -8130,9 +8325,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/supermarket-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:40+00:00",
+      "source_checked_at": "2026-12-06T16:22:40+00:00"
     },
     {
       "category_name": "Two Player",
@@ -11606,7 +11805,13 @@
         "HTML5 compatible",
         "Mobile friendly"
       ],
-      "controls": {},
+      "controls": {
+        "Select a tile": "Left-click",
+        "Move a tile to the board": "Click and drag",
+        "Draw a tile from the pool": "Click the pool when you can't play",
+        "Auto-arrange by groups": "Press 777",
+        "Auto-arrange by runs": "Press 789"
+      },
       "release_date": "2025-10-13T01:31:59.336722",
       "created_at": "2025-10-13T01:31:59.336723",
       "updated_at": "2025-10-13T01:35:04.087987",
@@ -11623,9 +11828,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/rummikub/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:43+00:00",
+      "source_checked_at": "2026-12-06T16:22:43+00:00"
     },
     {
       "category_name": "Driving",
@@ -11804,7 +12013,15 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Move": "WASD / Arrow Keys",
+        "Fire": "Left Click",
+        "Aim": "Right Click",
+        "Reload": "R",
+        "Change Weapon": "Mouse Scroll",
+        "Pick Up Weapon": "F",
+        "Open Menu": "Tab"
+      },
       "release_date": "2025-10-13T01:31:59.340394",
       "created_at": "2025-10-13T01:31:59.340395",
       "updated_at": "2025-10-13T01:35:04.090867",
@@ -11821,9 +12038,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/masked-forces-crazy-mode/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:38+00:00",
+      "source_checked_at": "2026-12-06T16:22:38+00:00"
     },
     {
       "category_name": "Runner",
@@ -11853,7 +12074,13 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "WASD or arrow keys": "Move the car",
+        "Spacebar": "Handbrake",
+        "Enter": "Steal Car",
+        "C": "Change the Camera view",
+        "Esc": "Pause to menu"
+      },
       "release_date": "2025-10-13T01:31:59.341188",
       "created_at": "2025-10-13T01:31:59.341188",
       "updated_at": "2025-10-13T01:35:04.091562",
@@ -11871,9 +12098,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/crazy-parking-fury/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:40+00:00",
+      "source_checked_at": "2026-12-06T16:22:40+00:00"
     },
     {
       "category_name": "Management",
@@ -12013,7 +12244,9 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "To shoot the ball, swipe the mouse. To catch the ball, move the mouse."
+      },
       "release_date": "2025-10-13T01:31:59.344393",
       "created_at": "2025-10-13T01:31:59.344394",
       "updated_at": "2025-10-13T01:35:04.094329",
@@ -12032,9 +12265,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/penalty-challenge/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:45+00:00",
+      "source_checked_at": "2026-12-06T16:22:45+00:00"
     },
     {
       "category_name": "Beauty",
@@ -12208,7 +12445,9 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "Simply drag and release the left mouse button to move your sweets around."
+      },
       "release_date": "2025-10-13T01:31:59.353228",
       "created_at": "2025-10-13T01:31:59.353230",
       "updated_at": "2025-10-13T01:35:04.098713",
@@ -12226,9 +12465,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/merge-cakes/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:39+00:00",
+      "source_checked_at": "2026-12-06T16:22:39+00:00"
     },
     {
       "category_name": "Arcade",
@@ -12678,7 +12921,13 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "Move": "WASD / Arrow Keys",
+        "Fire": "Left Mouse Button",
+        "Reload": "R",
+        "Jump": "Space",
+        "Switch Weapon": "Arrow Keys"
+      },
       "release_date": "2025-10-13T01:31:59.367666",
       "created_at": "2025-10-13T01:31:59.367669",
       "updated_at": "2025-10-13T01:35:04.107513",
@@ -12694,9 +12943,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/wasteland-shooters/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:45+00:00",
+      "source_checked_at": "2026-12-06T16:22:45+00:00"
     },
     {
       "category_name": "Two Player",
@@ -13625,7 +13878,9 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "Point-and-click (or tap) to screw or unscrew"
+      },
       "release_date": "2025-10-13T01:31:59.395988",
       "created_at": "2025-10-13T01:31:59.395990",
       "updated_at": "2025-10-13T01:35:04.123466",
@@ -13641,9 +13896,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/nuts-and-bolts-puzzle/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:40+00:00",
+      "source_checked_at": "2026-12-06T16:22:40+00:00"
     },
     {
       "category_name": "Driving",
@@ -13879,7 +14138,11 @@
         "HTML5 compatible",
         "Mobile friendly"
       ],
-      "controls": {},
+      "controls": {
+        "A and D": "Move",
+        "W": "Jump",
+        "Left-Click": "To dig and interact"
+      },
       "release_date": "2025-10-13T01:31:59.405274",
       "created_at": "2025-10-13T01:31:59.405276",
       "updated_at": "2025-10-13T01:35:04.128470",
@@ -13898,9 +14161,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/craftmine/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00"
     },
     {
       "category_name": "Sniper",
@@ -14178,7 +14445,9 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "Press the WASD or Arrow keys to move your player. Space to jump C to crouch E to change weapon attachments To fire, use the left mouse button. Right-click to aim. Press the R key to reload. To pause, press the Tab key. To change the weapon, use the number keys or scroll the mouse. Press the Q key to change the appearance of the weapon. Press the E key to change the weapon's attachment."
+      },
       "release_date": "2025-10-13T01:31:59.413673",
       "created_at": "2025-10-13T01:31:59.413674",
       "updated_at": "2025-10-13T01:35:04.132661",
@@ -14196,9 +14465,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/blocky-combat-swat/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:43+00:00",
+      "source_checked_at": "2026-12-06T16:22:43+00:00"
     },
     {
       "category_name": "Racing",
@@ -14282,7 +14555,9 @@
         "HTML5 compatible",
         "Mobile friendly"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "Use your mouse to choose the outfits and other stuff."
+      },
       "release_date": "2025-10-13T01:31:59.415479",
       "created_at": "2025-10-13T01:31:59.415480",
       "updated_at": "2025-10-13T01:35:04.135775",
@@ -14298,9 +14573,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/princess-wedding/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:41+00:00",
+      "source_checked_at": "2026-12-06T16:22:41+00:00"
     },
     {
       "category_name": "Dress Up",
@@ -14782,7 +15061,21 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "WASD or the Arrow Keys": "Move",
+        "Left-Click": "Attack",
+        "Right-Click": "Block",
+        "Left Shift": "Run",
+        "Left-Click + Left Shift": "Heavy attack",
+        "X": "Cancel trigger & cancel ledge / drop weapons",
+        "C": "Crouch",
+        "Q": "Jump",
+        "Space": "Dive roll",
+        "1-4 Number Keys": "Switch weapons",
+        "E": "Take",
+        "G": "Draw / Sheathe weapon",
+        "Tab": "Pause"
+      },
       "release_date": "2025-10-13T01:31:59.429018",
       "created_at": "2025-10-13T01:31:59.429019",
       "updated_at": "2025-10-13T01:35:04.144354",
@@ -14799,9 +15092,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/rome-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:45+00:00",
+      "source_checked_at": "2026-12-06T16:22:45+00:00"
     },
     {
       "category_name": "Dress Up",
@@ -15037,7 +15334,9 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "To move, use the WASD keys. To look around, use the mouse. To shoot, use the mouse click. To pick up things, use the E key. To build shelter, use the F key."
+      },
       "release_date": "2025-10-13T01:31:59.433046",
       "created_at": "2025-10-13T01:31:59.433047",
       "updated_at": "2025-10-13T01:35:04.147755",
@@ -15054,9 +15353,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/fortnite-z/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00"
     },
     {
       "category_name": "Racing",
@@ -15499,7 +15802,12 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "WASD or the Arrow Keys": "Move",
+        "Spacebar": "Handbrake",
+        "Left-Shift": "Nitro",
+        "ESC": "Pause"
+      },
       "release_date": "2025-10-13T01:31:59.446973",
       "created_at": "2025-10-13T01:31:59.446974",
       "updated_at": "2025-10-13T01:35:04.154941",
@@ -15518,9 +15826,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/stunt-simulator-2/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:44+00:00",
+      "source_checked_at": "2026-12-06T16:22:44+00:00"
     },
     {
       "category_name": "Soccer",
@@ -15549,7 +15861,13 @@
         "HTML5 compatible",
         "Mobile friendly"
       ],
-      "controls": {},
+      "controls": {
+        "Move Players": "Arrow Keys",
+        "Pass": "A",
+        "Shoot / Tackle": "S",
+        "Sprint": "D",
+        "Long Pass / Lob": "W"
+      },
       "release_date": "2025-10-13T01:31:59.448427",
       "created_at": "2025-10-13T01:31:59.448428",
       "updated_at": "2025-10-13T01:35:04.155530",
@@ -15566,9 +15884,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/football-soccer-world-cup/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:37+00:00",
+      "source_checked_at": "2026-12-06T16:22:37+00:00"
     },
     {
       "category_name": "Racing",
@@ -16758,7 +17080,14 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "Move Car (Player 1)": "WASD",
+        "Speed Up (Player 1)": "Left Shift",
+        "Respawn (Player 1)": "R",
+        "Move Car (Player 2)": "Arrow Keys",
+        "Speed Up (Player 2)": "M",
+        "Respawn (Player 2)": "L"
+      },
       "release_date": "2025-10-13T01:31:59.478082",
       "created_at": "2025-10-13T01:31:59.478084",
       "updated_at": "2025-10-13T01:35:04.171708",
@@ -16776,9 +17105,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/2-player-crazy-racer/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:38+00:00",
+      "source_checked_at": "2026-12-06T16:22:38+00:00"
     },
     {
       "category_name": "Management",
@@ -16810,7 +17143,13 @@
         "HTML5 compatible",
         "Mobile friendly"
       ],
-      "controls": {},
+      "controls": {
+        "Accelerate": "W / Up Arrow",
+        "Brake": "S / Down Arrow",
+        "Steer Left / Right": "A / D",
+        "Open Doors at Stops": "Space",
+        "Horn": "H"
+      },
       "release_date": "2025-10-13T01:31:59.479449",
       "created_at": "2025-10-13T01:31:59.479451",
       "updated_at": "2025-10-13T01:35:04.172370",
@@ -16828,9 +17167,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/coach-bus-drive-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00"
     },
     {
       "category_name": "Strategy",
@@ -16862,7 +17205,11 @@
         "HTML5 compatible",
         "Mobile friendly"
       ],
-      "controls": {},
+      "controls": {
+        "Select an Item": "Click and Hold (Left Mouse Button)",
+        "Merge Items": "Drag onto Two Matching Items",
+        "Open Quest List": "Click the Map/Magnifying Glass Icon"
+      },
       "release_date": "2025-10-13T01:31:59.481786",
       "created_at": "2025-10-13T01:31:59.481787",
       "updated_at": "2025-10-13T01:35:04.173535",
@@ -16879,9 +17226,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/mergest-kingdom/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:45+00:00",
+      "source_checked_at": "2026-12-06T16:22:45+00:00"
     },
     {
       "category_name": "Soccer",
@@ -17502,7 +17853,9 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "Use the A and D keys to move. Use the W key to jump."
+      },
       "release_date": "2025-10-13T01:31:59.503075",
       "created_at": "2025-10-13T01:31:59.503077",
       "updated_at": "2025-10-13T01:35:04.182291",
@@ -17518,9 +17871,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/fire-and-water/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:46+00:00",
+      "source_checked_at": "2026-12-06T16:22:46+00:00"
     },
     {
       "category_name": "Sniper",
@@ -17550,7 +17907,11 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "Aim": "Right Click",
+        "Shoot": "Left Click",
+        "Navigate Menus": "Mouse"
+      },
       "release_date": "2025-10-13T01:31:59.504132",
       "created_at": "2025-10-13T01:31:59.504134",
       "updated_at": "2025-10-13T01:35:04.182860",
@@ -17567,9 +17928,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/urban-sniper/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00"
     },
     {
       "category_name": "Idle & Clicker",
@@ -17645,7 +18010,10 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Left/Right/Upper Arrow Keys": "Move",
+        "W/A/D Keys": "Move"
+      },
       "release_date": "2025-10-13T01:31:59.506096",
       "created_at": "2025-10-13T01:31:59.506097",
       "updated_at": "2025-10-13T01:35:04.184400",
@@ -17664,9 +18032,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/snake-football/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:43+00:00",
+      "source_checked_at": "2026-12-06T16:22:43+00:00"
     },
     {
       "category_name": "Match & Merge",
@@ -18260,7 +18632,12 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "W A S D / Arrow Keys": "Drive your tank",
+        "Mouse Move": "Rotate turret & aim (independent of the hull)",
+        "Left-Click / Tap": "Fire",
+        "Spacebar": "Cycle through unlocked weapons"
+      },
       "release_date": "2025-10-13T01:31:59.517092",
       "created_at": "2025-10-13T01:31:59.517093",
       "updated_at": "2025-10-13T01:35:04.192325",
@@ -18276,9 +18653,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/tanks-of-the-galaxy/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:42+00:00",
+      "source_checked_at": "2026-12-06T16:22:42+00:00"
     },
     {
       "category_name": "io Games",
@@ -18596,7 +18977,11 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Steer / Accelerate / Brake": "WASD or Arrow Keys",
+        "Sound the Horn": "Hold H",
+        "Choose Direction at Junction": "Arrow Key (matching the turn icon)"
+      },
       "release_date": "2025-10-13T01:31:59.525444",
       "created_at": "2025-10-13T01:31:59.525446",
       "updated_at": "2025-10-13T01:35:04.196796",
@@ -18612,9 +18997,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/train-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:36+00:00",
+      "source_checked_at": "2026-12-06T16:22:36+00:00"
     },
     {
       "category_name": "Racing",
@@ -19341,7 +19730,9 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "WASD or Arrow Keys: Move Left Click: Shoot Right Click: Aim E Key: Weapons Menu Shift Key: Run 1-2-3 Number Keys: Change Weapons G Key: Throw a Grenade C Key: Crouch F Key: Enter/Exit Car K Key: Drop the Gun Space Key: Jump ESC/Tab Keys: Pause"
+      },
       "release_date": "2025-10-13T01:31:59.540294",
       "created_at": "2025-10-13T01:31:59.540295",
       "updated_at": "2025-10-13T01:35:04.207268",
@@ -19359,9 +19750,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/battle-royale-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:37+00:00",
+      "source_checked_at": "2026-12-06T16:22:37+00:00"
     },
     {
       "category_name": "Arcade",
@@ -19437,7 +19832,10 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "Drive the Kart": "WASD or Arrow Keys",
+        "Fire Weapon": "Spacebar"
+      },
       "release_date": "2025-10-13T01:31:59.541866",
       "created_at": "2025-10-13T01:31:59.541867",
       "updated_at": "2025-10-13T01:35:04.208659",
@@ -19454,9 +19852,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/crazy-karts/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:36+00:00",
+      "source_checked_at": "2026-12-06T16:22:36+00:00"
     },
     {
       "category_name": "Match & Merge",
@@ -20041,7 +20443,12 @@
         "HTML5 compatible",
         "Mobile friendly"
       ],
-      "controls": {},
+      "controls": {
+        "Select a Tool or Area": "Left Mouse Click",
+        "Operate on Patient": "Click and Follow On-Screen Prompts",
+        "Navigate Menus": "Mouse Click",
+        "Play on Mobile": "Tap Screen"
+      },
       "release_date": "2025-10-13T01:31:59.555892",
       "created_at": "2025-10-13T01:31:59.555894",
       "updated_at": "2025-10-13T01:35:04.217931",
@@ -20057,9 +20464,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/cat-doctor/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:37+00:00",
+      "source_checked_at": "2026-12-06T16:22:37+00:00"
     },
     {
       "category_name": "Beauty",
@@ -20182,7 +20593,15 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "WASD/Arrow Keys": "Move",
+        "Spacebar": "Jump",
+        "1-9 Number Keys": "Switch Blocks",
+        "Left-Click": "Remove",
+        "Right-Click": "Build",
+        "E Key": "Inventory",
+        "ESC": "Pause"
+      },
       "release_date": "2025-10-13T01:31:59.558298",
       "created_at": "2025-10-13T01:31:59.558299",
       "updated_at": "2025-10-13T01:35:04.220225",
@@ -20203,9 +20622,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/mine-clone/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:46+00:00",
+      "source_checked_at": "2026-12-06T16:22:46+00:00"
     },
     {
       "category_name": "Beauty",
@@ -20284,7 +20707,12 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "Upgrade sword units": "Click the sword icon",
+        "Upgrade archer units": "Click the archer icon",
+        "Increase gold earned": "Click the gold icon",
+        "Claim power-up": "Click when the blue bar fills"
+      },
       "release_date": "2025-10-13T01:31:59.560432",
       "created_at": "2025-10-13T01:31:59.560434",
       "updated_at": "2025-10-13T01:35:04.221596",
@@ -20302,9 +20730,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/stick-guys-defense/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:44+00:00",
+      "source_checked_at": "2026-12-06T16:22:44+00:00"
     },
     {
       "category_name": "Shooter",
@@ -20614,7 +21046,9 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "To steer the ship, use the WASD or the Arrow keys. To use the booster, press the Left-shift key. Press the Space key to use the brake."
+      },
       "release_date": "2025-10-13T01:31:59.569517",
       "created_at": "2025-10-13T01:31:59.569520",
       "updated_at": "2025-10-13T01:35:04.227001",
@@ -20632,9 +21066,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/hover-racer-pro/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:39+00:00",
+      "source_checked_at": "2026-12-06T16:22:39+00:00"
     },
     {
       "category_name": "io Games",
@@ -21216,7 +21654,9 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "Use your mouse to do the skincare, makeup and dressing up."
+      },
       "release_date": "2025-10-13T01:31:59.581781",
       "created_at": "2025-10-13T01:31:59.581783",
       "updated_at": "2025-10-13T01:35:04.235742",
@@ -21234,9 +21674,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/princess-influencer-salon/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:43+00:00",
+      "source_checked_at": "2026-12-06T16:22:43+00:00"
     },
     {
       "category_name": "Platformer",
@@ -21548,7 +21992,15 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Open the Shop": "Click the shop icon (top-left)",
+        "Pick Up / Place Furniture": "Click and Drag",
+        "Move an Item": "Click and Drag to reposition",
+        "Resize / Copy / Delete": "Click the related button on the selected item",
+        "Undo Last Action": "Undo button",
+        "Restart the Room": "Refresh button (right side)",
+        "On Mobile Devices": "Tap and drag with your finger"
+      },
       "release_date": "2025-10-13T01:31:59.588980",
       "created_at": "2025-10-13T01:31:59.588981",
       "updated_at": "2025-10-13T01:35:04.240024",
@@ -21565,9 +22017,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/dreamlike-room/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:41+00:00",
+      "source_checked_at": "2026-12-06T16:22:41+00:00"
     },
     {
       "category_name": "Cooking",
@@ -21774,7 +22230,9 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "Use the WASD or the arrow keys to move Use the Space key to jump Use the Left mouse button to attack Use the Right mouse button to use the projectile Use the R key to change the projectile Use the X key to Special Move Use the E key to change the weapon Use the T key to change the power Use the C key to change the camera view Use the P key to pause"
+      },
       "release_date": "2025-10-13T01:31:59.593815",
       "created_at": "2025-10-13T01:31:59.593818",
       "updated_at": "2025-10-13T01:35:04.243580",
@@ -21793,9 +22251,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/dark-ninja-hanjo/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:38+00:00",
+      "source_checked_at": "2026-12-06T16:22:38+00:00"
     },
     {
       "category_name": "Match & Merge",
@@ -21925,7 +22387,16 @@
         "HTML5 compatible",
         "Mobile friendly"
       ],
-      "controls": {},
+      "controls": {
+        "Left Mouse Button": "Shoot",
+        "Right Mouse Button": "Aim",
+        "Mouse": "Look Around",
+        "WASD or the Arrow Keys": "Move",
+        "Spacebar": "Jump",
+        "R Key": "Reload",
+        "V Key": "Change Camera View",
+        "TAB": "Pause"
+      },
       "release_date": "2025-10-13T01:31:59.596606",
       "created_at": "2025-10-13T01:31:59.596607",
       "updated_at": "2025-10-13T01:35:04.245558",
@@ -21943,9 +22414,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/agent-walker-vs-skibidi-toilets/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:38+00:00",
+      "source_checked_at": "2026-12-06T16:22:38+00:00"
     },
     {
       "category_name": "Management",
@@ -22318,7 +22793,16 @@
         "Play in browser",
         "Classic Flash game"
       ],
-      "controls": {},
+      "controls": {
+        "Left-Right Arrows": "Run",
+        "Down Arrow": "Dodge",
+        "A": "Punch",
+        "S": "Kick",
+        "D": "Grab",
+        "Q": "Slow-Motion Punch",
+        "E": "Slow-Motion Grab",
+        "W": "Slow-Motion Kick"
+      },
       "release_date": "2025-10-13T01:31:59.605416",
       "created_at": "2025-10-13T01:31:59.605417",
       "updated_at": "2025-10-13T01:35:04.250669",
@@ -22336,9 +22820,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/electric-man-2/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:46+00:00",
+      "source_checked_at": "2026-12-06T16:22:46+00:00"
     },
     {
       "category_name": "Sniper",
@@ -22704,7 +23192,9 @@
         "Unity powered",
         "3D graphics"
       ],
-      "controls": {},
+      "controls": {
+        "Move": "WASD or arrow key"
+      },
       "release_date": "2025-10-13T01:31:59.614577",
       "created_at": "2025-10-13T01:31:59.614578",
       "updated_at": "2025-10-13T01:35:04.256103",
@@ -22722,9 +23212,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/squad-shooter/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:44+00:00",
+      "source_checked_at": "2026-12-06T16:22:44+00:00"
     },
     {
       "category_name": "Racing",
@@ -23055,7 +23549,9 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "Use the left mouse button to mess with the mad doctor"
+      },
       "release_date": "2025-10-13T01:31:59.636860",
       "created_at": "2025-10-13T01:31:59.636863",
       "updated_at": "2025-10-13T01:35:04.261544",
@@ -23071,9 +23567,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/mad-doctor/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:44+00:00",
+      "source_checked_at": "2026-12-06T16:22:44+00:00"
     },
     {
       "category_name": "Puzzle",
@@ -23145,7 +23645,9 @@
         "No download required",
         "Play in browser"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "Use the WASD keys or the Arrow keys to drive the tank. Use the LMB to shoot cannons. Use the C key to change the camera view. Use the F key to get on/off the vehicles. Use the K key to teleport in the tank. Use the Tab key to pause."
+      },
       "release_date": "2025-10-13T01:31:59.638537",
       "created_at": "2025-10-13T01:31:59.638538",
       "updated_at": "2025-10-13T01:35:04.262745",
@@ -23165,9 +23667,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/tank-driver-simulator/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:41+00:00",
+      "source_checked_at": "2026-12-06T16:22:41+00:00"
     },
     {
       "category_name": "Simulation",
@@ -23592,7 +24098,9 @@
         "Play in browser",
         "Classic Flash game"
       ],
-      "controls": {},
+      "controls": {
+        "Controls": "WASD or the Arrow Keys: Navigate the Square"
+      },
       "release_date": "2025-10-13T01:31:59.646460",
       "created_at": "2025-10-13T01:31:59.646461",
       "updated_at": "2025-10-13T01:35:04.269588",
@@ -23608,9 +24116,13 @@
       "catalog_added_at": "2025-10-13T14:05:44+08:00",
       "catalog_added_commit": "de41cbf74cd9dc3b3cf853c130cb13df98c6d782",
       "catalog_added_evidence": "first_committed_game_page",
-      "controls_status": "not_confirmed",
+      "controls_status": "recorded",
       "device_status": "not_confirmed",
-      "content_modified_at": "2026-12-06"
+      "content_modified_at": "2026-12-06",
+      "source_url": "https://www.onlinegames.io/worlds-hardest-game/",
+      "source_check_status": "confirmed",
+      "source_check_attempted_at": "2026-12-06T16:22:37+00:00",
+      "source_checked_at": "2026-12-06T16:22:37+00:00"
     },
     {
       "category_name": "Parkour",
