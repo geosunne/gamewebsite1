@@ -74,6 +74,7 @@ class GeoSeoUpgradeTests(unittest.TestCase):
             "Cache-Control: no-store",
             "Content-Type: text/markdown; charset=utf-8",
             "Content-Type: application/manifest+json; charset=utf-8",
+            'Link: </llms.txt>; rel="alternate"; type="text/markdown", </sitemap.xml>; rel="sitemap"',
         ):
             self.assertIn(expected, headers)
 
@@ -215,6 +216,7 @@ for (const route of ['/', '/games', '/about', '/best/unblocked-games', '/categor
   assert.equal(mdRes.status, 200, route);
   assert.equal(mdRes.headers.get('Content-Type'), 'text/markdown; charset=utf-8', route);
   assert.equal(mdRes.headers.get('Vary'), 'Accept', route);
+  assert.ok((mdRes.headers.get('Link') || '').includes('rel="alternate"'), route);
   assert.equal(mdRes.headers.get('X-Robots-Tag'), null, route);
   const body = await mdRes.text();
   assert.ok(body.startsWith('# '), route);
@@ -223,6 +225,7 @@ for (const route of ['/', '/games', '/about', '/best/unblocked-games', '/categor
   assert.equal(htmlRes.status, 200, route);
   assert.ok(htmlRes.headers.get('Content-Type').includes('text/html'), route);
   assert.equal(htmlRes.headers.get('Vary'), 'Accept', route);
+  assert.ok((htmlRes.headers.get('Link') || '').includes('rel="sitemap"'), route);
 }
 
 const retiredRes = await worker.fetch(new Request('https://btwgame.com/games/epic-mine', {headers: {'Accept': 'text/markdown'}}), env);

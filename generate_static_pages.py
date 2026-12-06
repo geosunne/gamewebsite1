@@ -2603,7 +2603,10 @@ def generate_best_pages(games):
     return generated
 
 def write_cf_headers(output_dir="static_html"):
-    headers_content = """/llms.txt
+    headers_content = """/*
+  Link: </llms.txt>; rel="alternate"; type="text/markdown", </sitemap.xml>; rel="sitemap"
+
+/llms.txt
   Content-Type: text/markdown; charset=utf-8
   Cache-Control: public, max-age=3600
 

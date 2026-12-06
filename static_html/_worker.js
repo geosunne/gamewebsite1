@@ -34,12 +34,20 @@ function acceptsMarkdown(request) {
   return accept.indexOf('text/markdown') < accept.indexOf('text/html');
 }
 
+const AGENT_LINK_HEADER = '</llms.txt>; rel="alternate"; type="text/markdown", </sitemap.xml>; rel="sitemap"';
+
 function appendVaryAccept(headers) {
   const existing = headers.get('Vary');
   if (!existing) {
     headers.set('Vary', 'Accept');
   } else if (!existing.toLowerCase().split(',').map((part) => part.trim()).includes('accept')) {
     headers.set('Vary', `${existing}, Accept`);
+  }
+}
+
+function appendAgentLink(headers) {
+  if (!headers.get('Link')) {
+    headers.set('Link', AGENT_LINK_HEADER);
   }
 }
 
@@ -74,6 +82,7 @@ export default {
             headers.set('Content-Type', 'text/markdown; charset=utf-8');
             headers.delete('X-Robots-Tag');
             appendVaryAccept(headers);
+            appendAgentLink(headers);
             return new Response(request.method === 'HEAD' ? null : mdResponse.body, {
               status: 200,
               headers,
@@ -83,6 +92,7 @@ export default {
         const assetResponse = await env.ASSETS.fetch(request);
         const headers = new Headers(assetResponse.headers);
         appendVaryAccept(headers);
+        appendAgentLink(headers);
         return new Response(request.method === 'HEAD' ? null : assetResponse.body, {
           status: assetResponse.status,
           statusText: assetResponse.statusText,
