@@ -949,9 +949,51 @@ def describe_embed_source(iframe_url):
         return "This page uses an embedded third-party browser player for the playable build."
     return "If no embedded player is available, use the related games section to choose another browser game."
 
-def build_original_summary(title, category_name, tags, rating, total_plays, guide=None):
+BOILERPLATE_DESC_PATTERNS = (
+    re.compile(r'play\s+.+?\s+free\s+online\s+at\s+minigame\b.*', re.I),
+    re.compile(r'\bno\s+download\s+or\s+(?:login|account)s?\s+required\.?', re.I),
+    re.compile(r'\bwithout\s+downloads?\s+or\s+accounts?\.?', re.I),
+    re.compile(r'\bno\s+accounts?\s+(?:needed|required)\.? ', re.I),
+)
+
+def trim_sentence(text, limit=620):
+    text = clean_text(text)
+    if len(text) <= limit:
+        return text
+    chunk = text[:limit]
+    for sep in ('. ', '! ', '? '):
+        idx = chunk.rfind(sep)
+        if idx >= int(limit * 0.55):
+            return chunk[:idx + 1].strip()
+    return chunk.rsplit(' ', 1)[0].rstrip(' ,;:') + '...'
+
+def clean_source_description(text):
+    cleaned = clean_text(text or "")
+    if not cleaned:
+        return ""
+    lower = cleaned.lower()
+    if "at minigame" in lower and lower.startswith("play "):
+        return ""
+    for pattern in BOILERPLATE_DESC_PATTERNS:
+        cleaned = pattern.sub("", cleaned)
+    cleaned = clean_text(cleaned)
+    if len(cleaned) < 40:
+        return ""
+    if cleaned.lower().startswith("no download") or "no accounts" in cleaned.lower():
+        return ""
+    return cleaned
+
+def build_original_summary(title, category_name, tags, rating, total_plays, guide=None, description=None, long_description=None):
     guide = guide or {}
-    return guide.get('summary') or f"{title} is a {clean_text(category_name).lower()} browser game on BTW game. Check the controls below and open the embedded player to start."
+    if guide.get('summary'):
+        return guide['summary']
+    short_desc = clean_source_description(description)
+    if short_desc:
+        return trim_sentence(short_desc, 220)
+    long_desc = clean_source_description(long_description)
+    if long_desc:
+        return trim_sentence(long_desc, 220)
+    return f"{title} is a {clean_text(category_name).lower()} browser game on BTW game. Check the controls below and open the embedded player to start."
 
 def build_mode_notes(title, category_name, tags):
     if category_name in {"Multiplayer", "io Games"}:
@@ -1418,38 +1460,29 @@ def build_game_faq(title, category_name, controls, iframe_url=None, guide=None, 
     guide = guide or {}
     game_data = game_data or {}
     control_text = " ".join(clean_text(v) if clean_text(k).lower() == 'controls' else f"{clean_text(k)}: {clean_text(v)}" for k, v in (controls or {}).items())
+    summary_answer = build_original_summary(
+        title,
+        category_name,
+        game_data.get('standardized_tags') or [],
+        0,
+        0,
+        guide,
+        game_data.get('description'),
+        game_data.get('long_description'),
+    )
     questions = [
-        (
-            f"What should I know before opening {title}?",
-            f"{title} is a browser game listing in the {category_name} category. Check the controls, loading notes, and related games before starting if you are on a restricted network."
-        ),
-        (
-            f"What kind of game is {title}?",
-            f"{title} is listed in the {category_name} category. BTW game adds catalog notes, play tips, compatibility guidance, and related game links around the embedded player."
-        ),
-        (
-            f"What can I try if {title} does not load?",
-            f"Refresh the page, use a current browser, and check whether a school, office, VPN, or privacy extension is blocking third-party iframe content."
-        ),
-        (
-            f"Is BTW game the official publisher of {title}?",
-            f"No. BTW game is an independent browser game catalog. The playable build, names, and artwork belong to their respective owners."
-        ),
+        (f"What is {title}?", summary_answer),
     ]
+    if guide.get('how_to') and game_data.get('content_status') != 'needs_review':
+        questions.append((f"How do I play {title}?", guide['how_to']))
     if control_text:
-        questions.insert(1, (f"How do I control {title}?", f"{control_text.rstrip('.')}. Controls can vary by device, so check the in-game prompts too."))
-    if guide.get('summary'):
-        questions[0] = (f"What is {title}?", guide['summary'])
-    if guide.get('how_to'):
-        questions.insert(1, (f"How do I play {title}?", guide['how_to']))
+        questions.append((f"How do I control {title}?", f"{control_text.rstrip('.')}. Controls can vary by device, so check the in-game prompts too."))
+    else:
+        questions.append((f"Are the controls for {title} confirmed?", "The source controls are awaiting confirmation. Follow the provider's current instructions; a keyboard, mouse, or touch control has not been independently confirmed for this listing."))
     if game_data.get('supported_devices'):
         questions.append((f"Which devices does {title} support?", f"The source lists {', '.join(game_data['supported_devices'])} browser support for this build. Check the controls above before starting."))
     else:
         questions.append((f"Which devices does {title} support?", "Device support has not been confirmed from the source listing. Check the provider's current requirements before playing."))
-    if not controls:
-        questions.append((f"Are the controls for {title} confirmed?", "The source controls are awaiting confirmation. Follow the provider's current instructions; a keyboard, mouse, or touch control has not been independently confirmed for this listing."))
-    if game_data.get('content_status') == 'needs_review':
-        questions = [(q, a) for q, a in questions if q != f"How do I play {title}?"]
     questions.extend((item['question'], item['answer']) for item in guide.get('faq', []))
     return questions
 
@@ -1466,8 +1499,16 @@ def render_faq_html(faq_items):
 
 def build_game_content(title, description, long_description, category_name, tags, controls, iframe_url, rating=0, total_plays=0, guide=None, supported_devices=None):
     guide = guide or {}
-    original_summary = build_original_summary(title, category_name, tags, rating, total_plays, guide)
-    base_description = original_summary
+    original_summary = build_original_summary(
+        title, category_name, tags, rating, total_plays, guide, description, long_description
+    )
+    rich_long = clean_source_description(long_description)
+    if guide.get('summary'):
+        base_description = guide['summary']
+    elif rich_long and len(rich_long) > len(original_summary) + 40:
+        base_description = trim_sentence(rich_long, 620)
+    else:
+        base_description = original_summary
     how_to = (
         f"Press Play, wait for the embedded game area to finish loading, then use the first attempt to confirm movement, camera, menu, and restart behavior. "
         f"For {category_name.lower()} games, the fastest way to improve is to learn the failure point, restart quickly, and change one decision at a time."

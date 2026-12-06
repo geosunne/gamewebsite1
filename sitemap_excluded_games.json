@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-16",
+  "checked_at": "2026-12-06",
   "excluded_games": [
     {
       "slug": "draw-master",
@@ -24,6 +24,190 @@
     {
       "slug": "1v1lol",
       "reason": "The embedded player hostname returns NXDOMAIN from Google and Cloudflare DNS."
+    },
+    {
+      "slug": "pool-elite-z",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "shape-havoc",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "guns-up",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "panda-warrior",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "save-stranding-fish",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "merge-rush-z",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "minis-ball",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "save-the-goldfish-z",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "save-chicken-puzzle",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "plants-vs-zombies",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "pinball-legends",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "horror-spranky-beats",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "shaving-her-body",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "crowd-city",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "merge-design",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "ystone-line",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "piano-tiles",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "pool-elite",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "bus-jam",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "park-me",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "goods-master",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "screw-jam",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "bridge-master-z",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "i-will-find-you",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "run-the-hospital",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "pocket-drift",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "heli-monsters",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "decompression-game",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "object-hunt",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "pet-island-game",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "backpack-block-td",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "toy-adventure",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "fish-go-io",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "number-merge",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "triple-match",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "shooting-car",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "fingertip-piano",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "screw-pin-puzzle",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "hidden-rabbit",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "save-the-doge",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "mountain-climb",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "save-the-girl",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "jigsort-puzzles",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "pizza-kitchen-adventures",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "hot-spring-house",
+      "reason": "Thin listing lacking both confirmed controls and unique gameplay description; excluded from sitemap to focus crawl budget."
+    },
+    {
+      "slug": "dreader-horror-maze",
+      "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
     }
   ]
 }

@@ -28,8 +28,14 @@ def game_page_title(game):
 
 def game_page_description(game):
     return truncate(build_original_summary(
-        clean_text(game.get('title')), category_label(game),
-        game.get('standardized_tags') or [], 0, 0, game_guide(game)
+        clean_text(game.get('title')),
+        category_label(game),
+        game.get('standardized_tags') or [],
+        0,
+        0,
+        game_guide(game),
+        game.get('description'),
+        game.get('long_description'),
     ))
 
 def ensure_meta(soup, attr_name, attr_value, content):

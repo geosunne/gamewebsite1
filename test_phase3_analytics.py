@@ -216,16 +216,45 @@ assert.equal(prodEvents.filter(e => e.name === 'faq_toggle').length, 1);
             {"WASD": "Move", "Left Click": "Shoot"},
         )
 
-        # Verify at least 30 top onlinegames.io games gained verified controls in static_html
+        # Verify at least 250 onlinegames.io games gained verified controls in static_html with zero mojibake
         fact_checks = json.loads(Path("catalog_fact_checks.json").read_text(encoding="utf-8"))["games"]
         confirmed_og = [
             slug for slug, entry in fact_checks.items()
             if "onlinegames.io" in (entry.get("source_url") or "") and entry.get("controls")
         ]
-        self.assertGreaterEqual(len(confirmed_og), 30)
+        self.assertGreaterEqual(len(confirmed_og), 250)
+        for slug in confirmed_og:
+            self.assertNotIn("Â", json.dumps(fact_checks[slug], ensure_ascii=False), slug)
         sample_slug = confirmed_og[0]
         sample_html = (Path("static_html/games") / f"{sample_slug}.html").read_text(encoding="utf-8")
         self.assertIn('<h3 class="card-title">Controls</h3>', sample_html)
+
+    def test_unique_descriptions_released_and_boilerplate_faq_trimmed(self):
+        for slug, expected_phrase in (
+            ("monster-survivors", "monster waves"),
+            ("papas-donuteria", "donuts"),
+            ("kill-io", "arena"),
+        ):
+            soup = BeautifulSoup((Path("static_html/games") / f"{slug}.html").read_text(encoding="utf-8"), "html.parser")
+            meta_desc = soup.find("meta", attrs={"name": "description"})["content"]
+            self.assertNotIn("Check the controls below and open the embedded player", meta_desc, slug)
+            self.assertIn(expected_phrase, soup.get_text().lower(), slug)
+            faq_questions = [s.get_text(strip=True) for s in soup.select(".faq-item summary")]
+            self.assertTrue(any(q.startswith("What is ") for q in faq_questions), slug)
+            self.assertFalse(any(q.startswith("Is BTW game the official publisher") for q in faq_questions), slug)
+            self.assertFalse(any(q.startswith("What kind of game is ") for q in faq_questions), slug)
+
+        # Competitor template phrase should not leak into game meta description or FAQ
+        hehe_soup = BeautifulSoup(Path("static_html/games/hehe-forest-house.html").read_text(encoding="utf-8"), "html.parser")
+        self.assertNotIn("at minigame", hehe_soup.find("meta", attrs={"name": "description"})["content"].lower())
+        self.assertIn("forest house", hehe_soup.get_text().lower())
+
+        # Sitemap should exclude needs_review & thin listings
+        exclusions = json.loads(Path("sitemap_excluded_games.json").read_text(encoding="utf-8"))["excluded_games"]
+        self.assertGreaterEqual(len(exclusions), 45)
+        sitemap_text = Path("static_html/sitemap.xml").read_text(encoding="utf-8")
+        for entry in exclusions[:20]:
+            self.assertNotIn(f"/games/{entry['slug']}</loc>", sitemap_text)
 
 
 if __name__ == "__main__":
