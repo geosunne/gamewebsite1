@@ -30,14 +30,29 @@ BTW game ('By the way, play!') catalogs 2,383 free browser games across 33 categ
 - [Squid Game Online](https://btwgame.com/games/squid-game-online) (Two Player)
 
 ## Curated Guides
-- [Best free online games](https://btwgame.com/best/free-online-games): Find free browser games on BTW game, with controls, source details, and game-specific play notes.
-- [Best Unblocked Browser Games](https://btwgame.com/best/unblocked-games): Play free HTML5 browser games on desktop and Chromebook with no downloads from BTW game, clear controls, and quick breaks.
-- [Best browser games for school breaks](https://btwgame.com/best/browser-games-for-school): Quick browser games for students and school breaks, with simple controls and short sessions.
-- [Best quick games](https://btwgame.com/best/quick-games): Quick games for short breaks, fast retries, and instant browser play on BTW game.
-- [Best mobile browser games](https://btwgame.com/best/mobile-browser-games): Mobile-friendly browser games that are easy to sample on phones, tablets, and desktop browsers.
-- [Best no-download games](https://btwgame.com/best/no-download-games): No-download games that open directly in the browser for fast free play on BTW game.
-- [Best Two-Player Browser Games](https://btwgame.com/best/two-player-games): Play free two-player and local multiplayer browser games with a friend on one keyboard or online at BTW game.
-- [Best Free .io Browser Games](https://btwgame.com/best/io-games): Jump into fast-paced free .io browser games with instant lobbies, arena action, and quick restarts on BTW game.
+- [Best Free Online Browser Games](https://btwgame.com/best/free-online-games): Play top free online browser games on BTW game with instant HTML5 loading, verified controls, curated topic guides, and zero downloads required.
+- [Best Unblocked HTML5 Games for Chromebook](https://btwgame.com/best/unblocked-games): Play free HTML5 unblocked browser games on desktop and Chromebook at BTW game with no downloads, clear controls, and fast-loading quick breaks.
+- [Best Browser Games for School Breaks](https://btwgame.com/best/browser-games-for-school): Discover quick browser games for school breaks on BTW game, featuring puzzle, trivia, math, and casual picks with simple controls and short rounds.
+- [Best 5-Minute Quick Browser Games](https://btwgame.com/best/quick-games): Play fast-loading quick browser games on BTW game built for 5-minute breaks, instant restarts, simple controls, and compact rounds with no downloads.
+- [Best Mobile Browser Games (No App Needed)](https://btwgame.com/best/mobile-browser-games): Explore touch-friendly HTML5 mobile browser games on BTW game that play smoothly on phones, tablets, and desktop browsers with no app download.
+- [Best No-Download HTML5 Browser Games](https://btwgame.com/best/no-download-games): Play free no-download browser games directly on BTW game with instant HTML5 access across action, puzzle, racing, and sports—no installer needed.
+- [Best 2-Player Games on One Keyboard](https://btwgame.com/best/two-player-games): Play free 2-player and local multiplayer browser games with a friend on one keyboard (WASD + Arrow keys) or online at BTW game—no download needed.
+- [Best Free .io Multiplayer Browser Games](https://btwgame.com/best/io-games): Jump into fast-paced free .io browser games on BTW game featuring instant multiplayer lobbies, competitive arena action, and zero downloads.
+- [Best Mouse-Only One-Hand Browser Games](https://btwgame.com/best/one-hand-mouse-only-games): Play free mouse-only browser games with one hand on BTW game—click, drag, and aim through puzzles, clickers, and arcade picks with no keyboard needed.
+- [Best Cozy & Relaxing Browser Games](https://btwgame.com/best/cozy-relaxing-browser-games): Unwind with free cozy and relaxing browser games on BTW game—color sorting, merge gardens, makeover salons, and calm puzzles with zero stress.
+- [Best Free 3D Drift Car Games Online](https://btwgame.com/best/drift-car-games-online): Play 50+ free 3D drift car games online at BTW game—master handbrake turns, tire smoke combos, and tuned street cars in your browser with no download.
+- [Best Free Truck Driving Simulator Games](https://btwgame.com/best/truck-driving-simulator-games): Play free 3D truck driving simulator and monster truck games online at BTW game—haul heavy cargo, climb snowy offroad hills, and park big rigs in browser.
+- [Best 3D Car Stunt & Mega Ramp Games](https://btwgame.com/best/3d-car-stunt-ramp-games): Launch supercars off sky-high mega ramps and crash arenas in free 3D car stunt browser games on BTW game—instant WebGL action with zero downloads.
+- [Best Dirt Bike & Moto Stunt Games Online](https://btwgame.com/best/bike-and-moto-stunt-games): Ride dirt bikes, BMX trials, and 3D motorcycles in free bike stunt browser games on BTW game—pull backflips, clear obstacle courses, no download needed.
+- [Best Free Stickman Games Online](https://btwgame.com/best/stickman-games-online): Play 70+ free stickman games online on BTW game—stickman war strategy, ragdoll arena fights, parkour runs, and sniper challenges with zero downloads.
+- [Best Zombie Survival & Shooter Games](https://btwgame.com/best/zombie-survival-shooter-games): Survive undead waves in 60+ free 3D zombie shooter and survival browser games on BTW game—unlock weapons, defend bases, and play with no download.
+- [Best Ragdoll & Physics Sandbox Games](https://btwgame.com/best/ragdoll-physics-sandbox-games): Play free funny ragdoll physics and sandbox browser games on BTW game—archery duels, hilarious knockouts, crash sandboxes, and wacky 2-player sports.
+- [Best Prison Escape & Escape Room Games](https://btwgame.com/best/prison-and-room-escape-games): Play 70+ free prison escape, escape room, and obby breakout browser games on BTW game—solve clues, dodge guards, and break out with no download.
+- [Best Papa's Cooking & Restaurant Games](https://btwgame.com/best/papas-cooking-restaurant-games): Play free Papa's cooking games and restaurant time-management browser games on BTW game—bake donuts, build tacos, serve rush orders with no Flash needed.
+- [Best Free Solitaire & Mahjong Games Online](https://btwgame.com/best/free-solitaire-and-mahjong-games): Play 50+ free classic Solitaire, FreeCell, and Mahjong tile-matching games online on BTW game—clean boards, crisp cards, and zero downloads required.
+- [Best Brain Teaser & Logic Puzzle Games](https://btwgame.com/best/brain-teaser-logic-puzzle-games): Challenge your mind with free brain teaser, logic, chess, word, and math puzzle browser games on BTW game—smart daily workouts with no download.
+- [Best Free Idle Clicker & Tycoon Games](https://btwgame.com/best/idle-clicker-tycoon-games): Build empires and watch numbers climb in 150+ free idle clicker and tycoon browser games on BTW game—play Capybara Clicker, Idle Breakout, and more.
+- [Best Bubble Shooter & Match-3 Games Online](https://btwgame.com/best/bubble-shooter-and-match-3-games): Pop colorful chains and clear tile boards in 100+ free bubble shooter, match-3, and block blast browser games on BTW game with instant no-download play.
 
 ## Categories
 - [Action](https://btwgame.com/categories/action)

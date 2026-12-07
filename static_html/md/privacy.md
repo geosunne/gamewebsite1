@@ -2,7 +2,7 @@
 
 Canonical URL: https://btwgame.com/privacy
 
-BTW game is a browser-game catalog. This policy summarizes the basic privacy posture of the site.
+Read the BTW game Privacy Policy covering analytics, advertising, third-party HTML5 game embeds, and our account-free browser gaming catalog.
 
 ## Analytics and ads
 The site may use analytics and advertising scripts to understand traffic, improve pages, and support free access.

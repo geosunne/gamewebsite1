@@ -2,7 +2,7 @@
 
 Canonical URL: https://btwgame.com/about
 
-BTW game means By the way, play! We help casual players find fast, free browser games for quick breaks.
+BTW game means By the way, play! Discover how our free HTML5 browser-game catalog helps casual players find fast, no-download games for quick breaks.
 
 ## What BTW game is
 BTW game is a curated browser-game catalog for casual players, kids, and students who want quick sessions without extra setup.

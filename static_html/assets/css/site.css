@@ -1103,6 +1103,108 @@ select:focus-visible,
     text-transform: uppercase;
 }
 
+.matrix-groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: var(--space-4);
+}
+
+.matrix-group {
+    padding: var(--space-4);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.86);
+    display: grid;
+    gap: var(--space-3);
+    align-content: start;
+}
+
+.matrix-group-title {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 900;
+    color: var(--ink);
+}
+
+.matrix-group-desc {
+    margin: 0;
+    font-size: 0.88rem;
+    color: var(--muted);
+    line-height: 1.45;
+}
+
+.picks-table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.picks-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    min-width: 560px;
+}
+
+.picks-table th,
+.picks-table td {
+    padding: 11px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+}
+
+.picks-table th {
+    background: rgba(234, 246, 255, 0.72);
+    color: var(--ink);
+    font-weight: 850;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.picks-table tr:last-child td {
+    border-bottom: none;
+}
+
+.picks-table a {
+    color: var(--brand-coral-dark);
+    font-weight: 850;
+    text-decoration: none;
+}
+
+.picks-table a:hover {
+    text-decoration: underline;
+}
+
+.collection-links-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-top: var(--space-2);
+}
+
+.collection-links-list a {
+    min-height: 34px;
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    color: var(--ink);
+    background: var(--surface);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 800;
+}
+
+.collection-links-list a:hover {
+    border-color: #ffc5b8;
+    color: var(--brand-coral-dark);
+    background: var(--surface-coral);
+}
+
 .fact-summary-card {
     display: grid;
     gap: var(--space-3);

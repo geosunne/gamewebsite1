@@ -2,7 +2,7 @@
 
 Canonical URL: https://btwgame.com/terms
 
-These terms describe basic use of BTW game as a free browser-game catalog.
+Review the BTW game Terms of Use for browsing and playing free HTML5 online games, third-party game embeds, and catalog update policies.
 
 ## Use of the site
 Use BTW game for lawful, personal browsing and gameplay. Follow school, family, and local rules about when games are appropriate.

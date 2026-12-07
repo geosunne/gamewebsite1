@@ -2,7 +2,7 @@
 
 Canonical URL: https://btwgame.com/contact
 
-Contact BTW game for site feedback, game listing questions, or content concerns.
+Contact BTW game to report broken HTML5 games, submit catalog feedback, ask publisher or embed questions, or raise game content concerns.
 
 ## Site feedback
 Use this page as the contact reference for reporting broken games, incorrect thumbnails, category issues, or page quality problems.

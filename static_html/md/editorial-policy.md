@@ -2,7 +2,7 @@
 
 Canonical URL: https://btwgame.com/editorial-policy
 
-BTW game organizes browser games with an emphasis on fast access, clear categories, and useful recommendations.
+Learn how BTW game curates, categorizes, fact-checks controls, and verifies free browser games with transparent editorial standards and source notes.
 
 ## How games are organized
 Games are grouped by category, tags, title, description, controls, and observed catalog patterns.

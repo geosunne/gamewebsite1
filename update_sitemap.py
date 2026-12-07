@@ -3,23 +3,9 @@ import json
 import os
 from xml.sax.saxutils import escape
 from catalog_quality import legacy_category_redirects
+from longtail_matrix import GEO_STATIC_PAGES as STATIC_PAGES
 from site_content_dates import update_content_dates
 
-STATIC_PAGES = [
-    "/about",
-    "/contact",
-    "/privacy",
-    "/terms",
-    "/editorial-policy",
-    "/best/free-online-games",
-    "/best/unblocked-games",
-    "/best/browser-games-for-school",
-    "/best/quick-games",
-    "/best/mobile-browser-games",
-    "/best/no-download-games",
-    "/best/two-player-games",
-    "/best/io-games",
-]
 INDEXNOW_KEY_FILE = "indexnow_key.txt"
 SITEMAP_EXCLUSIONS_FILE = "sitemap_excluded_games.json"
 

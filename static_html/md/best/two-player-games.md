@@ -1,53 +1,66 @@
-# Best two-player browser games | BTW game
+# Best 2-player browser games on one keyboard | BTW game
 
 Canonical URL: https://btwgame.com/best/two-player-games
+Focus topic: 2 player browser games on one keyboard wasd arrows
 
-Two-player browser games make it easy to jump into head-to-head sports, racing, and party matches with a friend right from the browser.
+Challenge a friend sitting right next to you on a single laptop or Chromebook. These local 2-player and versus browser games pair simple split-keyboard controls (typically WASD vs Arrow keys) with fast head-to-head rounds.
+
+## Quick Comparison (Top 6 Picks)
+
+| Game | Category | Controls |
+| :--- | :--- | :--- |
+| [Puppet Fighter 2 Player](https://btwgame.com/games/puppet-fighter-2-player) | Two Player | Shared Keyboard (WASD + Arrows) |
+| [Ragdoll Soccer 2 Players](https://btwgame.com/games/ragdoll-soccer-2-players) | Two Player | Shared Keyboard (WASD + Arrows) |
+| [Volley Random](https://btwgame.com/games/volley-random) | Word & Trivia | Shared Keyboard (WASD + Arrows) |
+| [2 Player Crazy Racer](https://btwgame.com/games/2-player-crazy-racer) | Two Player | Keyboard / Mouse (in-game) |
+| [Rooftop Duel](https://btwgame.com/games/rooftop-duel) | Two Player | Keyboard / Mouse (in-game) |
+| [Pet Trainer Duel](https://btwgame.com/games/pet-trainer-duel) | Two Player | Shared Keyboard (WASD + Arrows) |
 
 ## Top 36 Picks
-- [Bloxd.io](https://btwgame.com/games/bloxdhop-io) (Two Player)
-- [Racing Limits](https://btwgame.com/games/racing-limits) (Two Player)
-- [EvoWars.io](https://btwgame.com/games/evowarsio) (io Games)
-- [BuildNow GG](https://btwgame.com/games/buildnow-gg) (Two Player)
-- [Traffic Rider](https://btwgame.com/games/traffic-rider-vvq) (Racing)
-- [Sky Riders](https://btwgame.com/games/sky-riders-buk) (Driving)
-- [Rally Racer Dirt](https://btwgame.com/games/rally-racer-dirt) (Two Player)
-- [Miniblox](https://btwgame.com/games/miniblox) (Two Player)
+- [Puppet Fighter 2 Player](https://btwgame.com/games/puppet-fighter-2-player) (Two Player)
+- [Ragdoll Soccer 2 Players](https://btwgame.com/games/ragdoll-soccer-2-players) (Two Player)
+- [Volley Random](https://btwgame.com/games/volley-random) (Word & Trivia)
+- [2 Player Crazy Racer](https://btwgame.com/games/2-player-crazy-racer) (Two Player)
+- [Rooftop Duel](https://btwgame.com/games/rooftop-duel) (Two Player)
+- [Pet Trainer Duel](https://btwgame.com/games/pet-trainer-duel) (Two Player)
+- [Soccer Random](https://btwgame.com/games/soccer-random) (Two Player)
+- [Ragdoll Football 2 Players](https://btwgame.com/games/ragdoll-football-2-players) (Two Player)
+- [Drunken Duel](https://btwgame.com/games/drunken-duel) (Two Player)
+- [Ultimate Robo Duel 3D](https://btwgame.com/games/ultimate-robo-duel-3d) (Two Player)
+- [Stickman battle 1-4 Players](https://btwgame.com/games/stickman-battle-1-4-players) (Two Player)
+- [Soccer Random Pro](https://btwgame.com/games/soccer-random-pro) (Two Player)
+- [Boxing Random](https://btwgame.com/games/boxing-random) (Two Player)
+- [Funny Food Duel](https://btwgame.com/games/funny-food-duel) (Two Player)
+- [Car Parking City Duel](https://btwgame.com/games/car-parking-city-duel) (Parking)
+- [Basket Random](https://btwgame.com/games/basket-random) (Two Player)
+- [2 Player Tag](https://btwgame.com/games/2-player-tag) (Two Player)
+- [Word Duel](https://btwgame.com/games/word-duel) (Word & Trivia)
+- [Glowit - Two Players](https://btwgame.com/games/glowit-two-players) (Two Player)
+- [2 Player Games](https://btwgame.com/games/2-player-games) (Two Player)
+- [Two Player Games](https://btwgame.com/games/two-player-games) (Two Player)
+- [Tabletennis Duel](https://btwgame.com/games/tabletennis-duel) (Two Player)
+- [Ragdoll Archers](https://btwgame.com/games/ragdoll-archers) (Shooter)
 - [Night City Racing](https://btwgame.com/games/night-city-racing) (Two Player)
 - [MX Offroad Master](https://btwgame.com/games/mx-offroad-master) (Two Player)
-- [Bullet Force](https://btwgame.com/games/bullet-force-multiplayer) (Shooter)
-- [Squid Game Online](https://btwgame.com/games/squid-game-online) (Two Player)
-- [Super Star Car](https://btwgame.com/games/super-star-car) (Racing)
-- [SkillWarz](https://btwgame.com/games/skillwarz) (Two Player)
-- [Crazy Flips 3D](https://btwgame.com/games/crazy-flips-3d) (Sports)
-- [Bridge Race](https://btwgame.com/games/bridge-race) (Racing)
-- [Mr. Racer - Car Racing](https://btwgame.com/games/mr-racer-car-racing) (Racing)
-- [Super Bike The Champion](https://btwgame.com/games/super-bike-the-champion) (Racing)
-- [WorldGuessr Free GeoGuessr](https://btwgame.com/games/worldguessr) (Word & Trivia)
-- [Sandbox City](https://btwgame.com/games/sandbox-city-cars-zombies-ragdolls) (Horror)
+- [8 Ball Billiards Classic](https://btwgame.com/games/8-ball-billiards-classic) (Mahjong & Card)
 - [Crazy Roll 3D](https://btwgame.com/games/crazy-roll-3d) (Two Player)
-- [Pixel Warfare](https://btwgame.com/games/pixel-warfare) (Two Player)
-- [Kour.io](https://btwgame.com/games/kour-io) (Shooter)
-- [Forward Assault Remix](https://btwgame.com/games/forward-assault) (Shooter)
-- [CubeRealm.io](https://btwgame.com/games/cuberealm-io) (Two Player)
-- [Doodle Road](https://btwgame.com/games/doodle-road) (Driving)
-- [Puppet Fighter 2 Player](https://btwgame.com/games/puppet-fighter-2-player) (Two Player)
 - [House of Hazards](https://btwgame.com/games/house-of-hazards) (Two Player)
-- [BodyCamera Shooter](https://btwgame.com/games/bodycamera-shooter) (Two Player)
-- [Ships 3D](https://btwgame.com/games/ships-3d) (Two Player)
-- [CG FC 26](https://btwgame.com/games/cg-fc-24) (Soccer)
 - [Chicken Scream](https://btwgame.com/games/chicken-scream) (Two Player)
-- [Table Tennis World Tour](https://btwgame.com/games/table-tennis-world-tour) (Sports)
-- [Draw Crash Race](https://btwgame.com/games/draw-crash-race) (Racing)
-- [Free Kick Classic (3D Free Kick)](https://btwgame.com/games/free-kick-classic) (Soccer)
-- [Merge & Construct](https://btwgame.com/games/merge-construct) (Driving)
+- [8 Ball Pool Billiards Multiplayer](https://btwgame.com/games/8-ball-pool-billiards-multiplayer) (Mahjong & Card)
+- [Wrestle Bros](https://btwgame.com/games/wrestle-bros) (Two Player)
+- [Rolling Balls Sea Race](https://btwgame.com/games/roling-balls-sea-race) (Two Player)
+- [Getaway Shootout](https://btwgame.com/games/getaway-shootout) (Two Player)
+- [Drunken Boxing](https://btwgame.com/games/drunken-boxers) (Two Player)
+- [GT Cars Mega Ramps](https://btwgame.com/games/gt-cars-mega-ramps) (Two Player)
+- [Punchers](https://btwgame.com/games/punchers) (Two Player)
 
-## Shared keyboard & quick matches
-Many two-player titles use WASD for player one and arrow keys for player two, so you can start a match in seconds.
+## Shared-keyboard controls (WASD + Arrow keys)
+Most local 2-player browser games assign WASD + Space/F to Player 1 and Arrow keys + Enter/Shift to Player 2—check the Controls card on each game page before kickoff.
 
-## Competitive & cooperative picks
-Browse sports duels, chaotic physics battles, and quick racing heats depending on how competitive you want the session to be.
+## Best picks for quick rivalries
+Physics sports duels (like Soccer Random and Ragdoll Football), stickman arena battles, and split-screen car races deliver instant laughs in under two minutes.
 
 ## FAQ
-- **Can two people play on one keyboard?** Many two-player browser games support shared-keyboard controls like WASD and Arrow keys. Check each game's controls card before starting.
-- **Are these two-player games free to play?** Yes. These picks open as free browser games without downloading an installer from BTW game.
+- **Can two people play on one keyboard?** Yes. Many two-player games on BTW game use split-keyboard controls such as WASD for Player 1 and Arrow keys for Player 2.
+- **Do 2-player browser games work on a Chromebook?** Yes, as long as both players have room on the keyboard. Plugging in one external keyboard can make duels even more comfortable.
+- **Are there online multiplayer picks too?** Yes. Several titles here also include online lobbies or AI bots when you want to practice solo.

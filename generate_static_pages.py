@@ -17,6 +17,14 @@ from urllib.parse import quote, urlparse
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from catalog_quality import clean_source_text, normalize_source_metrics, catalog_popularity, source_rating, has_blocked_embed, apply_catalog_provenance, catalog_datetime, merge_catalog_record
+from longtail_matrix import (
+    BEST_PAGE_DEFINITIONS,
+    GEO_STATIC_PAGES,
+    PILLAR_META,
+    collections_for_category,
+    collections_for_game,
+    select_collection_games,
+)
 from site_content_dates import seed_content_dates
 from site_icons import (
     BRAND_MARK,
@@ -253,169 +261,6 @@ THIN_CATEGORY_FALLBACKS = {
     "Multiplayer": "io Games",
 }
 HOME_CATEGORY_LIMIT = 10
-GEO_STATIC_PAGES = [
-    "/about",
-    "/contact",
-    "/privacy",
-    "/terms",
-    "/editorial-policy",
-    "/best/free-online-games",
-    "/best/unblocked-games",
-    "/best/browser-games-for-school",
-    "/best/quick-games",
-    "/best/mobile-browser-games",
-    "/best/no-download-games",
-    "/best/two-player-games",
-    "/best/io-games",
-]
-
-BEST_PAGE_DEFINITIONS = [
-    {
-        "slug": "free-online-games",
-        "title": "Best free online games",
-        "description": "Play top free online browser games on BTW game with instant HTML5 loading, verified controls, category guides, and zero downloads required.",
-        "h1": "Best free online games",
-        "intro": "This list highlights free browser games that are easy to open, quick to understand, and useful when you want a short play session.",
-        "selectors": {
-            "categories": ["Action", "Puzzle", "Racing", "Casual", "Sports"],
-        },
-        "sections": [
-            ("What makes these games good picks?", "They are chosen for fast loading, clear controls, replay value, and broad appeal across casual players."),
-            ("How to choose", "Start with action for energy, puzzle for slower thinking, racing for speed, and casual games for lighter breaks."),
-        ],
-        "faq": [
-            ("Are these online games free?", "Yes. BTW game focuses on free browser games that can be opened without a download."),
-            ("Do I need an account?", "You can browse BTW game without an account. Individual game providers may require an account to play."),
-        ],
-    },
-    {
-        "slug": "unblocked-games",
-        "title": "Best Unblocked Browser Games",
-        "description": "Play free HTML5 unblocked browser games on desktop and Chromebook at BTW game with no downloads, clear controls, and fast-loading quick breaks.",
-        "h1": "Best unblocked browser games",
-        "intro": "These HTML5 browser games open directly in modern desktop and Chromebook browsers without installing plugins or launchers from BTW game. Always follow your school, library, or workplace rules.",
-        "selectors": {
-            "categories": ["Puzzle", "Casual", "Arcade", "Runner", "Word & Trivia", "Sports"],
-        },
-        "sections": [
-            ("Built for standard web browsers", "Every pick on this page runs through standard HTML5 browser embeds rather than Flash or desktop installers, making them practical for quick breaks on laptops and Chromebooks."),
-            ("Easy to pause and resume", "Puzzle, word, arcade, and casual titles let you jump in for a few minutes and step away cleanly when break time ends."),
-        ],
-        "faq": [
-            ("Do these browser games require downloads or plugins?", "No. BTW game lists HTML5 browser games that open directly inside modern web browsers without installing software from our site."),
-            ("Can I play these games on a Chromebook?", "Most picks work on desktop and Chromebook browsers, though individual game compatibility and local network policies depend on the provider and your device settings."),
-            ("Do I need an account to browse BTW game?", "No account is needed to browse BTW game. Individual third-party game providers may offer optional or required accounts."),
-        ],
-    },
-    {
-        "slug": "browser-games-for-school",
-        "title": "Best browser games for school breaks",
-        "description": "Discover quick browser games for school breaks on BTW game, featuring puzzle, trivia, and casual picks with simple controls and short rounds.",
-        "h1": "Best browser games for school breaks",
-        "intro": "These games are selected for quick sessions, simple rules, and browser-friendly play. Always follow your school or family rules about when games are allowed.",
-        "selectors": {
-            "categories": ["Puzzle", "Casual", "Word & Trivia", "Sports", "Cooking"],
-        },
-        "sections": [
-            ("Short-session games", "Pick games with clear rounds, quick restarts, and simple goals when time is limited."),
-            ("Lower-pressure choices", "Puzzle, word, cooking, and casual games are often calmer than shooter or horror games."),
-        ],
-        "faq": [
-            ("Are these games school appropriate?", "They are lighter browser-game picks, but players should follow school rules and choose age-appropriate games."),
-            ("Can I play without downloading?", "Yes. These picks are browser games and do not require installing an app from BTW game."),
-        ],
-    },
-    {
-        "slug": "quick-games",
-        "title": "Best quick games",
-        "description": "Play fast-loading quick browser games on BTW game built for short breaks, instant restarts, clear controls, and compact rounds with no downloads.",
-        "h1": "Best quick games",
-        "intro": "Quick games are useful when you want a fast start, a compact round, and a clean stop after a short break.",
-        "selectors": {
-            "categories": ["Runner", "Parkour", "Action", "Arcade", "Puzzle"],
-        },
-        "sections": [
-            ("Fast starts", "Look for games with one-screen rules, obvious goals, and immediate feedback."),
-            ("Easy stopping points", "Runner, parkour, arcade, and puzzle games often work well because each attempt or level is compact."),
-        ],
-        "faq": [
-            ("What counts as a quick game?", "A quick game starts fast, teaches quickly, and works in short browser sessions."),
-            ("Which quick game category should I try first?", "Try Runner or Parkour for movement, Puzzle for calmer play, and Action for faster reactions."),
-        ],
-    },
-    {
-        "slug": "mobile-browser-games",
-        "title": "Best mobile browser games",
-        "description": "Explore mobile-friendly HTML5 browser games on BTW game with touch-ready controls across phones, tablets, and desktop browsers—no app needed.",
-        "h1": "Best mobile browser games",
-        "intro": "These picks favor simple interactions, clear screens, and game styles that can work well across phones, tablets, and desktop browsers.",
-        "selectors": {
-            "categories": ["Casual", "Puzzle", "Match & Merge", "Cooking", "Idle & Clicker"],
-        },
-        "sections": [
-            ("Touch-friendly play", "Casual, puzzle, match, cooking, and clicker games often use simple taps, drags, or single-action controls."),
-            ("Cross-device browsing", "Open a game page directly in the browser and check the in-game prompts for device-specific controls."),
-        ],
-        "faq": [
-            ("Do all games work on mobile?", "Not every game is ideal on every device. Check the game page and in-game prompts for controls."),
-            ("Do I need to install an app?", "No. BTW game links to browser games that open from the page."),
-        ],
-    },
-    {
-        "slug": "no-download-games",
-        "title": "Best no-download games",
-        "description": "Play free no-download browser games directly on BTW game with instant HTML5 access across action, puzzle, racing, and sports—no installer needed.",
-        "h1": "Best no-download games",
-        "intro": "No-download games are browser games you can open from the page without installing a separate app or launcher from BTW game.",
-        "selectors": {
-            "categories": ["Action", "Puzzle", "Racing", "Sports", "Simulation"],
-        },
-        "sections": [
-            ("Why no-download games are useful", "They reduce setup time and make it easier to try several games before choosing one to keep playing."),
-            ("Good first picks", "Start with familiar categories like puzzle, racing, sports, or action if you want predictable controls."),
-        ],
-        "faq": [
-            ("What is a no-download game?", "A no-download game opens in the browser without installing a separate app from BTW game."),
-            ("Are no-download games free?", "The games listed on BTW game are presented as free browser games."),
-        ],
-    },
-    {
-        "slug": "two-player-games",
-        "title": "Best Two-Player Browser Games",
-        "description": "Play free two-player and local multiplayer browser games with a friend on one keyboard or online at BTW game—instant sports, racing, and duels.",
-        "h1": "Best two-player browser games",
-        "intro": "Two-player browser games make it easy to jump into head-to-head sports, racing, and party matches with a friend right from the browser.",
-        "selectors": {
-            "categories": ["Two Player", "Multiplayer", "Sports", "Racing"],
-        },
-        "sections": [
-            ("Shared keyboard & quick matches", "Many two-player titles use WASD for player one and arrow keys for player two, so you can start a match in seconds."),
-            ("Competitive & cooperative picks", "Browse sports duels, chaotic physics battles, and quick racing heats depending on how competitive you want the session to be."),
-        ],
-        "faq": [
-            ("Can two people play on one keyboard?", "Many two-player browser games support shared-keyboard controls like WASD and Arrow keys. Check each game's controls card before starting."),
-            ("Are these two-player games free to play?", "Yes. These picks open as free browser games without downloading an installer from BTW game."),
-        ],
-    },
-    {
-        "slug": "io-games",
-        "title": "Best Free .io Browser Games",
-        "description": "Jump into fast-paced free .io browser games on BTW game featuring instant multiplayer lobbies, competitive arena action, and zero downloads.",
-        "h1": "Best free .io browser games",
-        "intro": ".io games are lightweight multiplayer arena games built for fast matchmaking, clear progression loops, and instant restarts right in your browser.",
-        "selectors": {
-            "categories": ["io Games", "Multiplayer", "Action", "Shooter"],
-        },
-        "sections": [
-            ("Instant arena loops", "Good .io games drop you straight into the arena with simple movement rules and clear visual feedback."),
-            ("Tips for new rounds", "Use your first minute to test camera speed, movement responsiveness, and safe farming routes before taking risky fights."),
-        ],
-        "faq": [
-            ("What are .io games?", ".io games are browser-based multiplayer or arena games designed for quick rounds, simple controls, and fast restarts."),
-            ("Do .io games require an account?", "You can browse BTW game without an account. Some individual multiplayer game providers offer optional or required accounts for saving progress."),
-        ],
-    },
-]
 
 CATEGORY_GUIDES.update({
     "Arcade": {
@@ -1905,6 +1750,18 @@ def render_category_guide_html(category, games, available_categories=None):
         f'<a href="{category_url(item)}">{html_escape(item)}</a>'
         for item in related
     )
+    matching_collections = collections_for_category(category, limit=6)
+    collection_block_html = ""
+    if matching_collections:
+        col_links = "\n".join(
+            f'<a href="/best/{html_escape(item["slug"])}">{html_escape(item["title"])}</a>'
+            for item in matching_collections
+        )
+        collection_block_html = f'''
+            <div class="guide-link-block">
+                <h3>Curated long-tail guides</h3>
+                <div class="guide-link-list">{col_links}</div>
+            </div>'''
     return f'''
         <section class="category-guide" aria-labelledby="categoryGuideTitle">
             <div class="category-guide-header">
@@ -1917,7 +1774,7 @@ def render_category_guide_html(category, games, available_categories=None):
             <div class="guide-link-block">
                 <h3>Popular games</h3>
                 <div class="guide-link-list">{popular_links}</div>
-            </div>
+            </div>{collection_block_html}
             <div class="guide-sections">{sections}</div>
             <div class="guide-related" aria-label="Related categories">{related_links}</div>
             <div class="guide-faq">
@@ -1926,6 +1783,87 @@ def render_category_guide_html(category, games, available_categories=None):
             </div>
         </section>
     '''
+
+def render_matrix_groups_html(exclude_slug=None):
+    blocks = []
+    for pillar_key, meta in PILLAR_META.items():
+        items = [
+            item for item in BEST_PAGE_DEFINITIONS
+            if item.get("pillar") == pillar_key and item["slug"] != exclude_slug
+        ]
+        if not items:
+            continue
+        links_html = "".join(
+            f'<a href="/best/{html_escape(item["slug"])}">{html_escape(item["title"])}</a>'
+            for item in items
+        )
+        blocks.append(f'''
+            <div class="matrix-group">
+                <h3 class="matrix-group-title">{html_escape(meta["label"])}</h3>
+                <p class="matrix-group-desc">{html_escape(meta["description"])}</p>
+                <div class="guide-related">{links_html}</div>
+            </div>''')
+    return f'<div class="matrix-groups" aria-label="Long-tail browser game collections">{"".join(blocks)}</div>'
+
+def summarize_game_controls_short(game):
+    slug = normalize_slug(game.get("slug"))
+    fact = FACT_CHECKS.get(slug, {})
+    controls = fact.get("controls") or game.get("controls")
+    if isinstance(controls, list) and controls:
+        first = controls[0]
+        if isinstance(first, dict):
+            key = clean_text(first.get("key") or first.get("keys") or "")
+            action = clean_text(first.get("action") or "")
+            if key and action:
+                return truncate(f"{key} ({action})", 48)
+            if key:
+                return truncate(key, 48)
+        elif isinstance(first, str):
+            return truncate(clean_text(first), 48)
+    elif isinstance(controls, str) and clean_text(controls):
+        return truncate(clean_text(controls), 48)
+    tags = [str(t).strip().lower() for t in (game.get("tags") or [])]
+    if "mouse" in tags or "clicker" in tags:
+        return "Mouse / Tap"
+    if "2 player" in tags:
+        return "Shared Keyboard (WASD + Arrows)"
+    return "Keyboard / Mouse (in-game)"
+
+def render_picks_comparison_table(selected_games):
+    rows = []
+    for game in selected_games[:6]:
+        slug = normalize_slug(game.get("slug"))
+        title = clean_text(game.get("title") or "Untitled Game")
+        cat = clean_text(game.get("category_name") or "Games")
+        controls_short = summarize_game_controls_short(game)
+        summary = truncate(clean_source_text(game.get("description") or "") or f"Play {title} free online in your browser.", 105)
+        rows.append(
+            f'<tr>'
+            f'<td><a href="{game_url(slug)}">{html_escape(title)}</a></td>'
+            f'<td>{html_escape(cat)}</td>'
+            f'<td>{html_escape(controls_short)}</td>'
+            f'<td>{html_escape(summary)}</td>'
+            f'</tr>'
+        )
+    if not rows:
+        return ""
+    return f'''
+                <div class="guide-link-block">
+                    <h2>Top picks at a glance</h2>
+                    <div class="picks-table-wrap">
+                        <table class="picks-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Game</th>
+                                    <th scope="col">Category</th>
+                                    <th scope="col">Controls</th>
+                                    <th scope="col">Quick overview</th>
+                                </tr>
+                            </thead>
+                            <tbody>{"".join(rows)}</tbody>
+                        </table>
+                    </div>
+                </div>'''
 
 def render_home_category_shelf(category, category_games, index):
     if not category_games:
@@ -1958,21 +1896,15 @@ def render_home_geo_section():
         ("What games are good for quick breaks?", "Puzzle, casual, racing, runner, and parkour games are good first picks because they start quickly and have short sessions."),
         ("Is BTW game suitable for kids and students?", "BTW game is designed for casual players, kids, and students, but players should follow family or school rules and choose age-appropriate games."),
     ]
-    best_links = [
-        (f"/best/{item['slug']}", item["title"])
-        for item in BEST_PAGE_DEFINITIONS
-    ]
     return f'''
                 <section class="geo-answer-section content-band" aria-labelledby="homeGeoTitle">
                     <div class="category-guide-header">
                         <div>
-                            <h2 id="homeGeoTitle">Free browser games for quick breaks</h2>
-                            <p>BTW game means By the way, play! It is built for casual players who want fast, playful, and trustworthy browser games without extra setup.</p>
+                            <h2 id="homeGeoTitle">Explore browser games by play style &amp; sub-genre</h2>
+                            <p>BTW game means By the way, play! Jump straight into focused collections for Chromebooks, one-hand mouse play, 3D drifting, stickman wars, solitaire, and more.</p>
                         </div>
                     </div>
-                    <div class="guide-related" aria-label="Best game guides">
-                        {"".join(f'<a href="{href}">{html_escape(label)}</a>' for href, label in best_links)}
-                    </div>
+                    {render_matrix_groups_html()}
                     <div class="guide-faq">
                         <h2>FAQ</h2>
                         <div class="faq-list">{render_faq_html(faq_items)}</div>
@@ -2427,22 +2359,14 @@ def generate_category_page(category, games):
 </html>'''
 
 def select_best_games(games, definition):
-    selector_categories = definition.get("selectors", {}).get("categories", [])
-    selected = [
-        game for game in games
-        if any(matches_category(game, category) for category in selector_categories)
-    ]
-    selected = sorted(selected, key=catalog_popularity, reverse=True)
-    if len(selected) < 24:
-        seen = {normalize_slug(game.get('slug')) for game in selected}
-        for game in sorted(games, key=catalog_popularity, reverse=True):
-            slug = normalize_slug(game.get('slug'))
-            if slug not in seen:
-                selected.append(game)
-                seen.add(slug)
-            if len(selected) >= 36:
-                break
-    return selected[:36]
+    return select_collection_games(
+        games,
+        definition,
+        matches_category_fn=matches_category,
+        popularity_fn=catalog_popularity,
+        normalize_slug_fn=normalize_slug,
+        limit=36,
+    )
 
 def generate_best_page(definition, games):
     selected_games = select_best_games(games, definition)
@@ -2452,11 +2376,40 @@ def generate_best_page(definition, games):
         for title, body in definition["sections"]
     )
     faq_html = render_faq_html(definition["faq"])
-    related_links = "\n".join(
-        f'<a href="/best/{html_escape(item["slug"])}">{html_escape(item["title"])}</a>'
-        for item in BEST_PAGE_DEFINITIONS
-        if item["slug"] != definition["slug"]
+    pillar_key = definition.get("pillar", "play-style")
+    pillar_eyebrow = PILLAR_META.get(pillar_key, {}).get("eyebrow", "Best games guide")
+    comparison_table_html = render_picks_comparison_table(selected_games)
+    available_categories = set(get_all_categories(games))
+    related_cat_links = "\n".join(
+        f'<a href="{category_url(cat)}">{html_escape(cat)} Games</a>'
+        for cat in definition.get("related_categories", [])
+        if cat in available_categories
     )
+    if definition["slug"] == "free-online-games":
+        related_collections_html = render_matrix_groups_html(exclude_slug="free-online-games")
+    else:
+        same_pillar = [
+            item for item in BEST_PAGE_DEFINITIONS
+            if item.get("pillar") == pillar_key and item["slug"] != definition["slug"]
+        ]
+        other_pillar = [
+            item for item in BEST_PAGE_DEFINITIONS
+            if item.get("pillar") != pillar_key and item["slug"] != definition["slug"]
+        ][:5]
+        related_links = "\n".join(
+            f'<a href="/best/{html_escape(item["slug"])}">{html_escape(item["title"])}</a>'
+            for item in (same_pillar + other_pillar)
+        )
+        related_collections_html = f'''
+                    <div class="guide-link-block">
+                        <h3>Related topic guides</h3>
+                        <div class="guide-related" aria-label="Related best game guides">{related_links}</div>
+                    </div>'''
+    related_cats_block = f'''
+                    <div class="guide-link-block">
+                        <h3>Browse parent categories</h3>
+                        <div class="guide-related" aria-label="Related categories">{related_cat_links}</div>
+                    </div>''' if related_cat_links else ""
     canonical_path = f'/best/{definition["slug"]}'
     active_nav = "unblocked" if definition["slug"] == "unblocked-games" else "best"
     extra_jsonld = collection_jsonld(
@@ -2485,7 +2438,7 @@ def generate_best_page(definition, games):
             <div>
                 <section class="list-page-header geo-page-header">
                     <div>
-                        <p class="eyebrow">Best games guide</p>
+                        <p class="eyebrow">{html_escape(pillar_eyebrow)}</p>
                         <h1 class="filters-title">{html_escape(definition["h1"])}</h1>
                         <p class="section-note">{html_escape(definition["intro"])}</p>
                     </div>
@@ -2501,8 +2454,10 @@ def generate_best_page(definition, games):
                             <p>{html_escape(definition["description"])}</p>
                         </div>
                     </div>
+                    {comparison_table_html}
                     <div class="guide-sections">{sections}</div>
-                    <div class="guide-related" aria-label="Related best game guides">{related_links}</div>
+                    {related_cats_block}
+                    {related_collections_html}
                     <div class="guide-faq"><h2>FAQ</h2><div class="faq-list">{faq_html}</div></div>
                 </section>
             </div>
@@ -2884,11 +2839,22 @@ def generate_markdown_mirrors(games, output_dir="static_html"):
             f"# {definition['h1']} | BTW game",
             "",
             f"Canonical URL: {SITE_URL}/best/{definition['slug']}",
+            f"Focus topic: {definition.get('target_keyword', definition['title'])}",
             "",
             definition["intro"],
             "",
-            f"## Top {len(picks)} Picks",
+            "## Quick Comparison (Top 6 Picks)",
+            "",
+            "| Game | Category | Controls |",
+            "| :--- | :--- | :--- |",
         ]
+        for g in picks[:6]:
+            best_lines.append(
+                f"| [{clean_text(g.get('title'))}]({game_full_url(normalize_slug(g.get('slug')))}) "
+                f"| {clean_text(g.get('category_name') or 'Games')} "
+                f"| {summarize_game_controls_short(g)} |"
+            )
+        best_lines.extend(["", f"## Top {len(picks)} Picks"])
         best_lines.extend(
             f"- [{clean_text(g.get('title'))}]({game_full_url(normalize_slug(g.get('slug')))}) ({clean_text(g.get('category_name') or 'Games')})"
             for g in picks
@@ -3223,6 +3189,13 @@ def generate_game_page(game_data, related_games):
                             <div class="play-next-list">{play_next_html}</div>
                         </aside>''' if play_next_html else ''
 
+    matching_game_collections = collections_for_game(game_data, matches_category, limit=3)
+    collections_card_html = (
+        '<div class="info-card"><h2 class="card-title">Featured in collections</h2><div class="collection-links-list">'
+        + ''.join(f'<a href="/best/{html_escape(col["slug"])}">{html_escape(col["title"])}</a>' for col in matching_game_collections)
+        + '</div></div>'
+    ) if matching_game_collections else ''
+
     html_content = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -3343,6 +3316,7 @@ def generate_game_page(game_data, related_games):
                                 {metric_rows}
                             </div>
                         </div>
+                        {collections_card_html}
                     </aside>
                 </section>
 
