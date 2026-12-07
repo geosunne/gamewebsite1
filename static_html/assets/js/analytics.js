@@ -3,6 +3,8 @@
     const PRODUCTION_HOSTS = new Set(['btwgame.com', 'www.btwgame.com']);
     const ENGAGED_DELAY_MS = 30000;
     const SEARCH_DEBOUNCE_MS = 600;
+    const HEARTBEAT_MILESTONES_SEC = [15, 45, 120, 300];
+    const HEARTBEAT_TICK_MS = 1000;
 
     function isProductionHost(hostname) {
         const host = String(hostname || '').toLowerCase().trim();
@@ -51,8 +53,15 @@
         let engagedSent = false;
         let engagedTimer = null;
         let searchTimer = null;
+        let heartbeatInterval = null;
+        let visibleElapsedSec = 0;
+        let nextMilestoneIndex = 0;
         let lastSearchSent = '';
         const seenFaqs = new Set();
+        const milestones = Array.isArray(options.heartbeatMilestonesSec)
+            ? options.heartbeatMilestonesSec
+            : HEARTBEAT_MILESTONES_SEC;
+        const tickMs = options.heartbeatTickMs !== undefined ? options.heartbeatTickMs : HEARTBEAT_TICK_MS;
 
         function getGameContext() {
             const body = doc && doc.body;
@@ -122,11 +131,47 @@
             });
         }
 
+        function stopHeartbeat() {
+            if (heartbeatInterval !== null) {
+                const timerHost = win || globalThis;
+                timerHost.clearInterval(heartbeatInterval);
+                heartbeatInterval = null;
+            }
+        }
+
+        function startVisibleHeartbeat(ctx) {
+            if (!enabled || ctx.pageType !== 'game' || !ctx.gameSlug || !milestones.length) return;
+            if (heartbeatInterval !== null) return;
+            const timerHost = win || globalThis;
+            const tickSec = Math.max(1, Math.round(tickMs / 1000));
+            heartbeatInterval = timerHost.setInterval(() => {
+                if (doc && (doc.hidden || doc.visibilityState === 'hidden')) return;
+                visibleElapsedSec += tickSec;
+                while (nextMilestoneIndex < milestones.length && visibleElapsedSec >= milestones[nextMilestoneIndex]) {
+                    const milestone = milestones[nextMilestoneIndex];
+                    nextMilestoneIndex += 1;
+                    track('game_play_heartbeat', {
+                        game_slug: ctx.gameSlug,
+                        game_name: ctx.gameTitle,
+                        game_category: ctx.gameCategory,
+                        game_source: ctx.gameSource,
+                        elapsed_seconds: milestone,
+                    });
+                }
+                if (nextMilestoneIndex >= milestones.length) {
+                    stopHeartbeat();
+                }
+            }, tickMs);
+            if (win && typeof win.addEventListener === 'function') {
+                win.addEventListener('pagehide', stopHeartbeat, { once: true });
+            }
+        }
+
         function init() {
             if (!doc || !win) return;
             const ctx = getGameContext();
 
-            // 1. Game detail view
+            // 1. Game detail view & visible-only engagement heartbeat (fixes cross-origin iframe 0s blind spot)
             if (ctx.pageType === 'game' && ctx.gameSlug) {
                 track('game_view', {
                     game_slug: ctx.gameSlug,
@@ -134,6 +179,7 @@
                     game_category: ctx.gameCategory,
                     game_source: ctx.gameSource,
                 });
+                startVisibleHeartbeat(ctx);
 
                 // Detect first focus entering the game iframe.
                 win.addEventListener('blur', () => {
@@ -273,11 +319,12 @@
             track,
             markPlayStart,
             trackSearch,
+            stopHeartbeat,
             init,
         };
     }
 
-    const api = { isProductionHost, createTracker, PRODUCTION_HOSTS };
+    const api = { isProductionHost, createTracker, PRODUCTION_HOSTS, HEARTBEAT_MILESTONES_SEC };
     if (typeof module !== 'undefined' && module.exports) {
         module.exports = api;
     }

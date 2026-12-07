@@ -49,6 +49,8 @@ const prodEvents = [];
 const listeners = {};
 let fullscreenCalled = false;
 let scheduledFn = null;
+let intervalFn = null;
+let intervalCleared = false;
 
 function makeNode(spec = {}) {
   return {
@@ -97,6 +99,8 @@ const prodWin = {
   addEventListener(type, fn) { listeners[`win:${type}`] = fn; },
   setTimeout(fn) { scheduledFn = fn; return 1; },
   clearTimeout() {},
+  setInterval(fn) { intervalFn = fn; return 2; },
+  clearInterval() { intervalCleared = true; },
 };
 
 const prodTracker = createTracker({
@@ -164,6 +168,25 @@ assert.equal(prodEvents.at(-1).params.search_term, 'puzzle');
 listeners['faq:toggle']();
 listeners['faq:toggle']();
 assert.equal(prodEvents.filter(e => e.name === 'faq_toggle').length, 1);
+
+// Visible heartbeat fires at 15s, 45s, 120s, 300s and pauses when hidden
+assert.equal(typeof intervalFn, 'function');
+prodDoc.hidden = true;
+for (let i = 0; i < 30; i++) intervalFn();
+assert.equal(prodEvents.filter(e => e.name === 'game_play_heartbeat').length, 0);
+
+prodDoc.hidden = false;
+for (let i = 0; i < 15; i++) intervalFn();
+assert.deepEqual(
+  prodEvents.filter(e => e.name === 'game_play_heartbeat').map(e => e.params.elapsed_seconds),
+  [15]
+);
+for (let i = 0; i < 285; i++) intervalFn();
+assert.deepEqual(
+  prodEvents.filter(e => e.name === 'game_play_heartbeat').map(e => e.params.elapsed_seconds),
+  [15, 45, 120, 300]
+);
+assert.equal(intervalCleared, true);
 """
         subprocess.run([node, "-e", script, str(Path("static/assets/js/analytics.js").resolve())], check=True)
 
