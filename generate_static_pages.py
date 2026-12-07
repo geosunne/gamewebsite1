@@ -273,7 +273,7 @@ BEST_PAGE_DEFINITIONS = [
     {
         "slug": "free-online-games",
         "title": "Best free online games",
-        "description": "Find free browser games on BTW game, with controls, source details, and game-specific play notes.",
+        "description": "Play top free online browser games on BTW game with instant HTML5 loading, verified controls, category guides, and zero downloads required.",
         "h1": "Best free online games",
         "intro": "This list highlights free browser games that are easy to open, quick to understand, and useful when you want a short play session.",
         "selectors": {
@@ -291,7 +291,7 @@ BEST_PAGE_DEFINITIONS = [
     {
         "slug": "unblocked-games",
         "title": "Best Unblocked Browser Games",
-        "description": "Play free HTML5 browser games on desktop and Chromebook with no downloads from BTW game, clear controls, and quick breaks.",
+        "description": "Play free HTML5 unblocked browser games on desktop and Chromebook at BTW game with no downloads, clear controls, and fast-loading quick breaks.",
         "h1": "Best unblocked browser games",
         "intro": "These HTML5 browser games open directly in modern desktop and Chromebook browsers without installing plugins or launchers from BTW game. Always follow your school, library, or workplace rules.",
         "selectors": {
@@ -310,7 +310,7 @@ BEST_PAGE_DEFINITIONS = [
     {
         "slug": "browser-games-for-school",
         "title": "Best browser games for school breaks",
-        "description": "Quick browser games for students and school breaks, with simple controls and short sessions.",
+        "description": "Discover quick browser games for school breaks on BTW game, featuring puzzle, trivia, and casual picks with simple controls and short rounds.",
         "h1": "Best browser games for school breaks",
         "intro": "These games are selected for quick sessions, simple rules, and browser-friendly play. Always follow your school or family rules about when games are allowed.",
         "selectors": {
@@ -328,7 +328,7 @@ BEST_PAGE_DEFINITIONS = [
     {
         "slug": "quick-games",
         "title": "Best quick games",
-        "description": "Quick games for short breaks, fast retries, and instant browser play on BTW game.",
+        "description": "Play fast-loading quick browser games on BTW game built for short breaks, instant restarts, clear controls, and compact rounds with no downloads.",
         "h1": "Best quick games",
         "intro": "Quick games are useful when you want a fast start, a compact round, and a clean stop after a short break.",
         "selectors": {
@@ -346,7 +346,7 @@ BEST_PAGE_DEFINITIONS = [
     {
         "slug": "mobile-browser-games",
         "title": "Best mobile browser games",
-        "description": "Mobile-friendly browser games that are easy to sample on phones, tablets, and desktop browsers.",
+        "description": "Explore mobile-friendly HTML5 browser games on BTW game with touch-ready controls across phones, tablets, and desktop browsers—no app needed.",
         "h1": "Best mobile browser games",
         "intro": "These picks favor simple interactions, clear screens, and game styles that can work well across phones, tablets, and desktop browsers.",
         "selectors": {
@@ -364,7 +364,7 @@ BEST_PAGE_DEFINITIONS = [
     {
         "slug": "no-download-games",
         "title": "Best no-download games",
-        "description": "No-download games that open directly in the browser for fast free play on BTW game.",
+        "description": "Play free no-download browser games directly on BTW game with instant HTML5 access across action, puzzle, racing, and sports—no installer needed.",
         "h1": "Best no-download games",
         "intro": "No-download games are browser games you can open from the page without installing a separate app or launcher from BTW game.",
         "selectors": {
@@ -382,7 +382,7 @@ BEST_PAGE_DEFINITIONS = [
     {
         "slug": "two-player-games",
         "title": "Best Two-Player Browser Games",
-        "description": "Play free two-player and local multiplayer browser games with a friend on one keyboard or online at BTW game.",
+        "description": "Play free two-player and local multiplayer browser games with a friend on one keyboard or online at BTW game—instant sports, racing, and duels.",
         "h1": "Best two-player browser games",
         "intro": "Two-player browser games make it easy to jump into head-to-head sports, racing, and party matches with a friend right from the browser.",
         "selectors": {
@@ -400,7 +400,7 @@ BEST_PAGE_DEFINITIONS = [
     {
         "slug": "io-games",
         "title": "Best Free .io Browser Games",
-        "description": "Jump into fast-paced free .io browser games with instant lobbies, arena action, and quick restarts on BTW game.",
+        "description": "Jump into fast-paced free .io browser games on BTW game featuring instant multiplayer lobbies, competitive arena action, and zero downloads.",
         "h1": "Best free .io browser games",
         "intro": ".io games are lightweight multiplayer arena games built for fast matchmaking, clear progression loops, and instant restarts right in your browser.",
         "selectors": {
@@ -2331,6 +2331,16 @@ def generate_category_page(category, games):
     cat_slug = category_slug(category)
     title = f"{guide['title']} | BTW game"
     description = guide["intro"]
+    if len(description) < 130:
+        for suffix in (
+            f" Play {len(category_games)} free {category.lower()} games online on BTW game with no downloads.",
+            f" Play {len(category_games)} free {category.lower()} browser games on BTW game.",
+            f" Play {len(category_games)} free browser games on BTW game.",
+            " Play free online on BTW game.",
+        ):
+            if len(description) + len(suffix) <= 160:
+                description = description + suffix
+                break
     extra_jsonld = collection_jsonld(
         title,
         description,
@@ -2556,7 +2566,7 @@ TRUST_PAGE_DEFINITIONS = [
     (
         "about",
         "About BTW game",
-        "BTW game means By the way, play! We help casual players find fast, free browser games for quick breaks.",
+        "BTW game means By the way, play! Discover how our free HTML5 browser-game catalog helps casual players find fast, no-download games for quick breaks.",
         [
             ("What BTW game is", "BTW game is a curated browser-game catalog for casual players, kids, and students who want quick sessions without extra setup."),
             ("What we value", "The site is designed to feel fast, playful, and trustworthy, without casino styling, dark patterns, or unnecessary barriers."),
@@ -2570,7 +2580,7 @@ TRUST_PAGE_DEFINITIONS = [
     (
         "contact",
         "Contact BTW game",
-        "Contact BTW game for site feedback, game listing questions, or content concerns.",
+        "Contact BTW game to report broken HTML5 games, submit catalog feedback, ask publisher or embed questions, or raise game content concerns.",
         [
             ("Site feedback", "Use this page as the contact reference for reporting broken games, incorrect thumbnails, category issues, or page quality problems."),
             ("Content concerns", "If a game listing appears inaccurate or inappropriate, include the game URL and a short description of the issue."),
@@ -2583,7 +2593,7 @@ TRUST_PAGE_DEFINITIONS = [
     (
         "privacy",
         "Privacy Policy",
-        "BTW game is a browser-game catalog. This policy summarizes the basic privacy posture of the site.",
+        "Read the BTW game Privacy Policy covering analytics, advertising, third-party HTML5 game embeds, and our account-free browser gaming catalog.",
         [
             ("Analytics and ads", "The site may use analytics and advertising scripts to understand traffic, improve pages, and support free access."),
             ("Game embeds", "Some games may load from third-party providers. Those providers can have their own privacy practices."),
@@ -2596,7 +2606,7 @@ TRUST_PAGE_DEFINITIONS = [
     (
         "terms",
         "Terms of Use",
-        "These terms describe basic use of BTW game as a free browser-game catalog.",
+        "Review the BTW game Terms of Use for browsing and playing free HTML5 online games, third-party game embeds, and catalog update policies.",
         [
             ("Use of the site", "Use BTW game for lawful, personal browsing and gameplay. Follow school, family, and local rules about when games are appropriate."),
             ("Third-party games", "Game content can be provided by third-party sources. Availability, controls, and compatibility can vary by game."),
@@ -2609,7 +2619,7 @@ TRUST_PAGE_DEFINITIONS = [
     (
         "editorial-policy",
         "Editorial Policy",
-        "BTW game organizes browser games with an emphasis on fast access, clear categories, and useful recommendations.",
+        "Learn how BTW game curates, categorizes, fact-checks controls, and verifies free browser games with transparent editorial standards and source notes.",
         [
             ("How games are organized", "Games are grouped by category, tags, title, description, controls, and observed catalog patterns."),
             ("How recommendations are made", "Catalog ordering uses available source votes, provider popularity, and legacy catalog play counts. These measures vary by provider and are not a directly comparable count of people playing on BTW game. Selection does not mean that every game has been fully play-tested."),

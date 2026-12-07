@@ -353,9 +353,8 @@ def optimize_robots_txt():
     print("🔧 Optimizing robots.txt...")
 
     robots_content = '''# Content preferences for search engines and AI systems
-Content-Signal: search=yes,ai-input=yes,ai-train=yes,use=full
-
 User-agent: *
+Content-Signal: search=yes,ai-input=yes,ai-train=yes,use=full
 Allow: /
 Allow: /games/
 Allow: /games
