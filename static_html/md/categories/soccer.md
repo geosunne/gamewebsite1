@@ -1,7 +1,7 @@
 # Free soccer games | BTW game
 
 Canonical URL: https://btwgame.com/categories/soccer
-Total games in category: 50
+Total games in category: 53
 
 Soccer games turn shots, passes, penalties, tournaments, and arcade matches into fast browser play.
 
@@ -33,9 +33,9 @@ Soccer games turn shots, passes, penalties, tournaments, and arcade matches into
 - [Stick Figure Penalty 2](https://btwgame.com/games/stick-figure-penalty-2)
 - [Soccer Random Pro](https://btwgame.com/games/soccer-random-pro)
 - [Soccer Masters](https://btwgame.com/games/soccer-masters)
+- [Stormy Kicker](https://btwgame.com/games/stormy-kicker)
 - [American Touchdown](https://btwgame.com/games/american-touchdown)
 - [World Cup Penalty](https://btwgame.com/games/world-cup-penalty)
-- [Soccer Challenge](https://btwgame.com/games/finger-soccer-world-cup-multiplayer)
 
 ## Quick football matches
 Try penalty kicks, head soccer, random soccer, and short match formats.

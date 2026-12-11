@@ -1,7 +1,7 @@
 # Free idle and clicker games | BTW game
 
 Canonical URL: https://btwgame.com/categories/idle-and-clicker
-Total games in category: 243
+Total games in category: 262
 
 Idle and clicker games turn taps, upgrades, and small choices into steady progress you can check in short sessions.
 

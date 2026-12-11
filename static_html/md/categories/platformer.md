@@ -1,7 +1,7 @@
 # Free platformer games | BTW game
 
 Canonical URL: https://btwgame.com/categories/platformer
-Total games in category: 135
+Total games in category: 150
 
 Platformer games focus on jumping, routes, hazards, timing, and moving through stages with readable controls.
 

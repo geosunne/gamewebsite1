@@ -1,7 +1,7 @@
 # Free casual games | BTW game
 
 Canonical URL: https://btwgame.com/categories/casual
-Total games in category: 617
+Total games in category: 651
 
 Casual games are simple to open, easy to understand, and good for short breaks at home, school, or between tasks.
 

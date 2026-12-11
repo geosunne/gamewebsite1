@@ -33,7 +33,9 @@ Unpredictable momentum, wobbly limbs, and slapstick collisions make ragdoll phys
 - [Plane Crash Ragdoll Simulator](https://btwgame.com/games/plane-crash-ragdoll-simulator) (Survival)
 - [Falling Art Ragdoll Simulator](https://btwgame.com/games/falling-art-ragdoll-simulator) (Simulation)
 - [Ragdoll Fight](https://btwgame.com/games/ragdoll-fight) (Two Player)
+- [Bush Ragdoll](https://btwgame.com/games/bush-ragdoll) (Match & Merge)
 - [Stickman Ragdoll](https://btwgame.com/games/stickman-ragdoll) (Puzzle)
+- [Block Tech: Epic Sandbox](https://btwgame.com/games/block-tech-epic-sandbox) (Survival)
 - [Funny Ragdoll Wrestlers](https://btwgame.com/games/funny-ragdoll-wrestlers) (Two Player)
 - [Tetris with Physics](https://btwgame.com/games/tetris-with-physics) (Match & Merge)
 - [Flip Bros](https://btwgame.com/games/flip-bros) (Two Player)
@@ -51,8 +53,6 @@ Unpredictable momentum, wobbly limbs, and slapstick collisions make ragdoll phys
 - [Fall Beans](https://btwgame.com/games/fall-beans) (Racing)
 - [Marble Run](https://btwgame.com/games/marble-run) (Simulation)
 - [Hand Over Hand](https://btwgame.com/games/hand-over-hand) (Casual)
-- [Stick Archers Battle](https://btwgame.com/games/stick-archers-battle) (Two Player)
-- [Smash Block Arena](https://btwgame.com/games/smash-block-arena) (Action)
 
 ## Open chaos sandboxes vs skill-based physics duels
 Experiment freely in Last Play: Ragdoll Sandbox and No Pain No Gain, or test precision timing in Ragdoll Archers and Ragdoll Football 2 Players.

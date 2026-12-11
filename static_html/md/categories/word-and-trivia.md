@@ -1,7 +1,7 @@
 # Free word and trivia games | BTW game
 
 Canonical URL: https://btwgame.com/categories/word-and-trivia
-Total games in category: 50
+Total games in category: 51
 
 Word and trivia games focus on letters, clues, questions, memory, and quick knowledge checks.
 

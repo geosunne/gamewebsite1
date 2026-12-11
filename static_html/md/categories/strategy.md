@@ -1,7 +1,7 @@
 # Free strategy games | BTW game
 
 Canonical URL: https://btwgame.com/categories/strategy
-Total games in category: 433
+Total games in category: 460
 
 Strategy games ask you to plan, react, defend, build, or choose the next move. They are useful when you want more thinking in a browser game.
 
@@ -32,10 +32,10 @@ Strategy games ask you to plan, react, defend, build, or choose the next move. T
 - [Last Play: Ragdoll Sandbox](https://btwgame.com/games/last-play-ragdoll-sandbox-kqb)
 - [Parking Fury 3D: Side Hustle](https://btwgame.com/games/parking-fury-3d-side-hustle)
 - [Gangster Crimes Online 6: Mafia City](https://btwgame.com/games/gangster-crimes-online-6-mafia-city)
+- [Wrong Way](https://btwgame.com/games/wrongway)
 - [Noob Miner 2: Escape From Prison](https://btwgame.com/games/noob-miner-2-escape-form-prison)
 - [Bloons Tower Defense 4](https://btwgame.com/games/bloons-tower-defense-4)
 - [No Pain No Gain - Ragdoll Sandbox](https://btwgame.com/games/no-pain-no-gain-ragdoll-sandbox)
-- [World Z Defense - Zombie Defense](https://btwgame.com/games/world-z-defense-zombie-defense)
 
 ## Planning games
 Tower defense, battle, board, and management games all reward better decisions over time.

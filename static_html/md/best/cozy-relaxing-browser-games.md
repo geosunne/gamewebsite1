@@ -46,13 +46,13 @@ No jump scares, no sweaty leaderboards, and no downloads. This relaxing browser 
 - [BTS Signature Fashion Style](https://btwgame.com/games/bts-signature-fashion-style) (Dress Up)
 - [BFFs Retro Time Travel Fashion](https://btwgame.com/games/bffs-retro-time-travel-fashion) (Dress Up)
 - [Merge Restaurant](https://btwgame.com/games/merge-restaurant) (Cooking)
+- [Snake Merge: Idle & io Zone](https://btwgame.com/games/snake-merge-idle-io-zone-game) (Idle & Clicker)
 - [Hotel Rush: Merge Story](https://btwgame.com/games/merge-hotel-dev) (Management)
 - [Monster Makeup 3D](https://btwgame.com/games/monster-makeup-3d) (Beauty)
 - [Farm Family](https://btwgame.com/games/farm-family) (Idle & Clicker)
 - [Cat Girl Fashion Challenge](https://btwgame.com/games/cat-girl-fashion-challenge) (Dress Up)
 - [Shepherd Farm](https://btwgame.com/games/shepherd-farm) (Management)
-- [Color Music Hop Ball Games](https://btwgame.com/games/color-music-hop-ball-games) (Match & Merge)
-- [DIY Makeup Salon: SPA Makeover](https://btwgame.com/games/diy-makeup-salon-spa-makeover) (Beauty)
+- [Coloring by Numbers: Pixel House](https://btwgame.com/games/coloring-by-numbers-pixel-house) (Puzzle)
 
 ## Low-pressure loops designed for unwinding
 Color-sort bottles, cozy merge farms, and creative makeover games give steady visual satisfaction without punishing timers.

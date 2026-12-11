@@ -1,7 +1,7 @@
 # Free action games | BTW game
 
 Canonical URL: https://btwgame.com/categories/action
-Total games in category: 649
+Total games in category: 707
 
 Action games on BTW game focus on quick decisions, movement, timing, and short bursts of pressure. Open a game, learn the controls, and jump into a fast browser session.
 
@@ -33,9 +33,9 @@ Action games on BTW game focus on quick decisions, movement, timing, and short b
 - [Fortzone Battle Royale](https://btwgame.com/games/fortzone-battle-royale-xkd)
 - [StarBlast](https://btwgame.com/games/starblastio)
 - [Gridpunk - 3v3 Battle Royale](https://btwgame.com/games/gridpunk-3v3-battle-royale)
+- [MiniGiants.io](https://btwgame.com/games/minigiants-io)
 - [Elemental Merge](https://btwgame.com/games/elemental-merge)
 - [Drunken Boxing](https://btwgame.com/games/drunken-boxers)
-- [Fashion Battle](https://btwgame.com/games/fashion-battle)
 
 ## Fast movement games
 Choose action games when you want dodging, jumping, chasing, combat, or quick restarts.

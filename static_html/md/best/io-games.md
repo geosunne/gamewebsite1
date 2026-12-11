@@ -25,6 +25,7 @@ Focus topic: free io multiplayer arena browser games online
 - [CubeRealm.io](https://btwgame.com/games/cuberealm-io) (Two Player)
 - [Poxel.io](https://btwgame.com/games/poxel-io) (Two Player)
 - [EvoWorld.io (FlyOrDie.io)](https://btwgame.com/games/flyordieio) (Management)
+- [MiniGiants.io](https://btwgame.com/games/minigiants-io) (io Games)
 - [Agar.io](https://btwgame.com/games/agario) (io Games)
 - [Diep.io](https://btwgame.com/games/diepio) (Survival)
 - [Stabfish 2](https://btwgame.com/games/stabfish2-io-multiplayer) (Survival)
@@ -47,12 +48,11 @@ Focus topic: free io multiplayer arena browser games online
 - [Slide io](https://btwgame.com/games/slide-io) (io Games)
 - [Mope.io](https://btwgame.com/games/mopeio) (Survival)
 - [Cute Snake io](https://btwgame.com/games/cute-snake-io) (io Games)
+- [Snowball.io](https://btwgame.com/games/snowball-io) (io Games)
 - [The Last io](https://btwgame.com/games/the-last-io) (Survival)
 - [ForceZ.io](https://btwgame.com/games/forcezio) (io Games)
 - [Bloxd io](https://btwgame.com/games/bloxd-io) (Survival)
 - [Zombs Royale (ZombsRoyale.io)](https://btwgame.com/games/zombsroyaleio) (Word & Trivia)
-- [Basketball io](https://btwgame.com/games/basketball-io) (Basketball)
-- [Guerrillas io](https://btwgame.com/games/guerrillas-io) (Shooter)
 
 ## Why .io games stay addictive
 Every match starts on equal footing: gather resources, climb the live leaderboard, outplay rivals, and respawn in seconds if you get knocked out.

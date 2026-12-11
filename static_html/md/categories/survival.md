@@ -1,7 +1,7 @@
 # Free survival games | BTW game
 
 Canonical URL: https://btwgame.com/categories/survival
-Total games in category: 263
+Total games in category: 289
 
 Survival games focus on staying alive, adapting, fighting hazards, collecting resources, or outlasting enemies.
 
@@ -26,6 +26,7 @@ Survival games focus on staying alive, adapting, fighting hazards, collecting re
 - [3D Flight Simulator](https://btwgame.com/games/3d-flight-simulator)
 - [Diep.io](https://btwgame.com/games/diepio)
 - [Space Wars Battleground](https://btwgame.com/games/space-wars-battleground)
+- [BLOCOPS](https://btwgame.com/games/blocops)
 - [911: Prey](https://btwgame.com/games/911-prey)
 - [Stabfish 2](https://btwgame.com/games/stabfish2-io-multiplayer)
 - [Horde Killer: You vs 100](https://btwgame.com/games/horde-killer-you-vs-100)
@@ -35,7 +36,6 @@ Survival games focus on staying alive, adapting, fighting hazards, collecting re
 - [Geometry Dash Subzero](https://btwgame.com/games/geometry-neon-dash-subzero)
 - [Noob Miner 2: Escape From Prison](https://btwgame.com/games/noob-miner-2-escape-form-prison)
 - [BrutalMania.io (Brutal Mania)](https://btwgame.com/games/brutalmania-io)
-- [Madness Cars Destroy](https://btwgame.com/games/madness-car-destroy)
 
 ## Stay alive
 Watch your surroundings, learn threats, and use each attempt to last longer.
