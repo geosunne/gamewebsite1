@@ -1,7 +1,7 @@
 # Free beauty games | BTW game
 
 Canonical URL: https://btwgame.com/categories/beauty
-Total games in category: 72
+Total games in category: 74
 
 Beauty games cover makeup, salons, nails, spa routines, makeovers, and creative styling.
 

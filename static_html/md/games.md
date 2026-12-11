@@ -1,7 +1,7 @@
 # All Free Online Browser Games | BTW game
 
 Canonical URL: https://btwgame.com/games
-Browse 2,383 free browser games across 33 categories.
+Browse 2,583 free browser games across 33 categories.
 
 ## Categories
 - [Action](https://btwgame.com/categories/action)

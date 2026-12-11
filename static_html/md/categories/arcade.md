@@ -1,7 +1,7 @@
 # Free arcade games | BTW game
 
 Canonical URL: https://btwgame.com/categories/arcade
-Total games in category: 327
+Total games in category: 350
 
 Arcade games are quick to understand, fast to replay, and built around simple goals that feel good in short browser sessions.
 

@@ -1,7 +1,7 @@
 # Free sniper games | BTW game
 
 Canonical URL: https://btwgame.com/categories/sniper
-Total games in category: 34
+Total games in category: 35
 
 Sniper games slow shooter play down into aim, timing, target selection, and accuracy challenges.
 
@@ -24,6 +24,7 @@ Sniper games slow shooter play down into aim, timing, target selection, and accu
 - [Rooftop Snipers](https://btwgame.com/games/rooftop-snipers)
 - [Elite Sniper](https://btwgame.com/games/elite-sniper)
 - [Arsenal Online](https://btwgame.com/games/arsenal-online)
+- [Airport Clash 3D](https://btwgame.com/games/airport-clash-3d)
 - [Secret Sniper Agent](https://btwgame.com/games/secret-sniper-agent)
 - [Ping Pong Chaos](https://btwgame.com/games/ping-pong-chaos)
 - [FPS Simulator](https://btwgame.com/games/fps-simulator)
@@ -35,7 +36,6 @@ Sniper games slow shooter play down into aim, timing, target selection, and accu
 - [Sniper Attack](https://btwgame.com/games/sniper-attack)
 - [Strike Sniper](https://btwgame.com/games/strike-sniper)
 - [Fighting Aliens](https://btwgame.com/games/fighting-aliens)
-- [Zombie Sharp Shooter](https://btwgame.com/games/zombie-sharp-shooter)
 
 ## Aim carefully
 Sniper games reward patience, clean shots, and reading the scene before acting.

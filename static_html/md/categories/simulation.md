@@ -1,7 +1,7 @@
 # Free simulation games | BTW game
 
 Canonical URL: https://btwgame.com/categories/simulation
-Total games in category: 358
+Total games in category: 383
 
 Simulation games let you try a role, vehicle, job, or small world. They are good when you want control and discovery instead of constant pressure.
 

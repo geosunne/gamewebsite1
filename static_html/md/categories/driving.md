@@ -1,7 +1,7 @@
 # Free driving games | BTW game
 
 Canonical URL: https://btwgame.com/categories/driving
-Total games in category: 266
+Total games in category: 315
 
 Driving games cover cars, trucks, buses, bikes, taxis, traffic runs, drifting, and open vehicle challenges.
 

@@ -1,7 +1,7 @@
 # Free tower defense games | BTW game
 
 Canonical URL: https://btwgame.com/categories/tower-defense
-Total games in category: 86
+Total games in category: 91
 
 Tower defense games ask you to place, upgrade, and plan defenses against waves of enemies or hazards.
 

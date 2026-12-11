@@ -1,7 +1,7 @@
 # Free two player games | BTW game
 
 Canonical URL: https://btwgame.com/categories/two-player
-Total games in category: 141
+Total games in category: 150
 
 Two player games are made for shared play, local duels, quick matches, and competitive rounds with simple controls.
 
@@ -32,10 +32,10 @@ Two player games are made for shared play, local duels, quick matches, and compe
 - [Getaway Shootout](https://btwgame.com/games/getaway-shootout)
 - [Drunken Boxing](https://btwgame.com/games/drunken-boxers)
 - [GT Cars Mega Ramps](https://btwgame.com/games/gt-cars-mega-ramps)
+- [BLOCOPS](https://btwgame.com/games/blocops)
 - [Rocket Bot Royale](https://btwgame.com/games/rocket-bot-royale)
 - [Punchers](https://btwgame.com/games/punchers)
 - [Ragdoll Soccer 2 Players](https://btwgame.com/games/ragdoll-soccer-2-players)
-- [Riders Downhill Racing](https://btwgame.com/games/riders-downhill-racing)
 
 ## Play together
 Look for duels, random sports, fighting, racing, and party games.

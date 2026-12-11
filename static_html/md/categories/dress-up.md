@@ -1,7 +1,7 @@
 # Free dress up games | BTW game
 
 Canonical URL: https://btwgame.com/categories/dress-up
-Total games in category: 83
+Total games in category: 85
 
 Dress up games focus on outfits, styling, characters, colors, and playful fashion choices.
 

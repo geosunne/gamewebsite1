@@ -38,6 +38,7 @@ Turn simple clicks into automated factories, airlines, cinemas, and unstoppable 
 - [Idle Zombie Wave: Survivors](https://btwgame.com/games/idle-zombie-wave) (Idle & Clicker)
 - [Idle Dice](https://btwgame.com/games/idle-dice) (Idle & Clicker)
 - [Poop Clicker](https://btwgame.com/games/poop-clicker) (Idle & Clicker)
+- [Room Clicker](https://btwgame.com/games/room-clicker) (Idle & Clicker)
 - [Airline Tycoon Idle](https://btwgame.com/games/airline-tycoon-idle) (Idle & Clicker)
 - [Captains Idle](https://btwgame.com/games/captains-idle) (Idle & Clicker)
 - [Simple Loot Idle](https://btwgame.com/games/simple-loot-idle) (Idle & Clicker)
@@ -51,8 +52,7 @@ Turn simple clicks into automated factories, airlines, cinemas, and unstoppable 
 - [Idle Mining Empire](https://btwgame.com/games/idle-mining-empire) (Idle & Clicker)
 - [Police Evolution Idle](https://btwgame.com/games/police-evolution-idle) (Parking)
 - [Idle Soccer Manager](https://btwgame.com/games/idle-football-manager) (Idle & Clicker)
-- [Idle Airline Tycoon](https://btwgame.com/games/idle-airline-tycoon) (Idle & Clicker)
-- [Planet Life Idle](https://btwgame.com/games/planet-life-idle) (Idle & Clicker)
+- [Snake Merge: Idle & io Zone](https://btwgame.com/games/snake-merge-idle-io-zone-game) (Idle & Clicker)
 
 ## Pure clickers vs business management tycoons
 Start with Capybara Clicker, Idle Breakout, or Spacebar Clicker for rapid multiplier dopamine—or manage fleets and venues in Idle Airline Tycoon and Idle Cinema Tycoon.
