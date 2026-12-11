@@ -6,9 +6,45 @@
     const HEARTBEAT_MILESTONES_SEC = [15, 45, 120, 300];
     const HEARTBEAT_TICK_MS = 1000;
 
+    const AUTOMATION_UA_PATTERN = /HeadlessChrome|Playwright|Puppeteer|Selenium|PhantomJS/i;
+
     function isProductionHost(hostname) {
         const host = String(hostname || '').toLowerCase().trim();
         return PRODUCTION_HOSTS.has(host);
+    }
+
+    function isAutomatedBrowser(win) {
+        const nav = (win && win.navigator) || null;
+        if (!nav) return false;
+        if (nav.webdriver === true) return true;
+        return AUTOMATION_UA_PATTERN.test(String(nav.userAgent || ''));
+    }
+
+    function isNoTrackEnabled(win) {
+        const search = String((win && win.location && win.location.search) || '');
+        const storage = win && win.localStorage;
+        if (/(?:^|[?&])notrack=0(?:&|$)/i.test(search)) {
+            try {
+                if (storage && typeof storage.removeItem === 'function') {
+                    storage.removeItem('btw_notrack');
+                }
+            } catch (e) {}
+            return false;
+        }
+        if (/(?:^|[?&])notrack=1(?:&|$)/i.test(search)) {
+            try {
+                if (storage && typeof storage.setItem === 'function') {
+                    storage.setItem('btw_notrack', '1');
+                }
+            } catch (e) {}
+            return true;
+        }
+        try {
+            if (storage && typeof storage.getItem === 'function' && storage.getItem('btw_notrack') === '1') {
+                return true;
+            }
+        } catch (e) {}
+        return false;
     }
 
     function cleanParam(value, maxLen = 100) {
@@ -42,7 +78,7 @@
         const hostname = options.hostname !== undefined
             ? options.hostname
             : (win && win.location ? win.location.hostname : '');
-        const enabled = isProductionHost(hostname);
+        const enabled = isProductionHost(hostname) && !isAutomatedBrowser(win) && !isNoTrackEnabled(win);
         const sendFn = options.send || ((eventName, params) => {
             if (win && typeof win.gtag === 'function') {
                 win.gtag('event', eventName, params);
@@ -324,7 +360,14 @@
         };
     }
 
-    const api = { isProductionHost, createTracker, PRODUCTION_HOSTS, HEARTBEAT_MILESTONES_SEC };
+    const api = {
+        isProductionHost,
+        isAutomatedBrowser,
+        isNoTrackEnabled,
+        createTracker,
+        PRODUCTION_HOSTS,
+        HEARTBEAT_MILESTONES_SEC,
+    };
     if (typeof module !== 'undefined' && module.exports) {
         module.exports = api;
     }

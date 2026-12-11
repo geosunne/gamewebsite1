@@ -73,7 +73,24 @@
 <script>
         (function() {
             var host = (window.location && window.location.hostname || '').toLowerCase();
-            if (host !== 'btwgame.com' && host !== 'www.btwgame.com') {
+            var nav = window.navigator || {};
+            var ua = String(nav.userAgent || '');
+            var search = String(window.location && window.location.search || '');
+            var optOut = false;
+            try {
+                if (/(?:^|[?&])notrack=0(?:&|$)/i.test(search)) {
+                    if (window.localStorage) window.localStorage.removeItem('btw_notrack');
+                } else if (/(?:^|[?&])notrack=1(?:&|$)/i.test(search)) {
+                    if (window.localStorage) window.localStorage.setItem('btw_notrack', '1');
+                    optOut = true;
+                } else if (window.localStorage && window.localStorage.getItem('btw_notrack') === '1') {
+                    optOut = true;
+                }
+            } catch (e) {
+                optOut = /(?:^|[?&])notrack=1(?:&|$)/i.test(search);
+            }
+            var isAutomated = nav.webdriver === true || /HeadlessChrome|Playwright|Puppeteer|Selenium|PhantomJS/i.test(ua);
+            if ((host !== 'btwgame.com' && host !== 'www.btwgame.com') || isAutomated || optOut) {
                 window['ga-disable-G-SM7PBYVK97'] = true;
                 return;
             }

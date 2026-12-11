@@ -16,7 +16,7 @@ class Phase3AnalyticsTests(unittest.TestCase):
         self.assertIsNotNone(node, "Node.js is required to test analytics.js")
         script = r"""
 const assert = require('node:assert/strict');
-const { isProductionHost, createTracker } = require(process.argv[1]);
+const { isProductionHost, isAutomatedBrowser, isNoTrackEnabled, createTracker } = require(process.argv[1]);
 
 // 1. Host guard checks
 for (const host of ['btwgame.com', 'www.btwgame.com', 'BTWGAME.COM']) {
@@ -43,6 +43,58 @@ localTracker.init();
 assert.equal(localTracker.markPlayStart('play_now_button'), false);
 assert.equal(localTracker.trackSearch('puzzle', 'catalog_filter', 10), false);
 assert.equal(localEvents.length, 0);
+
+// 2b. Automated / headless browsers and ?notrack=1 opt-out suppress all events even on btwgame.com
+assert.equal(isAutomatedBrowser({ navigator: { webdriver: true, userAgent: 'Mozilla/5.0 Chrome/131.0' } }), true);
+assert.equal(isAutomatedBrowser({ navigator: { webdriver: false, userAgent: 'Mozilla/5.0 HeadlessChrome/131.0' } }), true);
+assert.equal(isAutomatedBrowser({ navigator: { webdriver: false, userAgent: 'Mozilla/5.0 Chrome/131.0 Safari/537.36' } }), false);
+assert.equal(isNoTrackEnabled({ location: { search: '?notrack=1' } }), true);
+assert.equal(isNoTrackEnabled({ location: { search: '?foo=bar' } }), false);
+
+const botEvents = [];
+const botTracker = createTracker({
+  hostname: 'btwgame.com',
+  send: (name, params) => botEvents.push({ name, params }),
+  window: {
+    location: { hostname: 'btwgame.com', pathname: '/games/space-waves', search: '' },
+    navigator: { webdriver: true, userAgent: 'Mozilla/5.0 HeadlessChrome/131.0' },
+    addEventListener() {},
+    setTimeout,
+    clearTimeout,
+  },
+  document: {
+    body: { dataset: { pageType: 'game', gameSlug: 'space-waves', gameTitle: 'Space Waves', gameCategory: 'Arcade', gameSource: 'crazygames' } },
+    addEventListener() {},
+    getElementById() { return null; },
+    querySelectorAll() { return []; },
+  },
+});
+assert.equal(botTracker.enabled, false);
+botTracker.init();
+assert.equal(botTracker.markPlayStart('play_now_button'), false);
+assert.equal(botEvents.length, 0);
+
+const optOutEvents = [];
+const optOutTracker = createTracker({
+  hostname: 'btwgame.com',
+  send: (name, params) => optOutEvents.push({ name, params }),
+  window: {
+    location: { hostname: 'btwgame.com', pathname: '/games/space-waves', search: '?notrack=1' },
+    navigator: { webdriver: false, userAgent: 'Mozilla/5.0 Chrome/131.0' },
+    addEventListener() {},
+    setTimeout,
+    clearTimeout,
+  },
+  document: {
+    body: { dataset: { pageType: 'game', gameSlug: 'space-waves', gameTitle: 'Space Waves', gameCategory: 'Arcade', gameSource: 'crazygames' } },
+    addEventListener() {},
+    getElementById() { return null; },
+    querySelectorAll() { return []; },
+  },
+});
+assert.equal(optOutTracker.enabled, false);
+optOutTracker.init();
+assert.equal(optOutEvents.length, 0);
 
 // 3. Production fires core events with deduplication
 const prodEvents = [];
@@ -206,6 +258,8 @@ assert.equal(intervalCleared, true);
         ):
             raw = (root / rel).read_text(encoding="utf-8")
             self.assertIn("ga-disable-G-SM7PBYVK97", raw, rel)
+            self.assertIn("nav.webdriver === true", raw, rel)
+            self.assertIn("HeadlessChrome", raw, rel)
             self.assertIn('/assets/js/analytics.js', raw, rel)
             self.assertNotIn("gtag('event', 'game_view'", raw, rel)
 
