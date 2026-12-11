@@ -1,7 +1,7 @@
 # Free basketball games | BTW game
 
 Canonical URL: https://btwgame.com/categories/basketball
-Total games in category: 28
+Total games in category: 33
 
 Basketball games focus on shots, hoops, timing, dunks, arcade matches, and quick scoring challenges.
 
@@ -18,11 +18,16 @@ Basketball games focus on shots, hoops, timing, dunks, arcade matches, and quick
 - [Basketball io](https://btwgame.com/games/basketball-io)
 - [Flappy Dunk](https://btwgame.com/games/flappy-dunk)
 - [Tap Tap Shots](https://btwgame.com/games/tap-tap-shots)
+- [Basket Slam Dunk 2](https://btwgame.com/games/basket-slam-dunk-2)
 - [Basketball Slam Dunk](https://btwgame.com/games/basketball-slam-dunk)
 - [Basketball King](https://btwgame.com/games/basketball-king)
 - [Basketball Clash](https://btwgame.com/games/basketball-clash)
 - [BasketBros](https://btwgame.com/games/basketbros)
 - [Basket Random](https://btwgame.com/games/basket-random)
+- [Basket Swooshes Plus](https://btwgame.com/games/basket-swooshes-plus)
+- [Street Ball Jam](https://btwgame.com/games/street-ball-jam)
+- [Sports Minibattles](https://btwgame.com/games/sport-minibattles)
+- [Epic Basketball](https://btwgame.com/games/epic-basketball)
 - [Basket Monsterz](https://btwgame.com/games/basket-monsterz)
 - [Bouncy Dunk](https://btwgame.com/games/bouncy-dunk)
 - [Slam Master](https://btwgame.com/games/slam-master)
@@ -31,9 +36,6 @@ Basketball games focus on shots, hoops, timing, dunks, arcade matches, and quick
 - [Queen Hula Hoop](https://btwgame.com/games/queen-hulahoop)
 - [Hoop Stars](https://btwgame.com/games/hoop-stars)
 - [Basketball Daily](https://btwgame.com/games/basketball-daily)
-- [Falling Ball](https://btwgame.com/games/falling-ball)
-- [Dunk Link](https://btwgame.com/games/dunk-link)
-- [Bouncing Ball](https://btwgame.com/games/bouncing-ball)
 
 ## Hoops and timing
 Use basketball games when you want short skill attempts or compact competitive matches.

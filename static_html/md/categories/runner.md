@@ -1,7 +1,7 @@
 # Free runner games | BTW game
 
 Canonical URL: https://btwgame.com/categories/runner
-Total games in category: 181
+Total games in category: 184
 
 Runner games are built around movement, dodging, collecting, and quick reactions through a forward-moving challenge.
 

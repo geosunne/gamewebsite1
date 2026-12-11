@@ -30,6 +30,10 @@ Hold the barricade, upgrade your arsenal between waves, and outrun relentless un
 - [Zombies Shooter](https://btwgame.com/games/zombies-shooter-part-1) (Survival)
 - [Realistic Zombie Survival Warfare](https://btwgame.com/games/realistic-zombie-survival-warfare) (Survival)
 - [ZombieCraft.io](https://btwgame.com/games/zombiecraftio) (Survival)
+- [Stickman: Legacy of Zombie War](https://btwgame.com/games/stickman-legacy-of-zombie-war) (Survival)
+- [Stickman Zombie 3D](https://btwgame.com/games/stickman-zombie-3d) (Shooter)
+- [Stickman Zombie: Motorcycle](https://btwgame.com/games/stickman-zombie-motorcycle) (Survival)
+- [Zombie Outbreak Arena](https://btwgame.com/games/zombie-outbreak-arena) (Survival)
 - [Zombie Survival Ultimate](https://btwgame.com/games/zombie-survival-ultimate) (Survival)
 - [Keep Zombie Away](https://btwgame.com/games/keep-zombie-away) (Horror)
 - [Zombie Knocks Door 3D](https://btwgame.com/games/zombie-knocksdoor3d) (Horror)
@@ -49,10 +53,6 @@ Hold the barricade, upgrade your arsenal between waves, and outrun relentless un
 - [Zombie War](https://btwgame.com/games/zombie-war) (Shooter)
 - [Cup Zombies](https://btwgame.com/games/cup-zombies) (Shooter)
 - [Zombie Tower](https://btwgame.com/games/zombie-tower) (Tower Defense)
-- [TerritoryClash](https://btwgame.com/games/zombieconflict) (Strategy)
-- [Stick Epic Fighter](https://btwgame.com/games/stick-epic-fighter) (Action)
-- [Build and Crush](https://btwgame.com/games/build-and-crush) (Simulation)
-- [Stickman Epic](https://btwgame.com/games/stickman-epic) (Survival)
 
 ## FPS wave shooters vs survival crafting and driving
 Go straight into 3D gunplay with Zombies Shooter and Masked Forces Zombie Survival, build defenses in ZombieCraft.io, or plow through hordes in Zombie Drive Survivor.

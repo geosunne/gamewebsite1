@@ -32,9 +32,11 @@ Balance front and rear wheels over explosive ramps, steep dirt hills, and high-s
 - [Dirt Bike Mad Skills](https://btwgame.com/games/dirt-bike-mad-skills) (Two Player)
 - [Moto X3M Spooky Land](https://btwgame.com/games/moto-x3m-spooky-land) (Driving)
 - [Bike Stunts Race Bike Games 3D](https://btwgame.com/games/bike-stunts-race-bike-games-3d) (Racing)
+- [Moto Maniac 3](https://btwgame.com/games/moto-maniac-3) (Driving)
 - [Moto X3M Pool Party](https://btwgame.com/games/moto-x3m-pool-party) (Driving)
 - [Moto Road Rash 3D](https://btwgame.com/games/moto-road-rash-3d) (Racing)
 - [Moto X3M Winter](https://btwgame.com/games/moto-x3m-winter) (Driving)
+- [Stickman Zombie: Motorcycle](https://btwgame.com/games/stickman-zombie-motorcycle) (Survival)
 - [Moto Maniac](https://btwgame.com/games/moto-maniac) (Driving)
 - [Moto Maniac 2](https://btwgame.com/games/moto-maniac-2) (Driving)
 - [Bike Trial Xtreme Forest](https://btwgame.com/games/bike-trial-xtreme-forest) (Driving)
@@ -51,8 +53,6 @@ Balance front and rear wheels over explosive ramps, steep dirt hills, and high-s
 - [Super MX - The Champion](https://btwgame.com/games/super-mx-motocross-simulator) (Racing)
 - [Airborne Motocross](https://btwgame.com/games/airborne-motocross) (Racing)
 - [Traffic Rider](https://btwgame.com/games/traffic-rider-vvq) (Racing)
-- [Sky Riders](https://btwgame.com/games/sky-riders-buk) (Driving)
-- [MX Offroad Master](https://btwgame.com/games/mx-offroad-master) (Two Player)
 
 ## Side-scrolling physics trials vs 3D moto racers
 Side-view trials like Moto X3M 4 Winter, Moto Maniac, and Dirt Bike Mad Skills reward smooth mid-air flips for time bonuses, while Moto Road Rash 3D puts you in fast traffic weaving.

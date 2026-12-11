@@ -1,7 +1,7 @@
 # Free multiplayer games | BTW game
 
 Canonical URL: https://btwgame.com/categories/multiplayer
-Total games in category: 221
+Total games in category: 241
 
 Multiplayer games focus on shared competition, online arenas, co-op moments, and fast browser rounds.
 

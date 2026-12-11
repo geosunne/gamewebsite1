@@ -1,7 +1,7 @@
 # Free puzzle games | BTW game
 
 Canonical URL: https://btwgame.com/categories/puzzle
-Total games in category: 714
+Total games in category: 748
 
 Puzzle games give you a slower browser break: match pieces, solve patterns, plan moves, and look for the cleanest answer.
 

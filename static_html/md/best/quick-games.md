@@ -13,15 +13,19 @@ Built for coffee breaks, study pauses, and waiting rooms: these games teach thei
 | [Home Flip](https://btwgame.com/games/home-flip) | Arcade | Mouse / Tap |
 | [Dinosaur Game](https://btwgame.com/games/chrome-dino) | Runner | Keyboard / Mouse (in-game) |
 | [Color Tunnel](https://btwgame.com/games/color-tunnel) | Runner | Keyboard / Mouse (in-game) |
+| [Crazy Train Snake](https://btwgame.com/games/train-snake) | Arcade | Mouse / Tap |
 | [Qube 2048](https://btwgame.com/games/qube-2048-elf) | Match & Merge | Mouse / Tap |
-| [Cubefield](https://btwgame.com/games/cubefield) | Runner | Keyboard / Mouse (in-game) |
 
 ## Top 36 Picks
 - [Slice Master](https://btwgame.com/games/slice-master) (Casual)
 - [Home Flip](https://btwgame.com/games/home-flip) (Arcade)
 - [Dinosaur Game](https://btwgame.com/games/chrome-dino) (Runner)
 - [Color Tunnel](https://btwgame.com/games/color-tunnel) (Runner)
+- [Crazy Train Snake](https://btwgame.com/games/train-snake) (Arcade)
 - [Qube 2048](https://btwgame.com/games/qube-2048-elf) (Match & Merge)
+- [Bounce Return](https://btwgame.com/games/bounce-return-on-the-old-phone) (Platformer)
+- [Red Bounce Ball 5](https://btwgame.com/games/red-bounce-ball-5) (Platformer)
+- [FireBlob](https://btwgame.com/games/fireblob) (Management)
 - [Cubefield](https://btwgame.com/games/cubefield) (Runner)
 - [Space Waves](https://btwgame.com/games/space-waves) (Arcade)
 - [Count Masters: Stickman Games](https://btwgame.com/games/count-masters-stickman-games) (Runner)
@@ -49,10 +53,6 @@ Built for coffee breaks, study pauses, and waiting rooms: these games teach thei
 - [Soccer Dash](https://btwgame.com/games/soccer-dash) (Soccer)
 - [Farm Merge Valley](https://btwgame.com/games/farm-merge-valley) (Management)
 - [Rooftop Run](https://btwgame.com/games/rooftop-run) (Parkour)
-- [Getting Over It](https://btwgame.com/games/getting-over-it) (Platformer)
-- [Geometry Dash Subzero](https://btwgame.com/games/geometry-neon-dash-subzero) (Platformer)
-- [Jet Rush](https://btwgame.com/games/jet-rush) (Runner)
-- [Animal DNA Run](https://btwgame.com/games/animal-dna-run) (Simulation)
 
 ## Zero-tutorial startup
 The best 5-minute games use one-screen rules—jump, dodge, match, or steer—so you spend your break playing instead of reading menus.

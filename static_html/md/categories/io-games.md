@@ -1,12 +1,13 @@
 # Free io games | BTW game
 
 Canonical URL: https://btwgame.com/categories/io-games
-Total games in category: 19
+Total games in category: 21
 
 Io games are quick competitive browser games with simple rules and fast restarts. They work well for short sessions and easy sharing.
 
 ## Popular Games
 - [EvoWars.io](https://btwgame.com/games/evowarsio)
+- [MiniGiants.io](https://btwgame.com/games/minigiants-io)
 - [Agar.io](https://btwgame.com/games/agario)
 - [Stabfish.io](https://btwgame.com/games/stabfish-io)
 - [Miniblox io](https://btwgame.com/games/miniblox-io)
@@ -14,6 +15,7 @@ Io games are quick competitive browser games with simple rules and fast restarts
 - [Gulper io](https://btwgame.com/games/gulper-io)
 - [Slide io](https://btwgame.com/games/slide-io)
 - [Cute Snake io](https://btwgame.com/games/cute-snake-io)
+- [Snowball.io](https://btwgame.com/games/snowball-io)
 - [ForceZ.io](https://btwgame.com/games/forcezio)
 - [Shell Shockers.io](https://btwgame.com/games/shell-shockersio)
 - [Skibidi Toilet io](https://btwgame.com/games/skibidi-toilet-io)

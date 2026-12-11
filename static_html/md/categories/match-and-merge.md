@@ -1,7 +1,7 @@
 # Free match and merge games | BTW game
 
 Canonical URL: https://btwgame.com/categories/match-and-merge
-Total games in category: 356
+Total games in category: 372
 
 Match and merge games are about spotting patterns, combining pieces, clearing boards, and building satisfying chains.
 

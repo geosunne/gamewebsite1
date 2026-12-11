@@ -1,7 +1,7 @@
 # Free management games | BTW game
 
 Canonical URL: https://btwgame.com/categories/management
-Total games in category: 182
+Total games in category: 197
 
 Management games are about running systems, upgrading businesses, serving customers, organizing resources, and making better choices over time.
 

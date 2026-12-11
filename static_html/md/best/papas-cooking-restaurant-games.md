@@ -16,7 +16,7 @@ Take customer orders, master grill and fryer timers, and build towering toppings
 | [Papa's Bakeria](https://btwgame.com/games/papas-bakeria) | Cooking | Keyboard / Mouse (in-game) |
 | [Papa's Pastaria](https://btwgame.com/games/papas-pastaria) | Cooking | Keyboard / Mouse (in-game) |
 
-## Top 28 Picks
+## Top 30 Picks
 - [Papa's Pizzeria](https://btwgame.com/games/papas-pizzeria) (Cooking)
 - [Papa's Sushiria](https://btwgame.com/games/papas-sushiria) (Cooking)
 - [Papa's Hot Doggeria](https://btwgame.com/games/papas-hot-doggeria) (Cooking)
@@ -32,12 +32,14 @@ Take customer orders, master grill and fryer timers, and build towering toppings
 - [Papa's Burgeria](https://btwgame.com/games/papas-burgeria) (Cooking)
 - [Where's My Pizza](https://btwgame.com/games/wheres-my-pizza) (Cooking)
 - [Pizza Maker](https://btwgame.com/games/pizza-maker-woi) (Cooking)
+- [Pizza Challenge](https://btwgame.com/games/pizza-challenge) (Two Player)
 - [Papa's Donuteria](https://btwgame.com/games/papas-donuteria) (Cooking)
 - [Daily Kitchen Escape](https://btwgame.com/games/daily-kitchen-escape) (Cooking)
 - [Papa's Cupcakeria](https://btwgame.com/games/papas-cupcakeria) (Cooking)
 - [Papa's Freezeria](https://btwgame.com/games/papas-freezeria) (Cooking)
 - [Sushi Go Round](https://btwgame.com/games/sushi-go-round) (Cooking)
 - [Papa's Pancakeria](https://btwgame.com/games/papas-pancakeria) (Cooking)
+- [Multi Level Restaurant](https://btwgame.com/games/multi-level-restaurant) (Idle & Clicker)
 - [Pizza Kitchen Adventures](https://btwgame.com/games/pizza-kitchen-adventures) (Cooking)
 - [Cooking Dishes](https://btwgame.com/games/cooking-dishes) (Cooking)
 - [Rats cooking](https://btwgame.com/games/rats-cooking) (Cooking)

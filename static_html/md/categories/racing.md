@@ -1,7 +1,7 @@
 # Free racing games | BTW game
 
 Canonical URL: https://btwgame.com/categories/racing
-Total games in category: 350
+Total games in category: 394
 
 Racing games are built for speed, clean turns, stunts, traffic runs, and quick restarts. Pick a car, bike, or vehicle game and play instantly.
 

@@ -34,6 +34,7 @@ Need a game you can play smoothly with just a mouse or laptop trackpad? Every pi
 - [Escape or Die](https://btwgame.com/games/escape-or-die) (Puzzle)
 - [Mirror Room Escape](https://btwgame.com/games/mirror-room-escape) (Puzzle)
 - [Space Museum Escape](https://btwgame.com/games/space-museum-escape) (Puzzle)
+- [Computer Office Escape](https://btwgame.com/games/computer-office-escape) (Puzzle)
 - [PSG Soccer Freestyle](https://btwgame.com/games/psg-soccer-freestyle-hgj) (Soccer)
 - [Escape Room: Strange Case 2](https://btwgame.com/games/escape-room-strange-case-2) (Horror)
 - [Hidden Objects](https://btwgame.com/games/hidden-objects) (Puzzle)
@@ -43,16 +44,15 @@ Need a game you can play smoothly with just a mouse or laptop trackpad? Every pi
 - [Rag Doll](https://btwgame.com/games/rag-doll) (Arcade)
 - [Web Slinging Race](https://btwgame.com/games/web-slinging-race) (Racing)
 - [Cube Stories: Escape](https://btwgame.com/games/cube-stories-escape) (Puzzle)
+- [Big Giant Games (Prison Escape Puzzle)](https://btwgame.com/games/big-giant-games) (Puzzle)
 - [Scary Horror Escape Room](https://btwgame.com/games/scary-horror-escape-room-games) (Horror)
+- [Stormy Kicker](https://btwgame.com/games/stormy-kicker) (Soccer)
 - [Seeing Things](https://btwgame.com/games/seeing-things) (Horror)
 - [Escape or Die 2](https://btwgame.com/games/escape-or-die-2) (Puzzle)
 - [Solar System Scope](https://btwgame.com/games/solar-system-scope) (Simulation)
 - [Hedgies](https://btwgame.com/games/hedgies) (Cooking)
 - [Riddle School](https://btwgame.com/games/riddle-school) (Puzzle)
-- [Find Me: Lost Objects](https://btwgame.com/games/find-me-lost-objects) (Puzzle)
-- [blue](https://btwgame.com/games/blue) (Puzzle)
-- [Baseball Pro](https://btwgame.com/games/baseball-pro) (Sports)
-- [Kill the Ice Age Baby Adventure](https://btwgame.com/games/kill-the-ice-age-baby-adventure) (Adventure)
+- [Laqueus Escape: Chapter I](https://btwgame.com/games/laqueus-escape) (Puzzle)
 
 ## Built for trackpads and relaxed desk play
 Whether you are drinking coffee, resting one hand, or browsing on a laptop trackpad, mouse-only games keep every action on a single pointer.

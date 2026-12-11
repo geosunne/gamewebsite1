@@ -1,7 +1,7 @@
 # Free shooter games | BTW game
 
 Canonical URL: https://btwgame.com/categories/shooter
-Total games in category: 309
+Total games in category: 337
 
 Shooter games focus on aim, awareness, and fast reactions. The best first picks have clear controls and quick rounds.
 
@@ -26,16 +26,16 @@ Shooter games focus on aim, awareness, and fast reactions. The best first picks 
 - [Getaway Shootout](https://btwgame.com/games/getaway-shootout)
 - [Skibidi Toilets: Infection](https://btwgame.com/games/skibidi-toilets-infection)
 - [Jailbreak: Hide or Attack!](https://btwgame.com/games/jailbreak-hide-or-attack)
+- [BLOCOPS](https://btwgame.com/games/blocops)
 - [Penalty Shooters 3](https://btwgame.com/games/penalty-shooters-3)
 - [Horde Killer: You vs 100](https://btwgame.com/games/horde-killer-you-vs-100)
 - [Mine Shooter: Save Your World](https://btwgame.com/games/mine-shooter-save-your-world)
 - [Rocket Bot Royale](https://btwgame.com/games/rocket-bot-royale)
 - [Madness Project Nexus](https://btwgame.com/games/madness-project-nexus)
 - [Stickman Project](https://btwgame.com/games/stickman-project-bnw)
+- [Mad Town Andreas: Mafia Storie](https://btwgame.com/games/mad-town-andreas-mafia-storie)
 - [Archer Ragdoll Masters](https://btwgame.com/games/archer-ragdoll-masters)
 - [Air Wars 3](https://btwgame.com/games/air-wars-3)
-- [BattleDudes.io](https://btwgame.com/games/battledudes-io)
-- [WarCall.io](https://btwgame.com/games/warcall-io)
 
 ## Arena and battle games
 Arena shooters reward positioning, awareness, and quick decisions.

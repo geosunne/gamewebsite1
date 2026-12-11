@@ -41,6 +41,7 @@ Enjoy timeless card and tile classics right in your browser with readable layout
 - [Emerland Solitaire Card Game](https://btwgame.com/games/emerland-solitaire-card-game) (Mahjong & Card)
 - [Mahjong Connect 2 (Legacy)](https://btwgame.com/games/mahjong-connect-2-2) (Mahjong & Card)
 - [Solitaire: The Great Journey](https://btwgame.com/games/solitaire-the-great-journey) (Mahjong & Card)
+- [Emerland Solitaire Endless Journey](https://btwgame.com/games/emerland-solitaire-endless-journey) (Mahjong & Card)
 - [Solitaire Reverse](https://btwgame.com/games/solitaire-reverse) (Mahjong & Card)
 - [Mahjong Gardens](https://btwgame.com/games/mahjong-gardens) (Mahjong & Card)
 - [Golf Solitaire](https://btwgame.com/games/golf-solitaire) (Mahjong & Card)
@@ -52,7 +53,6 @@ Enjoy timeless card and tile classics right in your browser with readable layout
 - [Mahjong Mania](https://btwgame.com/games/mahjong-mania) (Mahjong & Card)
 - [Solitaire Game](https://btwgame.com/games/solitaire-game) (Mahjong & Card)
 - [Magic Solitaire](https://btwgame.com/games/magic-solitaire) (Mahjong & Card)
-- [Emerland Solitaire](https://btwgame.com/games/emerland-solitaire) (Mahjong & Card)
 
 ## Classic Klondike & FreeCell vs Mahjong tile matching
 Choose Solitaire Classic or FreeCell when you want strategic card sequencing, or open Mahjongg Solitaire and Mahjong Mania for soothing visual tile-pair clearing.

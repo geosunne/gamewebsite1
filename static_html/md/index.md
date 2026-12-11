@@ -1,7 +1,7 @@
 # BTW game — Play Free Online Browser Games
 
 Canonical URL: https://btwgame.com/
-BTW game ('By the way, play!') catalogs 2,383 free browser games across 33 categories for quick breaks.
+BTW game ('By the way, play!') catalogs 2,583 free browser games across 33 categories for quick breaks.
 
 ## Popular Picks
 - [Bloxd.io](https://btwgame.com/games/bloxdhop-io) (Two Player)
