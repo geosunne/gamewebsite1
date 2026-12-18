@@ -11,16 +11,18 @@ Built for coffee breaks, study pauses, and waiting rooms: these games teach thei
 | :--- | :--- | :--- |
 | [Slice Master](https://btwgame.com/games/slice-master) | Casual | Keyboard / Mouse (in-game) |
 | [Home Flip](https://btwgame.com/games/home-flip) | Arcade | Mouse / Tap |
+| [Geometry Dash Meltdown](https://btwgame.com/games/geometry-dash-meltdown) | Platformer | Keyboard / Mouse (in-game) |
 | [Dinosaur Game](https://btwgame.com/games/chrome-dino) | Runner | Keyboard / Mouse (in-game) |
 | [Color Tunnel](https://btwgame.com/games/color-tunnel) | Runner | Keyboard / Mouse (in-game) |
-| [Crazy Train Snake](https://btwgame.com/games/train-snake) | Arcade | Mouse / Tap |
-| [Qube 2048](https://btwgame.com/games/qube-2048-elf) | Match & Merge | Mouse / Tap |
+| [Tunnel Runner](https://btwgame.com/games/tunnel-runner) | Runner | Keyboard / Mouse (in-game) |
 
 ## Top 36 Picks
 - [Slice Master](https://btwgame.com/games/slice-master) (Casual)
 - [Home Flip](https://btwgame.com/games/home-flip) (Arcade)
+- [Geometry Dash Meltdown](https://btwgame.com/games/geometry-dash-meltdown) (Platformer)
 - [Dinosaur Game](https://btwgame.com/games/chrome-dino) (Runner)
 - [Color Tunnel](https://btwgame.com/games/color-tunnel) (Runner)
+- [Tunnel Runner](https://btwgame.com/games/tunnel-runner) (Runner)
 - [Crazy Train Snake](https://btwgame.com/games/train-snake) (Arcade)
 - [Qube 2048](https://btwgame.com/games/qube-2048-elf) (Match & Merge)
 - [Bounce Return](https://btwgame.com/games/bounce-return-on-the-old-phone) (Platformer)
@@ -51,8 +53,6 @@ Built for coffee breaks, study pauses, and waiting rooms: these games teach thei
 - [Catch Tiles: Piano Game](https://btwgame.com/games/catch-tiles-piano-game) (Match & Merge)
 - [Noob Snake 2048](https://btwgame.com/games/noob-snake-2048) (Match & Merge)
 - [Soccer Dash](https://btwgame.com/games/soccer-dash) (Soccer)
-- [Farm Merge Valley](https://btwgame.com/games/farm-merge-valley) (Management)
-- [Rooftop Run](https://btwgame.com/games/rooftop-run) (Parkour)
 
 ## Zero-tutorial startup
 The best 5-minute games use one-screen rules—jump, dodge, match, or steer—so you spend your break playing instead of reading menus.

@@ -1,7 +1,7 @@
 # Free cooking games | BTW game
 
 Canonical URL: https://btwgame.com/categories/cooking
-Total games in category: 52
+Total games in category: 53
 
 Cooking games are about timing, orders, recipes, and serving customers. They are playful routine games with clear goals and quick feedback.
 
@@ -35,7 +35,7 @@ Cooking games are about timing, orders, recipes, and serving customers. They are
 - [Papa's Cupcakeria](https://btwgame.com/games/papas-cupcakeria)
 - [Papa's Freezeria](https://btwgame.com/games/papas-freezeria)
 - [Sushi Go Round](https://btwgame.com/games/sushi-go-round)
-- [Cookin'Truck](https://btwgame.com/games/cookin-truck)
+- [Cut Annoying Orange Idle](https://btwgame.com/games/cut-annoying-orange-idle)
 
 ## Restaurant routines
 Take orders, prepare food, and keep the line moving.

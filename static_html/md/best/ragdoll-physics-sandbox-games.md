@@ -49,10 +49,10 @@ Unpredictable momentum, wobbly limbs, and slapstick collisions make ragdoll phys
 - [Volley Random](https://btwgame.com/games/volley-random) (Word & Trivia)
 - [Playground](https://btwgame.com/games/playground) (Action)
 - [Striker Dummies](https://btwgame.com/games/striker-dummies) (Two Player)
+- [Drunken Duel 2](https://btwgame.com/games/drunken-duel-2) (Two Player)
 - [Rag Doll](https://btwgame.com/games/rag-doll) (Arcade)
 - [Fall Beans](https://btwgame.com/games/fall-beans) (Racing)
-- [Marble Run](https://btwgame.com/games/marble-run) (Simulation)
-- [Hand Over Hand](https://btwgame.com/games/hand-over-hand) (Casual)
+- [Genius Car 2](https://btwgame.com/games/genius-car-2) (Driving)
 
 ## Open chaos sandboxes vs skill-based physics duels
 Experiment freely in Last Play: Ragdoll Sandbox and No Pain No Gain, or test precision timing in Ragdoll Archers and Ragdoll Football 2 Players.

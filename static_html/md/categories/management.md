@@ -1,7 +1,7 @@
 # Free management games | BTW game
 
 Canonical URL: https://btwgame.com/categories/management
-Total games in category: 197
+Total games in category: 203
 
 Management games are about running systems, upgrading businesses, serving customers, organizing resources, and making better choices over time.
 
@@ -27,6 +27,7 @@ Management games are about running systems, upgrading businesses, serving custom
 - [Battle Royale Simulator](https://btwgame.com/games/battle-royale-simulator)
 - [Train Simulator](https://btwgame.com/games/train-simulator)
 - [Empire City](https://btwgame.com/games/empire-city)
+- [The Farmer](https://btwgame.com/games/the-farmer)
 - [Vehicles Simulator](https://btwgame.com/games/vehicles-simulator)
 - [Hover Racer Pro](https://btwgame.com/games/hover-racer-pro)
 - [Hole io](https://btwgame.com/games/hole-io)
@@ -35,7 +36,6 @@ Management games are about running systems, upgrading businesses, serving custom
 - [Supermarket Simulator](https://btwgame.com/games/supermarket-simulator)
 - [Tank Driver Simulator](https://btwgame.com/games/tank-driver-simulator)
 - [Coach Bus Drive Simulator](https://btwgame.com/games/coach-bus-drive-simulator)
-- [GTA Simulator](https://btwgame.com/games/gta-simulator)
 
 ## Build and improve
 Manage shops, farms, restaurants, cities, teams, or other small systems.

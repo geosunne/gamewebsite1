@@ -1,7 +1,7 @@
 # Free strategy games | BTW game
 
 Canonical URL: https://btwgame.com/categories/strategy
-Total games in category: 460
+Total games in category: 481
 
 Strategy games ask you to plan, react, defend, build, or choose the next move. They are useful when you want more thinking in a browser game.
 

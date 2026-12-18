@@ -12,14 +12,15 @@ Challenge a friend sitting right next to you on a single laptop or Chromebook. T
 | [Puppet Fighter 2 Player](https://btwgame.com/games/puppet-fighter-2-player) | Two Player | Shared Keyboard (WASD + Arrows) |
 | [Ragdoll Soccer 2 Players](https://btwgame.com/games/ragdoll-soccer-2-players) | Two Player | Shared Keyboard (WASD + Arrows) |
 | [Volley Random](https://btwgame.com/games/volley-random) | Word & Trivia | Shared Keyboard (WASD + Arrows) |
+| [Drunken Duel 2](https://btwgame.com/games/drunken-duel-2) | Two Player | Shared Keyboard (WASD + Arrows) |
 | [2 Player Crazy Racer](https://btwgame.com/games/2-player-crazy-racer) | Two Player | Keyboard / Mouse (in-game) |
 | [Rooftop Duel](https://btwgame.com/games/rooftop-duel) | Two Player | Keyboard / Mouse (in-game) |
-| [Pet Trainer Duel](https://btwgame.com/games/pet-trainer-duel) | Two Player | Shared Keyboard (WASD + Arrows) |
 
 ## Top 36 Picks
 - [Puppet Fighter 2 Player](https://btwgame.com/games/puppet-fighter-2-player) (Two Player)
 - [Ragdoll Soccer 2 Players](https://btwgame.com/games/ragdoll-soccer-2-players) (Two Player)
 - [Volley Random](https://btwgame.com/games/volley-random) (Word & Trivia)
+- [Drunken Duel 2](https://btwgame.com/games/drunken-duel-2) (Two Player)
 - [2 Player Crazy Racer](https://btwgame.com/games/2-player-crazy-racer) (Two Player)
 - [Rooftop Duel](https://btwgame.com/games/rooftop-duel) (Two Player)
 - [Pet Trainer Duel](https://btwgame.com/games/pet-trainer-duel) (Two Player)
@@ -34,6 +35,7 @@ Challenge a friend sitting right next to you on a single laptop or Chromebook. T
 - [Car Parking City Duel](https://btwgame.com/games/car-parking-city-duel) (Parking)
 - [Basket Random](https://btwgame.com/games/basket-random) (Two Player)
 - [2 Player Tag](https://btwgame.com/games/2-player-tag) (Two Player)
+- [Pop It! Duel](https://btwgame.com/games/pop-it-duel) (Two Player)
 - [Word Duel](https://btwgame.com/games/word-duel) (Word & Trivia)
 - [Glowit - Two Players](https://btwgame.com/games/glowit-two-players) (Two Player)
 - [2 Player Games](https://btwgame.com/games/2-player-games) (Two Player)
@@ -51,8 +53,6 @@ Challenge a friend sitting right next to you on a single laptop or Chromebook. T
 - [Rolling Balls Sea Race](https://btwgame.com/games/roling-balls-sea-race) (Two Player)
 - [Getaway Shootout](https://btwgame.com/games/getaway-shootout) (Two Player)
 - [Drunken Boxing](https://btwgame.com/games/drunken-boxers) (Two Player)
-- [GT Cars Mega Ramps](https://btwgame.com/games/gt-cars-mega-ramps) (Two Player)
-- [Punchers](https://btwgame.com/games/punchers) (Two Player)
 
 ## Shared-keyboard controls (WASD + Arrow keys)
 Most local 2-player browser games assign WASD + Space/F to Player 1 and Arrow keys + Enter/Shift to Player 2—check the Controls card on each game page before kickoff.

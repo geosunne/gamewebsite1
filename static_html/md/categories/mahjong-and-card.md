@@ -1,7 +1,7 @@
 # Free mahjong and card games | BTW game
 
 Canonical URL: https://btwgame.com/categories/mahjong-and-card
-Total games in category: 104
+Total games in category: 109
 
 Mahjong, solitaire, chess, and card-style games give you slower decisions, clear boards, and familiar rules in the browser.
 

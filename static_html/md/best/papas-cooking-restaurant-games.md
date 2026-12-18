@@ -10,14 +10,15 @@ Take customer orders, master grill and fryer timers, and build towering toppings
 | Game | Category | Controls |
 | :--- | :--- | :--- |
 | [Papa's Pizzeria](https://btwgame.com/games/papas-pizzeria) | Cooking | Keyboard / Mouse (in-game) |
+| [Game Cafe Escape](https://btwgame.com/games/game-cafe-escape) | Puzzle | Keyboard / Mouse (in-game) |
 | [Papa's Sushiria](https://btwgame.com/games/papas-sushiria) | Cooking | Keyboard / Mouse (in-game) |
 | [Papa's Hot Doggeria](https://btwgame.com/games/papas-hot-doggeria) | Cooking | Keyboard / Mouse (in-game) |
 | [Papa's Cheeseria](https://btwgame.com/games/papas-cheeseria) | Cooking | Keyboard / Mouse (in-game) |
 | [Papa's Bakeria](https://btwgame.com/games/papas-bakeria) | Cooking | Keyboard / Mouse (in-game) |
-| [Papa's Pastaria](https://btwgame.com/games/papas-pastaria) | Cooking | Keyboard / Mouse (in-game) |
 
-## Top 30 Picks
+## Top 32 Picks
 - [Papa's Pizzeria](https://btwgame.com/games/papas-pizzeria) (Cooking)
+- [Game Cafe Escape](https://btwgame.com/games/game-cafe-escape) (Puzzle)
 - [Papa's Sushiria](https://btwgame.com/games/papas-sushiria) (Cooking)
 - [Papa's Hot Doggeria](https://btwgame.com/games/papas-hot-doggeria) (Cooking)
 - [Papa's Cheeseria](https://btwgame.com/games/papas-cheeseria) (Cooking)
@@ -37,6 +38,7 @@ Take customer orders, master grill and fryer timers, and build towering toppings
 - [Daily Kitchen Escape](https://btwgame.com/games/daily-kitchen-escape) (Cooking)
 - [Papa's Cupcakeria](https://btwgame.com/games/papas-cupcakeria) (Cooking)
 - [Papa's Freezeria](https://btwgame.com/games/papas-freezeria) (Cooking)
+- [Word Chef](https://btwgame.com/games/word-chef) (Word & Trivia)
 - [Sushi Go Round](https://btwgame.com/games/sushi-go-round) (Cooking)
 - [Papa's Pancakeria](https://btwgame.com/games/papas-pancakeria) (Cooking)
 - [Multi Level Restaurant](https://btwgame.com/games/multi-level-restaurant) (Idle & Clicker)

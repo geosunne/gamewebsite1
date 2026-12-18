@@ -1,7 +1,7 @@
 # Free action games | BTW game
 
 Canonical URL: https://btwgame.com/categories/action
-Total games in category: 707
+Total games in category: 762
 
 Action games on BTW game focus on quick decisions, movement, timing, and short bursts of pressure. Open a game, learn the controls, and jump into a fast browser session.
 
