@@ -1,7 +1,7 @@
 # Free two player games | BTW game
 
 Canonical URL: https://btwgame.com/categories/two-player
-Total games in category: 150
+Total games in category: 163
 
 Two player games are made for shared play, local duels, quick matches, and competitive rounds with simple controls.
 

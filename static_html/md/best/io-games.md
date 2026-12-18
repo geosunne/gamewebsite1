@@ -49,10 +49,10 @@ Focus topic: free io multiplayer arena browser games online
 - [Mope.io](https://btwgame.com/games/mopeio) (Survival)
 - [Cute Snake io](https://btwgame.com/games/cute-snake-io) (io Games)
 - [Snowball.io](https://btwgame.com/games/snowball-io) (io Games)
+- [DashCraft.io](https://btwgame.com/games/dashcraft-io) (Survival)
 - [The Last io](https://btwgame.com/games/the-last-io) (Survival)
 - [ForceZ.io](https://btwgame.com/games/forcezio) (io Games)
 - [Bloxd io](https://btwgame.com/games/bloxd-io) (Survival)
-- [Zombs Royale (ZombsRoyale.io)](https://btwgame.com/games/zombsroyaleio) (Word & Trivia)
 
 ## Why .io games stay addictive
 Every match starts on equal footing: gather resources, climb the live leaderboard, outplay rivals, and respawn in seconds if you get knocked out.

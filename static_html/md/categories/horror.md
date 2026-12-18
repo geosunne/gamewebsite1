@@ -1,7 +1,7 @@
 # Free horror games | BTW game
 
 Canonical URL: https://btwgame.com/categories/horror
-Total games in category: 118
+Total games in category: 130
 
 Horror games use suspense, monsters, escape routes, haunted spaces, and tense moments for players who want a scarier challenge.
 

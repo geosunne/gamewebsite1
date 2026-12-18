@@ -1,7 +1,7 @@
 # Free idle and clicker games | BTW game
 
 Canonical URL: https://btwgame.com/categories/idle-and-clicker
-Total games in category: 262
+Total games in category: 313
 
 Idle and clicker games turn taps, upgrades, and small choices into steady progress you can check in short sessions.
 
@@ -15,6 +15,7 @@ Idle and clicker games turn taps, upgrades, and small choices into steady progre
 - [Planet Evolution: Idle Clicker](https://btwgame.com/games/planet-evolution-idle-clicker)
 - [The Visitor](https://btwgame.com/games/the-visitor)
 - [Catch Tiles: Piano Game](https://btwgame.com/games/catch-tiles-piano-game)
+- [Candy Clicker 2](https://btwgame.com/games/candy-clicker-2)
 - [Block Wall Destroyer](https://btwgame.com/games/block-wall-destroyer)
 - [No Pain No Gain - Ragdoll Sandbox](https://btwgame.com/games/no-pain-no-gain-ragdoll-sandbox)
 - [Volley Random](https://btwgame.com/games/volley-random)
@@ -35,7 +36,6 @@ Idle and clicker games turn taps, upgrades, and small choices into steady progre
 - [Idle Inventor](https://btwgame.com/games/idle-inventor)
 - [Nova Clicker](https://btwgame.com/games/nova-clicker)
 - [Babel Tower](https://btwgame.com/games/babel-tower)
-- [Corn Tycoon](https://btwgame.com/games/corn-tycoon)
 
 ## Upgrade loops
 Click, earn, improve, unlock, and watch the game grow over time.

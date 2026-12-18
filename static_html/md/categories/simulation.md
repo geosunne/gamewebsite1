@@ -1,7 +1,7 @@
 # Free simulation games | BTW game
 
 Canonical URL: https://btwgame.com/categories/simulation
-Total games in category: 383
+Total games in category: 400
 
 Simulation games let you try a role, vehicle, job, or small world. They are good when you want control and discovery instead of constant pressure.
 
@@ -32,10 +32,10 @@ Simulation games let you try a role, vehicle, job, or small world. They are good
 - [Offroad Masters Challenge](https://btwgame.com/games/offroad-masters-challenge)
 - [Lumber Harvest: Tree Cutting Game](https://btwgame.com/games/lumber-harvest-tree-cutting-game)
 - [Idle Vlogger Simulator](https://btwgame.com/games/idle-blogger-simulator)
+- [City Classic Car Driving: 131](https://btwgame.com/games/city-classic-car-driving-131)
 - [Street Life](https://btwgame.com/games/street-life)
 - [Bartender The Right Mix](https://btwgame.com/games/bartender-the-right-mix)
 - [Grand Action Simulator: New York](https://btwgame.com/games/grand-action-simulator-new-york-car-gang)
-- [Animal DNA Run](https://btwgame.com/games/animal-dna-run)
 
 ## Role and job games
 Try a task, learn the loop, and improve over time with familiar goals.

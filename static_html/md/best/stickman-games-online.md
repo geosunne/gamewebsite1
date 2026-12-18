@@ -30,6 +30,7 @@ Minimalist stick figures make for some of the tightest combat, funniest ragdoll 
 - [Amazing Crime Strange Stickman](https://btwgame.com/games/amazing-crime-strange-stickman) (Driving)
 - [Stick Crush](https://btwgame.com/games/stick-crush) (Driving)
 - [Stickman Annihilation 2](https://btwgame.com/games/stickman-annihilation-2) (Driving)
+- [Stickman Zombie Annihilation](https://btwgame.com/games/stickman-zombie-annihilation) (Racing)
 - [Stickman Bullet Warriors](https://btwgame.com/games/stickman-bullet-warriors) (Shooter)
 - [Stick Guys Defense](https://btwgame.com/games/stick-guys-defense) (Tower Defense)
 - [Stickman GTA City](https://btwgame.com/games/stickman-gta-city) (Simulation)
@@ -52,7 +53,6 @@ Minimalist stick figures make for some of the tightest combat, funniest ragdoll 
 - [Stickman Zombie 3D](https://btwgame.com/games/stickman-zombie-3d) (Shooter)
 - [The Spear Stickman](https://btwgame.com/games/the-spear-stickman) (Two Player)
 - [Stickman Zombie: Motorcycle](https://btwgame.com/games/stickman-zombie-motorcycle) (Survival)
-- [Stickman Archer: The Wizard Hero](https://btwgame.com/games/stickman-archer-the-wizard-hero) (Shooter)
 
 ## Four classic stickman sub-styles in one place
 Command armies in Stick War and Stickman World War, duel friends in Stickman Battle 1-4 Players, sprint rooftops in Stickman Parkour, or test aim in The Spear Stickman.

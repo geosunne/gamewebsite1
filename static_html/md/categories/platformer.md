@@ -1,7 +1,7 @@
 # Free platformer games | BTW game
 
 Canonical URL: https://btwgame.com/categories/platformer
-Total games in category: 150
+Total games in category: 174
 
 Platformer games focus on jumping, routes, hazards, timing, and moving through stages with readable controls.
 
@@ -16,6 +16,7 @@ Platformer games focus on jumping, routes, hazards, timing, and moving through s
 - [Geometry Dash Subzero](https://btwgame.com/games/geometry-neon-dash-subzero)
 - [Volley Random](https://btwgame.com/games/volley-random)
 - [Jet Rush](https://btwgame.com/games/jet-rush)
+- [Shadow Ninja Revenge](https://btwgame.com/games/shadow-ninja-revenge)
 - [Cricket World Cup](https://btwgame.com/games/cricket-world-cup)
 - [Autogun Heroes](https://btwgame.com/games/autogun-heroes-izk)
 - [Sharkosaurus Rampage](https://btwgame.com/games/sharkosaurus-rampage)
@@ -27,6 +28,7 @@ Platformer games focus on jumping, routes, hazards, timing, and moving through s
 - [Geometry Dash](https://btwgame.com/games/geometry-dash)
 - [Electric Man 2](https://btwgame.com/games/electric-man-2)
 - [Basket Hoop](https://btwgame.com/games/basket-hoop)
+- [Geometry Dash Meltdown](https://btwgame.com/games/geometry-dash-meltdown)
 - [Rooftop Duel](https://btwgame.com/games/rooftop-duel)
 - [Geometry Arrow 2](https://btwgame.com/games/geometry-arrow-2)
 - [Gun Mayhem 2](https://btwgame.com/games/gun-mayhem-2)
@@ -34,8 +36,6 @@ Platformer games focus on jumping, routes, hazards, timing, and moving through s
 - [Vex 3](https://btwgame.com/games/vex-3)
 - [Flip Bottle](https://btwgame.com/games/flip-bottle)
 - [Vex 7](https://btwgame.com/games/vex-7)
-- [Vex X3M](https://btwgame.com/games/vex-x3m)
-- [Fireboy and Watergirl](https://btwgame.com/games/fireboy-and-watergirl)
 
 ## Jump and move
 Platformer games reward timing, spacing, and learning the level layout.

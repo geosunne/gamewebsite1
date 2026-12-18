@@ -1,7 +1,7 @@
 # Free arcade games | BTW game
 
 Canonical URL: https://btwgame.com/categories/arcade
-Total games in category: 350
+Total games in category: 375
 
 Arcade games are quick to understand, fast to replay, and built around simple goals that feel good in short browser sessions.
 
@@ -33,9 +33,9 @@ Arcade games are quick to understand, fast to replay, and built around simple go
 - [Bloons Tower Defense 4](https://btwgame.com/games/bloons-tower-defense-4)
 - [Idle Vlogger Simulator](https://btwgame.com/games/idle-blogger-simulator)
 - [Jet Rush](https://btwgame.com/games/jet-rush)
+- [City Classic Car Driving: 131](https://btwgame.com/games/city-classic-car-driving-131)
 - [Screw Out: Bolts and Nuts](https://btwgame.com/games/screw-out-bolts-and-nuts)
 - [Mr. Mine](https://btwgame.com/games/mister-mine)
-- [Basketball Skills](https://btwgame.com/games/basketball-skills)
 
 ## Instant-play games
 Arcade games work well when you want a clear objective, quick feedback, and a short round.

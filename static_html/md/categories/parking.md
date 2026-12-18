@@ -1,7 +1,7 @@
 # Free parking games | BTW game
 
 Canonical URL: https://btwgame.com/categories/parking
-Total games in category: 24
+Total games in category: 25
 
 Parking games are precise driving challenges where turns, timing, spacing, and careful movement matter.
 
@@ -21,6 +21,7 @@ Parking games are precise driving challenges where turns, timing, spacing, and c
 - [Car Parking City Duel](https://btwgame.com/games/car-parking-city-duel)
 - [Kamaz Truck Driver](https://btwgame.com/games/kamaz-truck-driver)
 - [Time to Park](https://btwgame.com/games/time-to-park)
+- [Drift Parking](https://btwgame.com/games/drift-parking)
 - [3D Underground Car Parking](https://btwgame.com/games/3d-underground-car-parking)
 - [Russian UAZ 4x4 Driving Simulator](https://btwgame.com/games/russian-uaz-4x4-driving-simulator)
 - [Idle Supermarket Tycoon](https://btwgame.com/games/idle-supermarket-tycoon)

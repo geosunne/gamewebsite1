@@ -33,6 +33,7 @@ Aim bank shots off the wall to drop massive bubble clusters, combine three match
 - [Bubble Woods](https://btwgame.com/games/bubble-woods) (Shooter)
 - [Diamant: Sky Stories Match 3](https://btwgame.com/games/diamant-match-3-sky-story) (Match & Merge)
 - [Heroes of Match 3](https://btwgame.com/games/heroes-of-match-3) (Cooking)
+- [Jewel Monsters](https://btwgame.com/games/jewel-monsters) (Action)
 - [Tasty Jewel Joy](https://btwgame.com/games/tasty-jewel-joy) (Match & Merge)
 - [Jewel Hunter](https://btwgame.com/games/jewel-hunter) (Match & Merge)
 - [Bubble Shooter](https://btwgame.com/games/bubble-shooter) (Shooter)
@@ -52,7 +53,6 @@ Aim bank shots off the wall to drop massive bubble clusters, combine three match
 - [Flower Match 3](https://btwgame.com/games/flower-match-3) (Management)
 - [Block Blast Puzzle](https://btwgame.com/games/block-puzzle) (Match & Merge)
 - [Y Bubble-Legend](https://btwgame.com/games/ybubble-legend) (Match & Merge)
-- [Number Bubble Shoot](https://btwgame.com/games/number-bubble-shoot) (Shooter)
 
 ## Bank-shot bubble shooters vs tile & block matchers
 Choose Bubble Shooter Pro, Bubble Woods, or Bubble Spinner for angled arcade shots—or play Tile Match, Block Blast, and Wood Block Jam for strategic board clearing.
