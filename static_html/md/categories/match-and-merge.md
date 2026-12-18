@@ -1,7 +1,7 @@
 # Free match and merge games | BTW game
 
 Canonical URL: https://btwgame.com/categories/match-and-merge
-Total games in category: 372
+Total games in category: 389
 
 Match and merge games are about spotting patterns, combining pieces, clearing boards, and building satisfying chains.
 
@@ -19,6 +19,7 @@ Match and merge games are about spotting patterns, combining pieces, clearing bo
 - [Fashion Battle](https://btwgame.com/games/fashion-battle)
 - [Catch Tiles: Piano Game](https://btwgame.com/games/catch-tiles-piano-game)
 - [Noob Snake 2048](https://btwgame.com/games/noob-snake-2048)
+- [Candy Clicker 2](https://btwgame.com/games/candy-clicker-2)
 - [Cut the Rope](https://btwgame.com/games/cut-the-rope-ebx)
 - [Open House](https://btwgame.com/games/open-house)
 - [Farm Merge Valley](https://btwgame.com/games/farm-merge-valley)
@@ -35,7 +36,6 @@ Match and merge games are about spotting patterns, combining pieces, clearing bo
 - [Connect 4 Online Multiplayer](https://btwgame.com/games/4-in-a-row-connected-multiplayer-online)
 - [CubeCraft: Merge & Battle](https://btwgame.com/games/cubecraft-merge-battle-uxw)
 - [Cricket Superstar League](https://btwgame.com/games/cricket-superstar-league)
-- [Block Blast](https://btwgame.com/games/block-blast)
 
 ## Match, sort, and connect
 Look for tiles, bubbles, fruit, jewels, or blocks that can be matched, merged, sorted, or linked.

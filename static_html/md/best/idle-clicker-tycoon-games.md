@@ -24,6 +24,7 @@ Turn simple clicks into automated factories, airlines, cinemas, and unstoppable 
 - [Leek Factory Tycoon](https://btwgame.com/games/leek-factory-tycoon) (Idle & Clicker)
 - [Race Clicker: Tap Tap Game](https://btwgame.com/games/race-clicker-tap-tap-game) (Idle & Clicker)
 - [Planet Evolution: Idle Clicker](https://btwgame.com/games/planet-evolution-idle-clicker) (Idle & Clicker)
+- [Candy Clicker 2](https://btwgame.com/games/candy-clicker-2) (Idle & Clicker)
 - [Idle Vlogger Simulator](https://btwgame.com/games/idle-blogger-simulator) (Idle & Clicker)
 - [Planet Clicker](https://btwgame.com/games/planet-clicker) (Idle & Clicker)
 - [Race Clicker: Drift Max](https://btwgame.com/games/race-clicker-drift-max) (Idle & Clicker)
@@ -51,8 +52,7 @@ Turn simple clicks into automated factories, airlines, cinemas, and unstoppable 
 - [Capybara Clicker Pro](https://btwgame.com/games/capybara-clicker-pro) (Idle & Clicker)
 - [Idle Mining Empire](https://btwgame.com/games/idle-mining-empire) (Idle & Clicker)
 - [Police Evolution Idle](https://btwgame.com/games/police-evolution-idle) (Parking)
-- [Idle Soccer Manager](https://btwgame.com/games/idle-football-manager) (Idle & Clicker)
-- [Snake Merge: Idle & io Zone](https://btwgame.com/games/snake-merge-idle-io-zone-game) (Idle & Clicker)
+- [DualForce Idle](https://btwgame.com/games/dualforce-idle) (Tower Defense)
 
 ## Pure clickers vs business management tycoons
 Start with Capybara Clicker, Idle Breakout, or Spacebar Clicker for rapid multiplier dopamine—or manage fleets and venues in Idle Airline Tycoon and Idle Cinema Tycoon.

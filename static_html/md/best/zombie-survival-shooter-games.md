@@ -11,14 +11,15 @@ Hold the barricade, upgrade your arsenal between waves, and outrun relentless un
 | :--- | :--- | :--- |
 | [Sandbox City](https://btwgame.com/games/sandbox-city-cars-zombies-ragdolls) | Horror | Keyboard / Mouse (in-game) |
 | [World Z Defense - Zombie Defense](https://btwgame.com/games/world-z-defense-zombie-defense) | Tower Defense | Keyboard / Mouse (in-game) |
+| [Stickman Zombie Annihilation](https://btwgame.com/games/stickman-zombie-annihilation) | Racing | Keyboard / Mouse (in-game) |
 | [Idle Zombie Wave: Survivors](https://btwgame.com/games/idle-zombie-wave) | Idle & Clicker | Mouse / Tap |
 | [Zombie Drive Survivor](https://btwgame.com/games/zombie-drive-survivor) | Survival | Keyboard / Mouse (in-game) |
 | [Zombies Shooter: Part 2](https://btwgame.com/games/zombies-shooter-part-2) | Survival | Keyboard / Mouse (in-game) |
-| [Zombie Apocalypse Shooter](https://btwgame.com/games/zombie-apocalypse-shooter) | Survival | Keyboard / Mouse (in-game) |
 
 ## Top 36 Picks
 - [Sandbox City](https://btwgame.com/games/sandbox-city-cars-zombies-ragdolls) (Horror)
 - [World Z Defense - Zombie Defense](https://btwgame.com/games/world-z-defense-zombie-defense) (Tower Defense)
+- [Stickman Zombie Annihilation](https://btwgame.com/games/stickman-zombie-annihilation) (Racing)
 - [Idle Zombie Wave: Survivors](https://btwgame.com/games/idle-zombie-wave) (Idle & Clicker)
 - [Zombie Drive Survivor](https://btwgame.com/games/zombie-drive-survivor) (Survival)
 - [Zombies Shooter: Part 2](https://btwgame.com/games/zombies-shooter-part-2) (Survival)
@@ -30,9 +31,11 @@ Hold the barricade, upgrade your arsenal between waves, and outrun relentless un
 - [Zombies Shooter](https://btwgame.com/games/zombies-shooter-part-1) (Survival)
 - [Realistic Zombie Survival Warfare](https://btwgame.com/games/realistic-zombie-survival-warfare) (Survival)
 - [ZombieCraft.io](https://btwgame.com/games/zombiecraftio) (Survival)
+- [Zombie Arena](https://btwgame.com/games/zombie-arena) (Survival)
 - [Stickman: Legacy of Zombie War](https://btwgame.com/games/stickman-legacy-of-zombie-war) (Survival)
 - [Stickman Zombie 3D](https://btwgame.com/games/stickman-zombie-3d) (Shooter)
 - [Stickman Zombie: Motorcycle](https://btwgame.com/games/stickman-zombie-motorcycle) (Survival)
+- [Zombie Clash 3D: Halloween](https://btwgame.com/games/zombie-clash-3d-halloween) (Shooter)
 - [Zombie Outbreak Arena](https://btwgame.com/games/zombie-outbreak-arena) (Survival)
 - [Zombie Survival Ultimate](https://btwgame.com/games/zombie-survival-ultimate) (Survival)
 - [Keep Zombie Away](https://btwgame.com/games/keep-zombie-away) (Horror)
@@ -50,9 +53,6 @@ Hold the barricade, upgrade your arsenal between waves, and outrun relentless un
 - [Plants Vs Zombies](https://btwgame.com/games/plants-vs-zombies) (Action)
 - [Zombies Are Coming](https://btwgame.com/games/zombies-are-coming-tg) (Action)
 - [Zombies are coming](https://btwgame.com/games/zombies-are-coming) (Survival)
-- [Zombie War](https://btwgame.com/games/zombie-war) (Shooter)
-- [Cup Zombies](https://btwgame.com/games/cup-zombies) (Shooter)
-- [Zombie Tower](https://btwgame.com/games/zombie-tower) (Tower Defense)
 
 ## FPS wave shooters vs survival crafting and driving
 Go straight into 3D gunplay with Zombies Shooter and Masked Forces Zombie Survival, build defenses in ZombieCraft.io, or plow through hordes in Zombie Drive Survivor.

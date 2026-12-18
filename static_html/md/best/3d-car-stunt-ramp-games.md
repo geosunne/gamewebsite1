@@ -44,6 +44,7 @@ Hit boost pads, clear impossible sky loops, and test realistic crash physics in 
 - [Plane Crash Ragdoll Simulator](https://btwgame.com/games/plane-crash-ragdoll-simulator) (Survival)
 - [Crazy Stunt Cars 2](https://btwgame.com/games/crazy-stunt-cars-2) (Driving)
 - [Burnin' Rubber Crash n' Burn](https://btwgame.com/games/burnin-rubber-crash-n-burn) (Racing)
+- [Mad Cars: Racing & Crash](https://btwgame.com/games/mad-cars-racing-and-crash) (Two Player)
 - [Stunt Rider](https://btwgame.com/games/stunt-rider) (Driving)
 - [Horse Racing Derby Quest](https://btwgame.com/games/horse-racing-derby-quest) (Racing)
 - [Grand Stunt Auto 2](https://btwgame.com/games/grand-stunt-auto-2) (Racing)
@@ -51,8 +52,7 @@ Hit boost pads, clear impossible sky loops, and test realistic crash physics in 
 - [RCC Stunt Cars](https://btwgame.com/games/rcc-stunt-cars) (Racing)
 - [Crazy Stunt Cars](https://btwgame.com/games/crazy-stunt-cars) (Driving)
 - [Grand Stunt Auto](https://btwgame.com/games/grand-stunt-auto) (Racing)
-- [Stunt Skateboard](https://btwgame.com/games/stunt-skateboard) (Parkour)
-- [Crash Frenzy](https://btwgame.com/games/crash-frenzy) (Survival)
+- [Xtreme Demolition Arena Derby](https://btwgame.com/games/xtreme-demolition-arena-derby) (Driving)
 
 ## Open stunt sandboxes vs sky mega-ramp tracks
 Titles like Crazy Stunt Cars, RCC Stunt Cars, and Derby Crash 4 let you roam free-play arenas with loops and ramps, while Mega Lamba Ramp focuses on precision high-speed jumps.

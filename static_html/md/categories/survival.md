@@ -1,7 +1,7 @@
 # Free survival games | BTW game
 
 Canonical URL: https://btwgame.com/categories/survival
-Total games in category: 289
+Total games in category: 310
 
 Survival games focus on staying alive, adapting, fighting hazards, collecting resources, or outlasting enemies.
 

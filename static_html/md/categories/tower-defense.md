@@ -1,7 +1,7 @@
 # Free tower defense games | BTW game
 
 Canonical URL: https://btwgame.com/categories/tower-defense
-Total games in category: 91
+Total games in category: 97
 
 Tower defense games ask you to place, upgrade, and plan defenses against waves of enemies or hazards.
 
@@ -20,6 +20,7 @@ Tower defense games ask you to place, upgrade, and plan defenses against waves o
 - [Kingdom Rush](https://btwgame.com/games/kingdom-rush)
 - [Endless Siege](https://btwgame.com/games/endless-siege)
 - [Bloons Tower Defense](https://btwgame.com/games/bloons-tower-defense)
+- [DualForce Idle](https://btwgame.com/games/dualforce-idle)
 - [Wild Archer: Castle Defense](https://btwgame.com/games/wild-archer-castle-defense)
 - [Cursed Treasure 2](https://btwgame.com/games/cursed-treasure-2)
 - [Bloons Tower Defense 4 Expansion](https://btwgame.com/games/bloons-tower-defense-4-expansion)
@@ -31,11 +32,10 @@ Tower defense games ask you to place, upgrade, and plan defenses against waves o
 - [Bloons Tower Defense 2](https://btwgame.com/games/bloons-tower-defense-2)
 - [Archer Master 3D: Castle Defense](https://btwgame.com/games/archer-master-3d-castle-defense)
 - [Vector TD](https://btwgame.com/games/vector-td)
+- [Army Warfare](https://btwgame.com/games/army-warfare)
 - [Bloons Tower Defense 3](https://btwgame.com/games/bloons-tower-defense-3)
 - [Zombo Buster Rising Remastered](https://btwgame.com/games/zombo-buster-rising)
 - [Clone2048](https://btwgame.com/games/clone2048)
-- [Cursed Treasure](https://btwgame.com/games/cursed-treasure)
-- [Bloons](https://btwgame.com/games/bloons)
 
 ## Plan your defense
 Choose where to build, when to upgrade, and how to stop each wave.

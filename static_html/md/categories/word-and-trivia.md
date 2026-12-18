@@ -1,7 +1,7 @@
 # Free word and trivia games | BTW game
 
 Canonical URL: https://btwgame.com/categories/word-and-trivia
-Total games in category: 51
+Total games in category: 54
 
 Word and trivia games focus on letters, clues, questions, memory, and quick knowledge checks.
 
@@ -33,9 +33,9 @@ Word and trivia games focus on letters, clues, questions, memory, and quick know
 - [The Dumb Test](https://btwgame.com/games/the-dumb-test)
 - [Google Feud](https://btwgame.com/games/google-feud)
 - [Find Them All!](https://btwgame.com/games/find-them-all)
+- [Don't Get the Job](https://btwgame.com/games/dont-get-the-job)
 - [The World's Easyest Game](https://btwgame.com/games/the-world-s-easyest-game)
 - [Pinturillo 2](https://btwgame.com/games/pinturillo)
-- [Kitty Scramble: Word Stacks](https://btwgame.com/games/kitty-scramble)
 
 ## Think with words
 Look for spelling, word building, quiz, and guessing games when you want a lighter mental challenge.

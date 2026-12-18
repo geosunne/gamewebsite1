@@ -1,7 +1,7 @@
 # Free parkour games | BTW game
 
 Canonical URL: https://btwgame.com/categories/parkour
-Total games in category: 77
+Total games in category: 82
 
 Parkour games focus on jumps, timing, routes, obstacles, and retries. They are ideal when you want movement skill without a long tutorial.
 
@@ -23,19 +23,19 @@ Parkour games focus on jumps, timing, routes, obstacles, and retries. They are i
 - [Blocky Parkour Ninja](https://btwgame.com/games/blocky-parkour-ninja)
 - [Backflip Dive 3D](https://btwgame.com/games/backflip-dive-3d)
 - [Obby Tower Parkour Climb](https://btwgame.com/games/obby-tower-parkour-climb)
+- [Parkour Master](https://btwgame.com/games/parkour-master)
+- [Jump to Sky: 3D Parkour](https://btwgame.com/games/jump-to-sky-3d-parcour)
+- [Parkour GO](https://btwgame.com/games/parkour-go-gly)
 - [Only Up Parkour](https://btwgame.com/games/only-up-parkour)
 - [Cat Warrior Parkour](https://btwgame.com/games/cat-warrior-parkour)
 - [Hot Lava Floor](https://btwgame.com/games/hot-lava-floor)
 - [Ninja Obby Parkour](https://btwgame.com/games/ninja-obby-parkour)
 - [Parkour Block 3D](https://btwgame.com/games/parkour-block-3d)
 - [Vex X3M 2](https://btwgame.com/games/vex-x3m-2)
+- [Pixel Mine Challenge](https://btwgame.com/games/pixel-mine-challenge)
 - [Only Up or Lava](https://btwgame.com/games/only-up-or-lava)
+- [Crazy Parkour](https://btwgame.com/games/crazy-parkour)
 - [Italian Brainrot Bike Rush](https://btwgame.com/games/italian-brainrot-bike-rush)
-- [Dead Rush](https://btwgame.com/games/dead-rush)
-- [Shape Havoc](https://btwgame.com/games/shape-havoc)
-- [Street Run Chaser](https://btwgame.com/games/street-run-chaser)
-- [Stunt Skateboard](https://btwgame.com/games/stunt-skateboard)
-- [Ski Master - Racing Game](https://btwgame.com/games/ski-master)
 
 ## Obby and obstacle games
 Fail, restart, and improve the route through visible platforms and hazards.
