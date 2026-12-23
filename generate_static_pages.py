@@ -42,6 +42,12 @@ with Path(__file__).with_name("game_content_overrides.json").open(encoding="utf-
     GAME_GUIDES = json.load(guide_file)
 FACT_CHECKS_PATH = Path(__file__).with_name("catalog_fact_checks.json")
 FACT_CHECKS = json.loads(FACT_CHECKS_PATH.read_text()).get("games", {}) if FACT_CHECKS_PATH.exists() else {}
+SITEMAP_EXCLUDED_PATH = Path(__file__).with_name("sitemap_excluded_games.json")
+SITEMAP_EXCLUDED_SLUGS = {
+    entry.get("slug")
+    for entry in (json.loads(SITEMAP_EXCLUDED_PATH.read_text(encoding="utf-8")).get("excluded_games", []) if SITEMAP_EXCLUDED_PATH.exists() else [])
+    if entry.get("slug")
+}
 
 BASE_URL = "http://localhost:8000"
 SITE_URL = "https://btwgame.com"
@@ -796,6 +802,7 @@ def describe_embed_source(iframe_url):
 
 BOILERPLATE_DESC_PATTERNS = (
     re.compile(r'play\s+.+?\s+free\s+online\s+at\s+minigame\b.*', re.I),
+    re.compile(r'\b(?:play\s+(?:it\s+)?(?:for\s+)?)?(?:free\s+)?(?:at|on)\s+minigame(?:\.com)?[!.]?', re.I),
     re.compile(r'\bno\s+download\s+or\s+(?:login|account)s?\s+required\.?', re.I),
     re.compile(r'\bwithout\s+downloads?\s+or\s+accounts?\.?', re.I),
     re.compile(r'\bno\s+accounts?\s+(?:needed|required)\.? ', re.I),
@@ -1543,6 +1550,12 @@ def render_footer():
                 <li><a href="/best/no-download-games">No-download</a></li>
                 <li><a href="/best/two-player-games">Two player</a></li>
                 <li><a href="/best/io-games">.io games</a></li>
+                <li><a href="/best/prison-and-room-escape-games">Prison escape</a></li>
+                <li><a href="/best/drift-car-games-online">Drift cars</a></li>
+                <li><a href="/best/truck-driving-simulator-games">Truck simulators</a></li>
+                <li><a href="/best/papas-cooking-restaurant-games">Papa's cooking</a></li>
+                <li><a href="/best/free-solitaire-and-mahjong-games">Solitaire &amp; Mahjong</a></li>
+                <li><a href="/best/idle-clicker-tycoon-games">Idle clickers</a></li>
                 <li><a href="/about">About</a></li>
                 <li><a href="/editorial-policy">Editorial policy</a></li>
                 <li><a href="/contact">Contact</a></li>
@@ -3213,12 +3226,13 @@ def generate_game_page(game_data, related_games):
         + '</div></div>'
     ) if matching_game_collections else ''
 
+    robots_meta_html = '\n    <meta name="robots" content="noindex, follow">' if slug in SITEMAP_EXCLUDED_SLUGS else ''
     html_content = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    {render_site_icons()}
+    {render_site_icons()}{robots_meta_html}
     <meta name="description" content="{description_attr}">
     <meta name="keywords" content="free online game, browser game, BTW game, {category_html}, {', '.join(html_escape(str(tag)) for tag in tags)}">
     <meta name="author" content="BTW game">

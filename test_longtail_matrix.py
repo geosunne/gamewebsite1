@@ -106,6 +106,35 @@ class LongTailMatrixTests(unittest.TestCase):
         self.assertLessEqual(len(routes.get("include", [])), 90)
         self.assertIn("/best/*", routes.get("include", []))
 
+    def test_promoted_footer_links_competitor_cleanup_and_thin_noindex(self):
+        home_soup = BeautifulSoup((self.root / "index.html").read_text(encoding="utf-8"), "html.parser")
+        footer_hrefs = {a["href"] for a in home_soup.select("footer .footer-links a")}
+        for slug in (
+            "prison-and-room-escape-games",
+            "drift-car-games-online",
+            "truck-driving-simulator-games",
+            "papas-cooking-restaurant-games",
+            "free-solitaire-and-mahjong-games",
+            "idle-clicker-tycoon-games",
+        ):
+            self.assertIn(f"/best/{slug}", footer_hrefs)
+
+        for leak_slug in ("pop-stone3", "pregnant-twins-newborn-care", "refrigerator-organizer", "remove-arrow"):
+            p = self.root / "games" / f"{leak_slug}.html"
+            if p.is_file():
+                raw = p.read_text(encoding="utf-8").lower()
+                self.assertNotIn("on minigame", raw, leak_slug)
+                self.assertNotIn("at minigame", raw, leak_slug)
+
+        exclusions = json.loads(Path("sitemap_excluded_games.json").read_text(encoding="utf-8"))["excluded_games"]
+        self.assertGreaterEqual(len(exclusions), 300)
+        sample_excluded = next((e["slug"] for e in exclusions if (self.root / "games" / f"{e['slug']}.html").is_file()), None)
+        self.assertIsNotNone(sample_excluded)
+        excl_soup = BeautifulSoup((self.root / "games" / f"{sample_excluded}.html").read_text(encoding="utf-8"), "html.parser")
+        robots = excl_soup.find("meta", attrs={"name": "robots"})
+        self.assertIsNotNone(robots, sample_excluded)
+        self.assertEqual(robots["content"], "noindex, follow")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06",
+  "checked_at": "2026-12-23",
   "excluded_games": [
     {
       "slug": "draw-master",
@@ -208,6 +208,1386 @@
     {
       "slug": "dreader-horror-maze",
       "reason": "Source listing is awaiting confirmation; excluded from sitemap until verified."
+    },
+    {
+      "slug": "10-bullets-html-5",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "10x10-classic",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "2048-balls",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "a-grim-chase",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "aegis-saga",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "alpha-guns",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "ancient-wars",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "animals-escape",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "arena",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "ball-hits-cup",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "battle-simulator-counter-stickman",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "bengbeng-cute-group",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "big-giant-games",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "bikerush",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "bird-chase",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "blocks",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "blocky-highway-racer",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "bot-machines",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "brain-flex",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "bubble-spinner-s",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "bubble-spinner-z",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "bump-io",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "burnin-rubber-5-xs",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "c-virus-game-outbreak",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "car-crash-star",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "cat-room-blast",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "charge-through-battle",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "clash-of-armor",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "clash-of-orcs",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "clash-of-tanks",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "classic-bowling",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "clone2048",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "coin-gangster",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "color-border-z",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "cool-nail",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "crazy-ball-s",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "crazy-flasher-3",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "crazy-kick",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "crazy-office-slap-and-smash",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "cricket-superstar-league",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "crossword-connect",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "crush-the-car",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "crylic-nail-tips",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "cube-mania",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "cube-master",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "cue-ball-challenge",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "cup-zombies",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "cursed-treasure",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "cursed-treasure-level-pack",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "cut-fruit-ninja",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "cut-slice-perfect",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "daily-match",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "dash-valley",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "die-in-style",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "dodo-mart",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "doomsday-survival-99-days",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "drag-the-block",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "dragon-tamer-tribe",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "dragon-taming-tribe",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "draw-2-save-z",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "draw-bridge",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "draw-color",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "dream-garden",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "drift-runner-3d",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "dtjj-mobile",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "duckpark-io",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "elite-sniper",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "emerald-and-amber",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "emilys-hotel-solitaire",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "emoji-guess-master",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "endless-battle",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "endless-battle-k",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "escape-dinosaur-lsland",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "escape-or-die",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "escape-or-die-2",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "escape-puzzle",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "espn-arcade-baseball",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "fabby-golf",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "falling-ball",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "fantastic-tower-defense",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "find-cat",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "find-fault-together",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "fishing",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "flower-explosion",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "flower-explosion-z",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "follow-my-command",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "frogger",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "fruit-agent",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "fruit-shooter",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "fruit-snake",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "gear-wars",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "genius-mechanic",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "get-to-zero-card-game",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "ghost-sniper",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "gin-rummy-online",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "graffiti-squares",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "greedy-apple-snake",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "greedy-snake-3d",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "guess-who-multiplayer",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "guinea-pig-startup",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "gulag",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "gun-run",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "gym-fantasy",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "halloween-knife-hit",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "halloween-ldle-world",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hammer-2",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "hammer-piggy-bank",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hanger-the-guy",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "happy-caty-glass",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "happy-domino",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "happy-jump",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "happy-match-together",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "happy-mix",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "happy-new-year-pull-pin",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "happy-soldier-go",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "happy-woodworking",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hard-worker",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "haunted-dorm",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "haunted-space",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "heart-beats100",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "heels-queen",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hehe-forest-house",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "help-the-duck",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hero-battle",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hero-survival",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hero-tower",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hexa-sort",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hidden-hero",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "high-jump-game",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "highway-rider-extreme",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hill-climb-adventure",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hill-racing",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hippo-supermarket",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "home-pin-2",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hoop-stars",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "horned-warrior",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "horror-nights-story",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "human-evolution-run",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hurricane",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "hyper-snake",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "i-am-shooter",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "i-dont-even-know",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "iam-killer",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "idle-bbq-journey",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "idle-mine-remix",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "idle-supermarket-tycoon",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "infinity-toower",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "invincible-king",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "is-today-another-day",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "jeff-the-killer-vs-slendrina",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "jumping-master",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "king-simulator",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "kitty-cat-doctor",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "knife-hit",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "krampus",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "laqueus-escape",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "level-up-bus",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "links",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "little-fox-bubble-spinner-pop",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "lkebana-challenge",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "magic-mutant",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "mahjong-connect-1",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "mahjongconnect",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "martin-rescue",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "match-elf",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "match-maker",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "meow-block",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "merge-body-builder",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "merge-number-puzzle",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "merge-the-numbers",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "milk-tea-adventure",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "mineclicker",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "miner-cat-4",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "miner-rush",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "mini-defense",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "minimissions",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "modern-car-racing-2",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "mommy-birth-care",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "mouse-hole",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "mr-bullet",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "mr-survivor",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "murder-mafia",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "nature-strikes-back",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "need-a-ride",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "ninja-legend",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "non-stop-ball",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "number-bubble-shoot",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "number-merge-10",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "object-finder",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "office-grudge",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "office-kissing",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "oh-so-lucky-doctor",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "one-line",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "onet-connect",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "onet-puzzle",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "orbit-defense",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "pac-man-legend",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "panda-man",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "panda-simulator-3d-animal-game",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "paper-clip",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "paper-plane-shoot",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "parkour-race",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "pencil-rush-online",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "penguin-run",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "pet-brawl",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "pet-salon",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "pets-conqueror",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "pets-match",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "piggy-eliminate",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "pikasave",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "pimp-my-bmw-m5",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "ping-pong-precision",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "pixel-color",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "pixel-escape",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "pixel-force",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "pixel-runner",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "pixel-shooter",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "plants-beatzombies",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "poker-quest",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "pole-vault",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "poly-art-3d",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "pool-club",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "pop-it-duel",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "pop-monster",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "pop-stone-2-pc",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "poppoppop",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "pregnant-twins-newborn-care",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "professor-strange",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "punch-master",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "puzzle-balls",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "puzzle-bobble",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "puzzle-what-a-twist",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "raccoon-adventure-city-simulator-3d",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "ragdoll-break",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "rage-mecha-warrior",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "rainbow-cubes",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "red-ball-adventure",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "ring-puzzle-master",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "rock-buster",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "rolling-ball-3d",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "room-clicker",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "royal-tile-connect",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "run-and-gun",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "run-crush3d",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "run-go",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "run-gun",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "santa-gifts-rescue",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "santas-list",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "sausage-adventure",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "save-driving",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "save-me-fast",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "save-the-boy",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "save-the-goldfish",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "save-the-piggy",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "save-the-piggy-z",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "school-panic",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "scream",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "screw-brain",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "screw-puzzle",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "screw-puzzle-z",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "screwjam",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "search-et",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "shape-shifting",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "sheep-sheep",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "shift-and-run",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "shoot-hero",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "shooting-hoops",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "shootup-io",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "shoppingmall-tycoon",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "shrine-escape",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "silent-house",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "simulated-prison-life",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "skate-rush",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "skateboarding-brawl",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "ski-master",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "skibydi-toilet",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "sky-rush",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "slam-master",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "slenderina-must-die",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "slime-weapon-master",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "sneakyhero",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "sniper",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "sniper-clash-3d",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "sniper-shooter2",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "soccer-mania",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "soccer-skills-runner",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "solitaire-casual-farm",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "solitaire-reverse",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "solitaires-crime-stories",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "space-pilot",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "speed-brazil",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "spider-solitaire",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "sprinter",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "squid-game-1",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "stack-clash",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "stack-colors",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "stick-animator",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "stickman-fighting-3d",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "stickman-prison-counter-assault",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "stickman-simulator-final-battle",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "stickman-zombie-3d",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "stone-link",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "stormy-kicker",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "stunt-skateboard",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "subway-clash-remastered",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "superhero-race",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "swimming-pool-romance",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "swordhero",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "tap-on-time",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "tasty-jewel-joy",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "the-epic-party",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "the-glory-of-heroes",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "the-legendary-assassin-ninja-kal",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "this-is-rpg",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "three-goblets",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "tilo",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "truck-driver-crazy-road-3",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "truck-simulator",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "two-people-travel",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "unicorn-family-simulator-magic-world",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "vector-td",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "waffle-words",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "wedrink",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "what-s-the-difference-online",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "whooo",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "word-chef",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "word-fishing",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "words-to-win",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "worms-io",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "yahtzee-online",
+      "reason": "Thin source description (<120 chars) or needs_review; marked noindex, follow and excluded from sitemap to improve sitewide index quality."
+    },
+    {
+      "slug": "yatzy",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "yatzy-masters",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "yatzy-match",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "ybest-link",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "ybubble-legend",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "ychop-io",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "ylbubble-spinner",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "ylcrazy-ball",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "ylpop-stone2",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "ymillion-star",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "ymutant-dino",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "zombie-tower",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "zombie-war",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "zombies-are-coming",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
+    },
+    {
+      "slug": "zombies-are-coming-tg",
+      "reason": "Listing lacks confirmed controls; marked noindex, follow and excluded from sitemap to focus Google crawl budget on verified pages."
     }
   ]
 }
