@@ -33,7 +33,10 @@ Enjoy timeless card and tile classics right in your browser with readable layout
 - [Scandinavian Mahjong](https://btwgame.com/games/scandinavian-mahjong) (Mahjong & Card)
 - [Spider Solitaire 2 Suits](https://btwgame.com/games/spider-solitaire-2-suits) (Mahjong & Card)
 - [Mahjong](https://btwgame.com/games/mahjong) (Mahjong & Card)
+- [Monster Mahjong](https://btwgame.com/games/monster-mahjong-mrw) (Mahjong & Card)
+- [Mahjong Monster Arena](https://btwgame.com/games/mahjong-monster-arena) (Mahjong & Card)
 - [Mahjong 3D Classic](https://btwgame.com/games/mahjong-3d-classic) (Mahjong & Card)
+- [Mahjong Kitchen](https://btwgame.com/games/mahjong-kitchen) (Mahjong & Card)
 - [Social Solitaire](https://btwgame.com/games/social-solitaire) (Mahjong & Card)
 - [Celtic Mahjong Solitaire](https://btwgame.com/games/celtic-mahjong-solitaire) (Mahjong & Card)
 - [Classic Solitaire](https://btwgame.com/games/classic-solitaire) (Mahjong & Card)
@@ -50,9 +53,6 @@ Enjoy timeless card and tile classics right in your browser with readable layout
 - [Mahjong Digital](https://btwgame.com/games/mahjong-digital) (Mahjong & Card)
 - [Advent Mahjong](https://btwgame.com/games/advent-mahjong) (Mahjong & Card)
 - [Valentine Mahjong](https://btwgame.com/games/valentine-mahjong) (Mahjong & Card)
-- [Freecell solitaire](https://btwgame.com/games/freecell-solitaire) (Mahjong & Card)
-- [Solitaire Casual Farm](https://btwgame.com/games/solitaire-casual-farm) (Mahjong & Card)
-- [Mahjong Mania](https://btwgame.com/games/mahjong-mania) (Mahjong & Card)
 
 ## Classic Klondike & FreeCell vs Mahjong tile matching
 Choose Solitaire Classic or FreeCell when you want strategic card sequencing, or open Mahjongg Solitaire and Mahjong Mania for soothing visual tile-pair clearing.

@@ -1,7 +1,7 @@
 # Free basketball games | BTW game
 
 Canonical URL: https://btwgame.com/categories/basketball
-Total games in category: 33
+Total games in category: 34
 
 Basketball games focus on shots, hoops, timing, dunks, arcade matches, and quick scoring challenges.
 
@@ -25,6 +25,7 @@ Basketball games focus on shots, hoops, timing, dunks, arcade matches, and quick
 - [BasketBros](https://btwgame.com/games/basketbros)
 - [Basket Random](https://btwgame.com/games/basket-random)
 - [Basket Swooshes Plus](https://btwgame.com/games/basket-swooshes-plus)
+- [Bouncy Egg](https://btwgame.com/games/bouncy-egg)
 - [Street Ball Jam](https://btwgame.com/games/street-ball-jam)
 - [Sports Minibattles](https://btwgame.com/games/sport-minibattles)
 - [Epic Basketball](https://btwgame.com/games/epic-basketball)
@@ -35,7 +36,6 @@ Basketball games focus on shots, hoops, timing, dunks, arcade matches, and quick
 - [Dunk Shoot](https://btwgame.com/games/dunk-shoot)
 - [Queen Hula Hoop](https://btwgame.com/games/queen-hulahoop)
 - [Hoop Stars](https://btwgame.com/games/hoop-stars)
-- [Basketball Daily](https://btwgame.com/games/basketball-daily)
 
 ## Hoops and timing
 Use basketball games when you want short skill attempts or compact competitive matches.

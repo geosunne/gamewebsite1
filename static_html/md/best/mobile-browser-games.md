@@ -12,15 +12,19 @@ Play directly in Safari or Chrome on iPhone, Android, and tablets without fillin
 | [TimeWarriors](https://btwgame.com/games/timewarriors) | Tower Defense | Mouse / Tap |
 | [Idle Cinema Tycoon](https://btwgame.com/games/idle-cinema-tycoon) | Idle & Clicker | Mouse / Tap |
 | [Idle Idle Gamedev](https://btwgame.com/games/idle-idle-gamedev) | Idle & Clicker | Keyboard / Mouse (in-game) |
+| [StartUp Fever](https://btwgame.com/games/startup-fever) | Idle & Clicker | Keyboard / Mouse (in-game) |
 | [Idle Space Business Tycoon](https://btwgame.com/games/idle-space-business-tycoon) | Idle & Clicker | Mouse / Tap |
-| [Yokai Party](https://btwgame.com/games/yokai-party) | Idle & Clicker | Mouse / Tap |
-| [Ragdoll Archers](https://btwgame.com/games/ragdoll-archers) | Shooter | Shared Keyboard (WASD + Arrows) |
+| [Discover the City](https://btwgame.com/games/discover-the-city) | Idle & Clicker | Keyboard / Mouse (in-game) |
 
 ## Top 36 Picks
 - [TimeWarriors](https://btwgame.com/games/timewarriors) (Tower Defense)
 - [Idle Cinema Tycoon](https://btwgame.com/games/idle-cinema-tycoon) (Idle & Clicker)
 - [Idle Idle Gamedev](https://btwgame.com/games/idle-idle-gamedev) (Idle & Clicker)
+- [StartUp Fever](https://btwgame.com/games/startup-fever) (Idle & Clicker)
 - [Idle Space Business Tycoon](https://btwgame.com/games/idle-space-business-tycoon) (Idle & Clicker)
+- [Discover the City](https://btwgame.com/games/discover-the-city) (Idle & Clicker)
+- [Bone Breaker Tycoon](https://btwgame.com/games/bone-breaker-tycoon) (Idle & Clicker)
+- [Industry Idle](https://btwgame.com/games/industry-idle) (Idle & Clicker)
 - [Yokai Party](https://btwgame.com/games/yokai-party) (Idle & Clicker)
 - [Ragdoll Archers](https://btwgame.com/games/ragdoll-archers) (Shooter)
 - [Count Masters: Stickman Games](https://btwgame.com/games/count-masters-stickman-games) (Runner)
@@ -49,10 +53,6 @@ Play directly in Safari or Chrome on iPhone, Android, and tablets without fillin
 - [Soccer Dash](https://btwgame.com/games/soccer-dash) (Soccer)
 - [Farm Merge Valley](https://btwgame.com/games/farm-merge-valley) (Management)
 - [Mr. Dude: Online Multiverse Challenge](https://btwgame.com/games/mr-dude-online-multiverse-challenge) (Action)
-- [Block Wall Destroyer](https://btwgame.com/games/block-wall-destroyer) (Idle & Clicker)
-- [Home Flip](https://btwgame.com/games/home-flip) (Arcade)
-- [Geometry Dash Subzero](https://btwgame.com/games/geometry-neon-dash-subzero) (Platformer)
-- [Playground Man! Ragdoll Show!](https://btwgame.com/games/ragdoll-break) (Casual)
 
 ## Tap and drag controls over complex keyboards
 Match-3, merge, cooking, clicker, and touch-tagged casual games avoid multi-key WASD combos that feel cramped on phone screens.

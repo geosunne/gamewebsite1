@@ -31,6 +31,7 @@ Give your brain a focused workout in five minutes or an hour. This collection ga
 - [Chess Master](https://btwgame.com/games/chess-master) (Mahjong & Card)
 - [Chess Clicker](https://btwgame.com/games/chess-clicker-lhi) (Mahjong & Card)
 - [Merge Block 2048](https://btwgame.com/games/merge-block-2048) (Match & Merge)
+- [Math Duck](https://btwgame.com/games/math-duck) (Platformer)
 - [Russian Checkers Free](https://btwgame.com/games/russian-checkers-free) (Mahjong & Card)
 - [Inca Cubes 2048](https://btwgame.com/games/inca-cubes-2048) (Match & Merge)
 - [Math Push](https://btwgame.com/games/math-push) (Puzzle)
@@ -43,16 +44,15 @@ Give your brain a focused workout in five minutes or an hour. This collection ga
 - [2048 in Flasks](https://btwgame.com/games/2048-in-flasks) (Platformer)
 - [Crossword](https://btwgame.com/games/crossword) (Word & Trivia)
 - [2048 Blocks Merge](https://btwgame.com/games/2048-blocks-merge) (Match & Merge)
+- [Stacktris 2048](https://btwgame.com/games/stacktris-2048) (Match & Merge)
 - [Chess Wars](https://btwgame.com/games/chess-wars) (Mahjong & Card)
 - [Image Crossword](https://btwgame.com/games/image-crossword-far) (Word & Trivia)
 - [Crossword Connect](https://btwgame.com/games/crossword-connect) (Word & Trivia)
+- [MATH EXPRESSions](https://btwgame.com/games/math-expressions) (Word & Trivia)
 - [Master Chess](https://btwgame.com/games/master-chess) (Mahjong & Card)
 - [Mathematical Crossword](https://btwgame.com/games/mathematical-crossword) (Word & Trivia)
 - [Super Brain](https://btwgame.com/games/super-brain) (Match & Merge)
 - [Crazy Math](https://btwgame.com/games/crazy-math) (Two Player)
-- [Brain Out Game](https://btwgame.com/games/brain-out-game) (Strategy)
-- [Abnormal Brain Hole](https://btwgame.com/games/abnormal-brain-hole) (Mahjong & Card)
-- [Chess Classic](https://btwgame.com/games/chess-classic) (Mahjong & Card)
 
 ## Word, number, spatial, and strategy brain workouts
 Rotate between Chess Master for deep tactics, Wordle and Image Crossword for vocabulary, Math Push for number logic, and Detective IQ for lateral-thinking riddles.

@@ -1,7 +1,7 @@
 # Free runner games | BTW game
 
 Canonical URL: https://btwgame.com/categories/runner
-Total games in category: 189
+Total games in category: 196
 
 Runner games are built around movement, dodging, collecting, and quick reactions through a forward-moving challenge.
 
@@ -23,6 +23,7 @@ Runner games are built around movement, dodging, collecting, and quick reactions
 - [Supermarket Simulator](https://btwgame.com/games/supermarket-simulator)
 - [Screamals](https://btwgame.com/games/screamals)
 - [Slope Run](https://btwgame.com/games/slope-run)
+- [Ninja Escape](https://btwgame.com/games/ninja-escape)
 - [Geometry Arrow 2](https://btwgame.com/games/geometry-arrow-2)
 - [Bus Subway Runner](https://btwgame.com/games/bus-subway-runner)
 - [Geometry Vibes 3D](https://btwgame.com/games/geometry-vibes-3d)
@@ -32,10 +33,9 @@ Runner games are built around movement, dodging, collecting, and quick reactions
 - [Vex 7](https://btwgame.com/games/vex-7)
 - [Fast Food Rush](https://btwgame.com/games/fast-food-rush)
 - [Subway Clash Remastered](https://btwgame.com/games/subway-clash-remastered)
+- [Robo Runner](https://btwgame.com/games/robo-runner)
 - [Stacky Bird](https://btwgame.com/games/stacky-bird)
 - [Geometry Vibes Monster](https://btwgame.com/games/geometry-vibes-monster)
-- [Survival Karts](https://btwgame.com/games/survival-karts)
-- [Turbo Race 3D](https://btwgame.com/games/turbo-race-3d)
 
 ## Endless movement
 Runner games often use lanes, jumps, slides, turns, and quick restarts.

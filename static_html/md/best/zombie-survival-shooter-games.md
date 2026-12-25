@@ -33,9 +33,12 @@ Hold the barricade, upgrade your arsenal between waves, and outrun relentless un
 - [ZombieCraft.io](https://btwgame.com/games/zombiecraftio) (Survival)
 - [Zombie Arena](https://btwgame.com/games/zombie-arena) (Survival)
 - [Stickman: Legacy of Zombie War](https://btwgame.com/games/stickman-legacy-of-zombie-war) (Survival)
+- [Guns vs Zombies](https://btwgame.com/games/guns-vs-zombies-merge-game-wsr) (Survival)
 - [Stickman Zombie 3D](https://btwgame.com/games/stickman-zombie-3d) (Shooter)
+- [Noob vs Pro: Zombie Apocalypse](https://btwgame.com/games/noob-vs-pro-zombi-apocalypse) (Survival)
 - [Stickman Zombie: Motorcycle](https://btwgame.com/games/stickman-zombie-motorcycle) (Survival)
 - [Zombie Clash 3D: Halloween](https://btwgame.com/games/zombie-clash-3d-halloween) (Shooter)
+- [Zombie Mayhem Online](https://btwgame.com/games/zombie-mayhem-online) (Horror)
 - [Zombie Outbreak Arena](https://btwgame.com/games/zombie-outbreak-arena) (Survival)
 - [Zombie Survival Ultimate](https://btwgame.com/games/zombie-survival-ultimate) (Survival)
 - [Keep Zombie Away](https://btwgame.com/games/keep-zombie-away) (Horror)
@@ -50,9 +53,6 @@ Hold the barricade, upgrade your arsenal between waves, and outrun relentless un
 - [Rooster Vs Zombies](https://btwgame.com/games/rooster-vs-zombies) (Survival)
 - [Toilet Zombie War](https://btwgame.com/games/toilet-zombie-war) (Tower Defense)
 - [Plants Beat Zombies](https://btwgame.com/games/plants-beatzombies) (Strategy)
-- [Plants Vs Zombies](https://btwgame.com/games/plants-vs-zombies) (Action)
-- [Zombies Are Coming](https://btwgame.com/games/zombies-are-coming-tg) (Action)
-- [Zombies are coming](https://btwgame.com/games/zombies-are-coming) (Survival)
 
 ## FPS wave shooters vs survival crafting and driving
 Go straight into 3D gunplay with Zombies Shooter and Masked Forces Zombie Survival, build defenses in ZombieCraft.io, or plow through hordes in Zombie Drive Survivor.

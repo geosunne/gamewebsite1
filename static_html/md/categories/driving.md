@@ -1,7 +1,7 @@
 # Free driving games | BTW game
 
 Canonical URL: https://btwgame.com/categories/driving
-Total games in category: 337
+Total games in category: 344
 
 Driving games cover cars, trucks, buses, bikes, taxis, traffic runs, drifting, and open vehicle challenges.
 
@@ -35,7 +35,7 @@ Driving games cover cars, trucks, buses, bikes, taxis, traffic runs, drifting, a
 - [Super Crime Steel War Hero](https://btwgame.com/games/super-crime-steel-war-hero)
 - [Parking Fury 3D: Side Hustle](https://btwgame.com/games/parking-fury-3d-side-hustle)
 - [Gangster Crimes Online 6: Mafia City](https://btwgame.com/games/gangster-crimes-online-6-mafia-city)
-- [Russian Car Driver ZIL 130](https://btwgame.com/games/russian-car-driver-zil-130)
+- [Stunt Paradise](https://btwgame.com/games/stunt-paradise)
 
 ## Vehicle control
 Choose driving games when you want steering, braking, traffic, stunt routes, or vehicle handling.

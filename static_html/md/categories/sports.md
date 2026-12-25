@@ -1,7 +1,7 @@
 # Free sports games | BTW game
 
 Canonical URL: https://btwgame.com/categories/sports
-Total games in category: 119
+Total games in category: 120
 
 Sports games turn familiar rules into quick browser matches, shots, races, and arcade-style competitions.
 

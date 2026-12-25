@@ -1,7 +1,7 @@
 # Free shooter games | BTW game
 
 Canonical URL: https://btwgame.com/categories/shooter
-Total games in category: 354
+Total games in category: 380
 
 Shooter games focus on aim, awareness, and fast reactions. The best first picks have clear controls and quick rounds.
 

@@ -1,7 +1,7 @@
 # Free beauty games | BTW game
 
 Canonical URL: https://btwgame.com/categories/beauty
-Total games in category: 75
+Total games in category: 77
 
 Beauty games cover makeup, salons, nails, spa routines, makeovers, and creative styling.
 
@@ -27,6 +27,7 @@ Beauty games cover makeup, salons, nails, spa routines, makeovers, and creative 
 - [Fun Party Makeup](https://btwgame.com/games/fun-party-makeup)
 - [Superstar Family Dress Up](https://btwgame.com/games/superstar-family-dress-up-game)
 - [College Girl & Boy Makeover](https://btwgame.com/games/college-girl-boy-makeover)
+- [New Year's Eve Makeup](https://btwgame.com/games/new-year-s-eve-makeup)
 - [Monster Makeup 3D](https://btwgame.com/games/monster-makeup-3d)
 - [Home Makeover 2: Hidden Object](https://btwgame.com/games/home-makeover-2-hidden-object)
 - [DIY Makeup Salon: SPA Makeover](https://btwgame.com/games/diy-makeup-salon-spa-makeover)
@@ -35,7 +36,6 @@ Beauty games cover makeup, salons, nails, spa routines, makeovers, and creative 
 - [Ellie Christmas Makeup](https://btwgame.com/games/ellie-christmas-makeup)
 - [Love In Style](https://btwgame.com/games/love-in-style)
 - [Make Up Queen R](https://btwgame.com/games/make-up-queen-r)
-- [Avatar Make Up](https://btwgame.com/games/avatar-make-up)
 
 ## Salon routines
 Try makeup, nails, hair, skin care, and makeover challenges.
