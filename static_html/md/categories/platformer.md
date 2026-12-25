@@ -1,7 +1,7 @@
 # Free platformer games | BTW game
 
 Canonical URL: https://btwgame.com/categories/platformer
-Total games in category: 174
+Total games in category: 183
 
 Platformer games focus on jumping, routes, hazards, timing, and moving through stages with readable controls.
 
@@ -26,6 +26,7 @@ Platformer games focus on jumping, routes, hazards, timing, and moving through s
 - [Super Robo - Adventure](https://btwgame.com/games/super-robo-adventure)
 - [Obby Bike Trials](https://btwgame.com/games/obby-bike-trials)
 - [Geometry Dash](https://btwgame.com/games/geometry-dash)
+- [Ninja Escape](https://btwgame.com/games/ninja-escape)
 - [Electric Man 2](https://btwgame.com/games/electric-man-2)
 - [Basket Hoop](https://btwgame.com/games/basket-hoop)
 - [Geometry Dash Meltdown](https://btwgame.com/games/geometry-dash-meltdown)
@@ -35,7 +36,6 @@ Platformer games focus on jumping, routes, hazards, timing, and moving through s
 - [Hoop World 3D](https://btwgame.com/games/hoop-world-3d)
 - [Vex 3](https://btwgame.com/games/vex-3)
 - [Flip Bottle](https://btwgame.com/games/flip-bottle)
-- [Vex 7](https://btwgame.com/games/vex-7)
 
 ## Jump and move
 Platformer games reward timing, spacing, and learning the level layout.

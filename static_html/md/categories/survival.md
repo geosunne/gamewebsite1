@@ -1,7 +1,7 @@
 # Free survival games | BTW game
 
 Canonical URL: https://btwgame.com/categories/survival
-Total games in category: 310
+Total games in category: 347
 
 Survival games focus on staying alive, adapting, fighting hazards, collecting resources, or outlasting enemies.
 
@@ -35,7 +35,7 @@ Survival games focus on staying alive, adapting, fighting hazards, collecting re
 - [Rocket Bot Royale](https://btwgame.com/games/rocket-bot-royale)
 - [Geometry Dash Subzero](https://btwgame.com/games/geometry-neon-dash-subzero)
 - [Noob Miner 2: Escape From Prison](https://btwgame.com/games/noob-miner-2-escape-form-prison)
-- [BrutalMania.io (Brutal Mania)](https://btwgame.com/games/brutalmania-io)
+- [Stickman Archero Fight](https://btwgame.com/games/stickman-archero-fight)
 
 ## Stay alive
 Watch your surroundings, learn threats, and use each attempt to last longer.

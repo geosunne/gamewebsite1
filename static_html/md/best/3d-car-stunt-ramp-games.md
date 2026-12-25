@@ -12,14 +12,15 @@ Hit boost pads, clear impossible sky loops, and test realistic crash physics in 
 | [Draw Crash Race](https://btwgame.com/games/draw-crash-race) | Racing | Keyboard / Mouse (in-game) |
 | [Demolition Derby 3](https://btwgame.com/games/demolition-derby-3) | Racing | Keyboard / Mouse (in-game) |
 | [City Car Driving Simulator: Stunt](https://btwgame.com/games/city-car-driving-simulator-ultimate) | Racing | Keyboard / Mouse (in-game) |
+| [Stunt Paradise](https://btwgame.com/games/stunt-paradise) | Driving | Keyboard / Mouse (in-game) |
 | [Crazy Stunt Cars Multiplayer](https://btwgame.com/games/crazy-stunt-cars-multiplayer) | Driving | Keyboard / Mouse (in-game) |
 | [Derby Crash 4](https://btwgame.com/games/derby-crash-4) | Racing | Keyboard / Mouse (in-game) |
-| [Derby Crash 5](https://btwgame.com/games/derby-crash-5) | Survival | Keyboard / Mouse (in-game) |
 
 ## Top 36 Picks
 - [Draw Crash Race](https://btwgame.com/games/draw-crash-race) (Racing)
 - [Demolition Derby 3](https://btwgame.com/games/demolition-derby-3) (Racing)
 - [City Car Driving Simulator: Stunt](https://btwgame.com/games/city-car-driving-simulator-ultimate) (Racing)
+- [Stunt Paradise](https://btwgame.com/games/stunt-paradise) (Driving)
 - [Crazy Stunt Cars Multiplayer](https://btwgame.com/games/crazy-stunt-cars-multiplayer) (Driving)
 - [Derby Crash 4](https://btwgame.com/games/derby-crash-4) (Racing)
 - [Derby Crash 5](https://btwgame.com/games/derby-crash-5) (Survival)
@@ -52,7 +53,6 @@ Hit boost pads, clear impossible sky loops, and test realistic crash physics in 
 - [RCC Stunt Cars](https://btwgame.com/games/rcc-stunt-cars) (Racing)
 - [Crazy Stunt Cars](https://btwgame.com/games/crazy-stunt-cars) (Driving)
 - [Grand Stunt Auto](https://btwgame.com/games/grand-stunt-auto) (Racing)
-- [Xtreme Demolition Arena Derby](https://btwgame.com/games/xtreme-demolition-arena-derby) (Driving)
 
 ## Open stunt sandboxes vs sky mega-ramp tracks
 Titles like Crazy Stunt Cars, RCC Stunt Cars, and Derby Crash 4 let you roam free-play arenas with loops and ramps, while Mega Lamba Ramp focuses on precision high-speed jumps.

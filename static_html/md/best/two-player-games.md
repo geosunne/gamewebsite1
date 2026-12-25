@@ -32,6 +32,7 @@ Challenge a friend sitting right next to you on a single laptop or Chromebook. T
 - [Soccer Random Pro](https://btwgame.com/games/soccer-random-pro) (Two Player)
 - [Boxing Random](https://btwgame.com/games/boxing-random) (Two Player)
 - [Funny Food Duel](https://btwgame.com/games/funny-food-duel) (Two Player)
+- [Monster Duel](https://btwgame.com/games/monster-duel) (Two Player)
 - [Car Parking City Duel](https://btwgame.com/games/car-parking-city-duel) (Parking)
 - [Basket Random](https://btwgame.com/games/basket-random) (Two Player)
 - [2 Player Tag](https://btwgame.com/games/2-player-tag) (Two Player)
@@ -52,7 +53,6 @@ Challenge a friend sitting right next to you on a single laptop or Chromebook. T
 - [Wrestle Bros](https://btwgame.com/games/wrestle-bros) (Two Player)
 - [Rolling Balls Sea Race](https://btwgame.com/games/roling-balls-sea-race) (Two Player)
 - [Getaway Shootout](https://btwgame.com/games/getaway-shootout) (Two Player)
-- [Drunken Boxing](https://btwgame.com/games/drunken-boxers) (Two Player)
 
 ## Shared-keyboard controls (WASD + Arrow keys)
 Most local 2-player browser games assign WASD + Space/F to Player 1 and Arrow keys + Enter/Shift to Player 2—check the Controls card on each game page before kickoff.

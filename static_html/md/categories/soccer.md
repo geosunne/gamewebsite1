@@ -1,7 +1,7 @@
 # Free soccer games | BTW game
 
 Canonical URL: https://btwgame.com/categories/soccer
-Total games in category: 57
+Total games in category: 58
 
 Soccer games turn shots, passes, penalties, tournaments, and arcade matches into fast browser play.
 

@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-12-25T01:11:03.828831+00:00",
+  "baseline_count": 2783,
+  "batch_started_at": "2026-12-25T01:01:52+00:00",
+  "added_count": 200,
+  "candidates": 3574,
+  "checked": 1088,
+  "listing_pages_scanned": 184,
+  "sitemap_listing_pages": 712,
+  "sitemap_game_candidates": 5091,
+  "skipped": {
+    "not_embeddable": 811,
+    "duplicate_identity": 41,
+    "missing_game_data": 20,
+    "missing_source_controls": 6,
+    "error:429 Client Error: Too Many Requests for url: https://www.crazygames.com/game/pro-bowling": 1,
+    "error:429 Client Error: Too Many Requests for url: https://www.crazygames.com/game/shorties-kingdom-3": 1,
+    "error:429 Client Error: Too Many Requests for url: https://www.crazygames.com/game/radiance-hearts": 1,
+    "error:429 Client Error: Too Many Requests for url: https://www.crazygames.com/game/ann": 1,
+    "error:429 Client Error: Too Many Requests for url: https://www.crazygames.com/game/zombie-clash-3d---halloween": 1,
+    "error:429 Client Error: Too Many Requests for url: https://www.crazygames.com/game/gladiator---true-story": 1,
+    "error:429 Client Error: Too Many Requests for url: https://www.crazygames.com/game/laqueus-escape---chapter-v": 1,
+    "error:429 Client Error: Too Many Requests for url: https://www.crazygames.com/game/idle-startup-tycoon": 1,
+    "error:429 Client Error: Too Many Requests for url: https://www.crazygames.com/game/launch-idle": 1,
+    "error:429 Client Error: Too Many Requests for url: https://www.crazygames.com/game/pongoal": 1
+  },
+  "scan_errors": [],
+  "embed_responses_checked": 200,
+  "device_labels": {
+    "Desktop": 200,
+    "Android": 120,
+    "iOS": 49
+  },
+  "evidence_scope": "来源事实、明确嵌入许可和HTTP响应策略；设备为来源标注，未逐款完整试玩。"
+}

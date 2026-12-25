@@ -14,7 +14,7 @@ Minimalist stick figures make for some of the tightest combat, funniest ragdoll 
 | [Stick Epic Fighter](https://btwgame.com/games/stick-epic-fighter) | Action | Keyboard / Mouse (in-game) |
 | [Stickman Epic](https://btwgame.com/games/stickman-epic) | Survival | Keyboard / Mouse (in-game) |
 | [Stick War](https://btwgame.com/games/stick-war) | Strategy | Keyboard / Mouse (in-game) |
-| [Stickman Project](https://btwgame.com/games/stickman-project-bnw) | Shooter | Keyboard / Mouse (in-game) |
+| [Stickman WW2](https://btwgame.com/games/stickman-ww2) | Tower Defense | Mouse / Tap |
 
 ## Top 36 Picks
 - [Count Masters: Stickman Games](https://btwgame.com/games/count-masters-stickman-games) (Runner)
@@ -22,7 +22,9 @@ Minimalist stick figures make for some of the tightest combat, funniest ragdoll 
 - [Stick Epic Fighter](https://btwgame.com/games/stick-epic-fighter) (Action)
 - [Stickman Epic](https://btwgame.com/games/stickman-epic) (Survival)
 - [Stick War](https://btwgame.com/games/stick-war) (Strategy)
+- [Stickman WW2](https://btwgame.com/games/stickman-ww2) (Tower Defense)
 - [Stickman Project](https://btwgame.com/games/stickman-project-bnw) (Shooter)
+- [Stickman Archero Fight](https://btwgame.com/games/stickman-archero-fight) (Survival)
 - [Stickman Escape School](https://btwgame.com/games/stickman-escape-school) (Puzzle)
 - [Stickman World War](https://btwgame.com/games/stickman-world-war) (Management)
 - [Stickman History Battle](https://btwgame.com/games/stickman-history-battle) (Strategy)
@@ -40,19 +42,17 @@ Minimalist stick figures make for some of the tightest combat, funniest ragdoll 
 - [Stickman Parkour](https://btwgame.com/games/stickman-parkour) (Parkour)
 - [Stickman Counter Terror Strike](https://btwgame.com/games/stickman-counter-terror-strike) (Shooter)
 - [Stick Figure Penalty 2](https://btwgame.com/games/stick-figure-penalty-2) (Soccer)
+- [Red Stickman vs Monster School](https://btwgame.com/games/red-stickman-vs-monster-school) (Survival)
 - [Stick Fighter 3D](https://btwgame.com/games/stick-fighter-3d) (Action)
 - [Stickman Fighting 3D](https://btwgame.com/games/stickman-fighting-3d) (Action)
 - [Stickman: Dinosaur Arena](https://btwgame.com/games/stickman-dinosaur-arena) (Action)
 - [Battle Simulator: Counter Stickman](https://btwgame.com/games/battle-simulator-counter-stickman) (Management)
+- [Stickman Fighting: Super War](https://btwgame.com/games/stickman-duelist-supreme-war) (Two Player)
 - [Stickman Tennis 3D](https://btwgame.com/games/stickman-tennis-3d) (Sports)
 - [Stickman That One Level](https://btwgame.com/games/stickman-that-one-level) (Puzzle)
 - [Stick Archers Battle](https://btwgame.com/games/stick-archers-battle) (Two Player)
 - [Stickman Simulator: Final Battle](https://btwgame.com/games/stickman-simulator-final-battle) (Strategy)
 - [Stickman Ragdoll](https://btwgame.com/games/stickman-ragdoll) (Puzzle)
-- [Stickman: Legacy of Zombie War](https://btwgame.com/games/stickman-legacy-of-zombie-war) (Survival)
-- [Stickman Zombie 3D](https://btwgame.com/games/stickman-zombie-3d) (Shooter)
-- [The Spear Stickman](https://btwgame.com/games/the-spear-stickman) (Two Player)
-- [Stickman Zombie: Motorcycle](https://btwgame.com/games/stickman-zombie-motorcycle) (Survival)
 
 ## Four classic stickman sub-styles in one place
 Command armies in Stick War and Stickman World War, duel friends in Stickman Battle 1-4 Players, sprint rooftops in Stickman Parkour, or test aim in The Spear Stickman.

@@ -1,7 +1,7 @@
 # Free dress up games | BTW game
 
 Canonical URL: https://btwgame.com/categories/dress-up
-Total games in category: 89
+Total games in category: 90
 
 Dress up games focus on outfits, styling, characters, colors, and playful fashion choices.
 
@@ -34,8 +34,8 @@ Dress up games focus on outfits, styling, characters, colors, and playful fashio
 - [BFFs Retro Time Travel Fashion](https://btwgame.com/games/bffs-retro-time-travel-fashion)
 - [Organize It](https://btwgame.com/games/organize-it)
 - [Rag Doll](https://btwgame.com/games/rag-doll)
+- [New Year's Eve Makeup](https://btwgame.com/games/new-year-s-eve-makeup)
 - [Bad Dolls](https://btwgame.com/games/bad-dolls)
-- [Monster Makeup 3D](https://btwgame.com/games/monster-makeup-3d)
 
 ## Style characters
 Choose clothes, looks, themes, and accessories in simple browser games.

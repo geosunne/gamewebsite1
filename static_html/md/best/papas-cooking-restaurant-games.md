@@ -9,14 +9,15 @@ Take customer orders, master grill and fryer timers, and build towering toppings
 
 | Game | Category | Controls |
 | :--- | :--- | :--- |
+| [Internet and Gaming Cafe Simulator](https://btwgame.com/games/internet-gaming-cafe-simulator) | Management | Keyboard / Mouse (in-game) |
 | [Papa's Pizzeria](https://btwgame.com/games/papas-pizzeria) | Cooking | Keyboard / Mouse (in-game) |
 | [Game Cafe Escape](https://btwgame.com/games/game-cafe-escape) | Puzzle | Keyboard / Mouse (in-game) |
 | [Papa's Sushiria](https://btwgame.com/games/papas-sushiria) | Cooking | Keyboard / Mouse (in-game) |
 | [Papa's Hot Doggeria](https://btwgame.com/games/papas-hot-doggeria) | Cooking | Keyboard / Mouse (in-game) |
 | [Papa's Cheeseria](https://btwgame.com/games/papas-cheeseria) | Cooking | Keyboard / Mouse (in-game) |
-| [Papa's Bakeria](https://btwgame.com/games/papas-bakeria) | Cooking | Keyboard / Mouse (in-game) |
 
-## Top 32 Picks
+## Top 36 Picks
+- [Internet and Gaming Cafe Simulator](https://btwgame.com/games/internet-gaming-cafe-simulator) (Management)
 - [Papa's Pizzeria](https://btwgame.com/games/papas-pizzeria) (Cooking)
 - [Game Cafe Escape](https://btwgame.com/games/game-cafe-escape) (Puzzle)
 - [Papa's Sushiria](https://btwgame.com/games/papas-sushiria) (Cooking)
@@ -31,6 +32,7 @@ Take customer orders, master grill and fryer timers, and build towering toppings
 - [Food Truck Chef™: A Fun Cooking Game](https://btwgame.com/games/food-truck-chef) (Cooking)
 - [Papa's Wingeria](https://btwgame.com/games/papas-wingeria) (Cooking)
 - [Papa's Burgeria](https://btwgame.com/games/papas-burgeria) (Cooking)
+- [Jelly Restaurant](https://btwgame.com/games/jelly-restaurant) (Cooking)
 - [Where's My Pizza](https://btwgame.com/games/wheres-my-pizza) (Cooking)
 - [Pizza Maker](https://btwgame.com/games/pizza-maker-woi) (Cooking)
 - [Pizza Challenge](https://btwgame.com/games/pizza-challenge) (Two Player)
@@ -40,15 +42,17 @@ Take customer orders, master grill and fryer timers, and build towering toppings
 - [Papa's Freezeria](https://btwgame.com/games/papas-freezeria) (Cooking)
 - [Word Chef](https://btwgame.com/games/word-chef) (Word & Trivia)
 - [Sushi Go Round](https://btwgame.com/games/sushi-go-round) (Cooking)
+- [Mahjong Kitchen](https://btwgame.com/games/mahjong-kitchen) (Mahjong & Card)
 - [Papa's Pancakeria](https://btwgame.com/games/papas-pancakeria) (Cooking)
 - [Multi Level Restaurant](https://btwgame.com/games/multi-level-restaurant) (Idle & Clicker)
 - [Pizza Kitchen Adventures](https://btwgame.com/games/pizza-kitchen-adventures) (Cooking)
 - [Cooking Dishes](https://btwgame.com/games/cooking-dishes) (Cooking)
 - [Rats cooking](https://btwgame.com/games/rats-cooking) (Cooking)
 - [Cooking Tile](https://btwgame.com/games/cooking-tile) (Cooking)
+- [Sweet Shop 3D](https://btwgame.com/games/sweet-shop-3d) (Idle & Clicker)
 - [The Waitress](https://btwgame.com/games/the-waitress) (Cooking)
 - [Papa Louie: When Pizzas Attack](https://btwgame.com/games/papa-louie) (Cooking)
-- [Mom's Diary 2](https://btwgame.com/games/mom-s-diary-2) (Cooking)
+- [Dessert Maker](https://btwgame.com/games/dessert-maker) (Cooking)
 
 ## Classic Papa's Gameria station workflow
 Games like Papa's Donuteria, Papa's Taco Mia, Papa's Scooperia, Papa's Sushiria, and Papa's Bakeria reward multitasking across Order, Cook, and Build stations to earn big tips and upgrades.
