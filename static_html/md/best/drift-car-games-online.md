@@ -10,14 +10,15 @@ Slide sideways through hairpin corners, chain drift multipliers, and tune rear-w
 | Game | Category | Controls |
 | :--- | :--- | :--- |
 | [Drift Escape](https://btwgame.com/games/drift-escape) | Racing | Keyboard / Mouse (in-game) |
+| [Crazy Drift](https://btwgame.com/games/crazy-drift) | Racing | Keyboard / Mouse (in-game) |
 | [Race Clicker: Drift Max](https://btwgame.com/games/race-clicker-drift-max) | Idle & Clicker | Mouse / Tap |
 | [Real Drift World](https://btwgame.com/games/real-drift-world-2) | Racing | Keyboard / Mouse (in-game) |
 | [Burnout Crazy Drift](https://btwgame.com/games/burnout-crazy-drift) | Racing | Keyboard / Mouse (in-game) |
 | [Burnout Drift](https://btwgame.com/games/burnout-drift) | Racing | Keyboard / Mouse (in-game) |
-| [Drift Hunters Pro](https://btwgame.com/games/drift-hunters-pro) | Racing | Keyboard / Mouse (in-game) |
 
 ## Top 36 Picks
 - [Drift Escape](https://btwgame.com/games/drift-escape) (Racing)
+- [Crazy Drift](https://btwgame.com/games/crazy-drift) (Racing)
 - [Race Clicker: Drift Max](https://btwgame.com/games/race-clicker-drift-max) (Idle & Clicker)
 - [Real Drift World](https://btwgame.com/games/real-drift-world-2) (Racing)
 - [Burnout Crazy Drift](https://btwgame.com/games/burnout-crazy-drift) (Racing)
@@ -52,7 +53,6 @@ Slide sideways through hairpin corners, chain drift multipliers, and tune rear-w
 - [Demolition Derby 3](https://btwgame.com/games/demolition-derby-3) (Racing)
 - [Drive Quest](https://btwgame.com/games/drive-quest-car-game) (Racing)
 - [Racing in City](https://btwgame.com/games/racing-in-city) (Racing)
-- [Crazy Grand Prix](https://btwgame.com/games/crazy-grand-prix) (Racing)
 
 ## Realistic 3D drift sims vs arcade one-button drift
 Choose titles like Drift Hunters 2, Drift King, and Burnout Drift 3 for full manual steering, handbrake control, and car upgrades—or pick Drift Boss for instant one-click cornering.

@@ -27,6 +27,8 @@ Turn simple clicks into automated factories, airlines, cinemas, and unstoppable 
 - [Candy Clicker 2](https://btwgame.com/games/candy-clicker-2) (Idle & Clicker)
 - [Idle Vlogger Simulator](https://btwgame.com/games/idle-blogger-simulator) (Idle & Clicker)
 - [Planet Clicker](https://btwgame.com/games/planet-clicker) (Idle & Clicker)
+- [Clock Clicker](https://btwgame.com/games/clock-clicker) (Idle & Clicker)
+- [Idle House Build](https://btwgame.com/games/idle-house-build) (Idle & Clicker)
 - [Race Clicker: Drift Max](https://btwgame.com/games/race-clicker-drift-max) (Idle & Clicker)
 - [Italian Brainrot Clicker](https://btwgame.com/games/italian-brainrot-clicker) (Idle & Clicker)
 - [Paw Clicker](https://btwgame.com/games/paw-clicker) (Idle & Clicker)
@@ -38,6 +40,7 @@ Turn simple clicks into automated factories, airlines, cinemas, and unstoppable 
 - [Corn Tycoon](https://btwgame.com/games/corn-tycoon) (Idle & Clicker)
 - [Idle Zombie Wave: Survivors](https://btwgame.com/games/idle-zombie-wave) (Idle & Clicker)
 - [Idle Dice](https://btwgame.com/games/idle-dice) (Idle & Clicker)
+- [Idle Noob Lumberjack](https://btwgame.com/games/idle-noob-lumberjack) (Idle & Clicker)
 - [Poop Clicker](https://btwgame.com/games/poop-clicker) (Idle & Clicker)
 - [Room Clicker](https://btwgame.com/games/room-clicker) (Idle & Clicker)
 - [Airline Tycoon Idle](https://btwgame.com/games/airline-tycoon-idle) (Idle & Clicker)
@@ -50,9 +53,6 @@ Turn simple clicks into automated factories, airlines, cinemas, and unstoppable 
 - [Idle Planet: Gym Tycoon](https://btwgame.com/games/idle-planet-gym-tycoon) (Idle & Clicker)
 - [Brainrot Clicker](https://btwgame.com/games/brainrot-clicker) (Idle & Clicker)
 - [Capybara Clicker Pro](https://btwgame.com/games/capybara-clicker-pro) (Idle & Clicker)
-- [Idle Mining Empire](https://btwgame.com/games/idle-mining-empire) (Idle & Clicker)
-- [Police Evolution Idle](https://btwgame.com/games/police-evolution-idle) (Parking)
-- [DualForce Idle](https://btwgame.com/games/dualforce-idle) (Tower Defense)
 
 ## Pure clickers vs business management tycoons
 Start with Capybara Clicker, Idle Breakout, or Spacebar Clicker for rapid multiplier dopamine—or manage fleets and venues in Idle Airline Tycoon and Idle Cinema Tycoon.

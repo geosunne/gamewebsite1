@@ -36,6 +36,7 @@ No jump scares, no sweaty leaderboards, and no downloads. This relaxing browser 
 - [CubeCraft: Merge & Battle](https://btwgame.com/games/cubecraft-merge-battle-uxw) (Survival)
 - [Merge Cakes](https://btwgame.com/games/merge-cakes) (Idle & Clicker)
 - [Nuts Puzzle: Sort By Color](https://btwgame.com/games/nuts-puzzle-sort-by-color) (Match & Merge)
+- [Cups - Water Sort Puzzle](https://btwgame.com/games/cups-water-sort-puzzle) (Match & Merge)
 - [Lulu's Fashion World](https://btwgame.com/games/lulu-s-fashion-world) (Beauty)
 - [Color Tap: Coloring by Numbers](https://btwgame.com/games/color-tap-coloring-by-numbers) (Casual)
 - [Labubu Merge](https://btwgame.com/games/labubu-merge) (Strategy)
@@ -44,15 +45,14 @@ No jump scares, no sweaty leaderboards, and no downloads. This relaxing browser 
 - [Angela All Season Fashion](https://btwgame.com/games/angela-all-season-fashion) (Dress Up)
 - [Merge Brainrot](https://btwgame.com/games/merge-brainrot) (Shooter)
 - [BTS Signature Fashion Style](https://btwgame.com/games/bts-signature-fashion-style) (Dress Up)
+- [Merge Army](https://btwgame.com/games/merge-army) (Action)
+- [My Chicken Farm](https://btwgame.com/games/my-chicken-farm) (Idle & Clicker)
 - [BFFs Retro Time Travel Fashion](https://btwgame.com/games/bffs-retro-time-travel-fashion) (Dress Up)
 - [Merge Restaurant](https://btwgame.com/games/merge-restaurant) (Cooking)
 - [Snake Merge: Idle & io Zone](https://btwgame.com/games/snake-merge-idle-io-zone-game) (Idle & Clicker)
+- [New Year's Eve Makeup](https://btwgame.com/games/new-year-s-eve-makeup) (Beauty)
 - [Hotel Rush: Merge Story](https://btwgame.com/games/merge-hotel-dev) (Management)
 - [Monster Makeup 3D](https://btwgame.com/games/monster-makeup-3d) (Beauty)
-- [Farm Family](https://btwgame.com/games/farm-family) (Idle & Clicker)
-- [Cat Girl Fashion Challenge](https://btwgame.com/games/cat-girl-fashion-challenge) (Dress Up)
-- [Shepherd Farm](https://btwgame.com/games/shepherd-farm) (Management)
-- [Coloring by Numbers: Pixel House](https://btwgame.com/games/coloring-by-numbers-pixel-house) (Puzzle)
 
 ## Low-pressure loops designed for unwinding
 Color-sort bottles, cozy merge farms, and creative makeover games give steady visual satisfaction without punishing timers.

@@ -1,7 +1,7 @@
 # Free arcade games | BTW game
 
 Canonical URL: https://btwgame.com/categories/arcade
-Total games in category: 375
+Total games in category: 405
 
 Arcade games are quick to understand, fast to replay, and built around simple goals that feel good in short browser sessions.
 
@@ -23,6 +23,7 @@ Arcade games are quick to understand, fast to replay, and built around simple go
 - [Dalgona Candy Honeycomb Cookie](https://btwgame.com/games/dalgona-candy-honeycomb-cookie-kam)
 - [Fish Eat Getting Big](https://btwgame.com/games/fish-eat-getting-big)
 - [Elemental Merge](https://btwgame.com/games/elemental-merge)
+- [Ninja Hands](https://btwgame.com/games/ninja-hands)
 - [Catch Tiles: Piano Game](https://btwgame.com/games/catch-tiles-piano-game)
 - [Stick War](https://btwgame.com/games/stick-war)
 - [Block Blaster](https://btwgame.com/games/block-puzzle-master)
@@ -31,11 +32,10 @@ Arcade games are quick to understand, fast to replay, and built around simple go
 - [Getting Over It](https://btwgame.com/games/getting-over-it)
 - [Noob Miner 2: Escape From Prison](https://btwgame.com/games/noob-miner-2-escape-form-prison)
 - [Bloons Tower Defense 4](https://btwgame.com/games/bloons-tower-defense-4)
+- [Stickman Archero Fight](https://btwgame.com/games/stickman-archero-fight)
+- [Smile Slime](https://btwgame.com/games/smile-slime)
 - [Idle Vlogger Simulator](https://btwgame.com/games/idle-blogger-simulator)
 - [Jet Rush](https://btwgame.com/games/jet-rush)
-- [City Classic Car Driving: 131](https://btwgame.com/games/city-classic-car-driving-131)
-- [Screw Out: Bolts and Nuts](https://btwgame.com/games/screw-out-bolts-and-nuts)
-- [Mr. Mine](https://btwgame.com/games/mister-mine)
 
 ## Instant-play games
 Arcade games work well when you want a clear objective, quick feedback, and a short round.

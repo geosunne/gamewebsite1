@@ -1,7 +1,7 @@
 # BTW game — Complete Reference for AI Systems
 
 Canonical URL: https://btwgame.com/
-Catalog snapshot: 2,783 free HTML5 browser games across 33 categories.
+Catalog snapshot: 2,983 free HTML5 browser games across 33 categories.
 
 ## Brand & Positioning
 BTW game ('By the way, play!') is an independent free browser-game directory designed for quick play breaks on desktop, Chromebook, and mobile web browsers.
@@ -40,7 +40,7 @@ Featured picks: [Ragdoll Archers](https://btwgame.com/games/ragdoll-archers), [S
 ### Best 5-Minute Quick Browser Games (https://btwgame.com/best/quick-games)
 Built for coffee breaks, study pauses, and waiting rooms: these games teach their controls in under ten seconds and deliver a complete, replayable round in just a few minutes.
 
-Featured picks: [Slice Master](https://btwgame.com/games/slice-master), [Home Flip](https://btwgame.com/games/home-flip), [Geometry Dash Meltdown](https://btwgame.com/games/geometry-dash-meltdown), [Dinosaur Game](https://btwgame.com/games/chrome-dino), [Color Tunnel](https://btwgame.com/games/color-tunnel), [Tunnel Runner](https://btwgame.com/games/tunnel-runner), [Crazy Train Snake](https://btwgame.com/games/train-snake), [Qube 2048](https://btwgame.com/games/qube-2048-elf), [Bounce Return](https://btwgame.com/games/bounce-return-on-the-old-phone), [Red Bounce Ball 5](https://btwgame.com/games/red-bounce-ball-5)
+Featured picks: [Slice Master](https://btwgame.com/games/slice-master), [Home Flip](https://btwgame.com/games/home-flip), [Geometry Dash Meltdown](https://btwgame.com/games/geometry-dash-meltdown), [Lazy Jumper](https://btwgame.com/games/lazy-jumper), [Dinosaur Game](https://btwgame.com/games/chrome-dino), [Paint Shooter](https://btwgame.com/games/paint-shooter), [Color Tunnel](https://btwgame.com/games/color-tunnel), [Tunnel Runner](https://btwgame.com/games/tunnel-runner), [Crazy Train Snake](https://btwgame.com/games/train-snake), [Qube 2048](https://btwgame.com/games/qube-2048-elf)
 
 - **Q: What makes a browser game good for a 5-minute break?** Fast loading, immediate controls, short rounds under three minutes, and instant restart without long login screens.
 - **Q: Which quick game genres work best?** Runner and arcade games give fast reflexes, while puzzle and bubble games offer a calmer reset.
@@ -49,7 +49,7 @@ Featured picks: [Slice Master](https://btwgame.com/games/slice-master), [Home Fl
 ### Best Mobile Browser Games (No App Needed) (https://btwgame.com/best/mobile-browser-games)
 Play directly in Safari or Chrome on iPhone, Android, and tablets without filling up device storage. These picks favor tap, swipe, and drag controls that feel natural on touchscreens.
 
-Featured picks: [TimeWarriors](https://btwgame.com/games/timewarriors), [Idle Cinema Tycoon](https://btwgame.com/games/idle-cinema-tycoon), [Idle Idle Gamedev](https://btwgame.com/games/idle-idle-gamedev), [Idle Space Business Tycoon](https://btwgame.com/games/idle-space-business-tycoon), [Yokai Party](https://btwgame.com/games/yokai-party), [Ragdoll Archers](https://btwgame.com/games/ragdoll-archers), [Count Masters: Stickman Games](https://btwgame.com/games/count-masters-stickman-games), [Geometry Game](https://btwgame.com/games/geometry-dash-online), [Capybara Clicker](https://btwgame.com/games/capybara-clicker), [Classic Sudoku](https://btwgame.com/games/classic-sudoku)
+Featured picks: [TimeWarriors](https://btwgame.com/games/timewarriors), [Idle Cinema Tycoon](https://btwgame.com/games/idle-cinema-tycoon), [Idle Idle Gamedev](https://btwgame.com/games/idle-idle-gamedev), [StartUp Fever](https://btwgame.com/games/startup-fever), [Idle Space Business Tycoon](https://btwgame.com/games/idle-space-business-tycoon), [Discover the City](https://btwgame.com/games/discover-the-city), [Bone Breaker Tycoon](https://btwgame.com/games/bone-breaker-tycoon), [Industry Idle](https://btwgame.com/games/industry-idle), [Yokai Party](https://btwgame.com/games/yokai-party), [Ragdoll Archers](https://btwgame.com/games/ragdoll-archers)
 
 - **Q: Do I need to install anything from the App Store or Google Play?** No. These HTML5 games launch directly inside your mobile web browser with zero app installation.
 - **Q: Do all browser games work identically on every phone?** Not every embed supports portrait mode or older mobile browsers. Check each game's controls and compatibility notes before starting.
@@ -103,7 +103,7 @@ Featured picks: [Color Match](https://btwgame.com/games/color-match-amg), [Piece
 ### Best Free 3D Drift Car Games Online (https://btwgame.com/best/drift-car-games-online)
 Slide sideways through hairpin corners, chain drift multipliers, and tune rear-wheel-drive sports cars right inside your browser. These picks range from realistic 3D tuning sims to one-button arcade drifters.
 
-Featured picks: [Drift Escape](https://btwgame.com/games/drift-escape), [Race Clicker: Drift Max](https://btwgame.com/games/race-clicker-drift-max), [Real Drift World](https://btwgame.com/games/real-drift-world-2), [Burnout Crazy Drift](https://btwgame.com/games/burnout-crazy-drift), [Burnout Drift](https://btwgame.com/games/burnout-drift), [Drift Hunters Pro](https://btwgame.com/games/drift-hunters-pro), [F1 Drift Racer](https://btwgame.com/games/f1-drift-racer), [Crazy Drifter](https://btwgame.com/games/crazy-drifter), [Drift Rider](https://btwgame.com/games/drift-rider), [Drift Fury](https://btwgame.com/games/drift-fury)
+Featured picks: [Drift Escape](https://btwgame.com/games/drift-escape), [Crazy Drift](https://btwgame.com/games/crazy-drift), [Race Clicker: Drift Max](https://btwgame.com/games/race-clicker-drift-max), [Real Drift World](https://btwgame.com/games/real-drift-world-2), [Burnout Crazy Drift](https://btwgame.com/games/burnout-crazy-drift), [Burnout Drift](https://btwgame.com/games/burnout-drift), [Drift Hunters Pro](https://btwgame.com/games/drift-hunters-pro), [F1 Drift Racer](https://btwgame.com/games/f1-drift-racer), [Crazy Drifter](https://btwgame.com/games/crazy-drifter), [Drift Rider](https://btwgame.com/games/drift-rider)
 
 - **Q: What are the best free drift car games to play in a browser?** Top browser drift picks on BTW game include Drift Hunters 2, Drift King, Drift Boss, Burnout Drift 3, and Drift Runner 3D.
 - **Q: What keys are used to drift in browser car games?** Most 3D drift games use WASD or Arrow keys to steer and accelerate, plus Spacebar for the handbrake and C to switch camera views.
@@ -121,7 +121,7 @@ Featured picks: [Truck Driving Simulator Game](https://btwgame.com/games/truck-d
 ### Best 3D Car Stunt & Mega Ramp Games (https://btwgame.com/best/3d-car-stunt-ramp-games)
 Hit boost pads, clear impossible sky loops, and test realistic crash physics in open 3D stunt parks. Every game opens directly in your browser with instant vehicle switching and quick respawns.
 
-Featured picks: [Draw Crash Race](https://btwgame.com/games/draw-crash-race), [Demolition Derby 3](https://btwgame.com/games/demolition-derby-3), [City Car Driving Simulator: Stunt](https://btwgame.com/games/city-car-driving-simulator-ultimate), [Crazy Stunt Cars Multiplayer](https://btwgame.com/games/crazy-stunt-cars-multiplayer), [Derby Crash 4](https://btwgame.com/games/derby-crash-4), [Derby Crash 5](https://btwgame.com/games/derby-crash-5), [Sportcars Crash](https://btwgame.com/games/sportcars-crash), [Derby Crash 3](https://btwgame.com/games/derby-crash-3), [Demolition Derby 2](https://btwgame.com/games/demolition-derby-2), [Derby Crash 2](https://btwgame.com/games/derby-crash-2)
+Featured picks: [Draw Crash Race](https://btwgame.com/games/draw-crash-race), [Demolition Derby 3](https://btwgame.com/games/demolition-derby-3), [City Car Driving Simulator: Stunt](https://btwgame.com/games/city-car-driving-simulator-ultimate), [Stunt Paradise](https://btwgame.com/games/stunt-paradise), [Crazy Stunt Cars Multiplayer](https://btwgame.com/games/crazy-stunt-cars-multiplayer), [Derby Crash 4](https://btwgame.com/games/derby-crash-4), [Derby Crash 5](https://btwgame.com/games/derby-crash-5), [Sportcars Crash](https://btwgame.com/games/sportcars-crash), [Derby Crash 3](https://btwgame.com/games/derby-crash-3), [Demolition Derby 2](https://btwgame.com/games/demolition-derby-2)
 
 - **Q: What are the best free 3D car stunt games online?** Standout picks include Crazy Stunt Cars, Crazy Stunt Cars 2, RCC Stunt Cars, Derby Crash 4, and Mega Lamba Ramp.
 - **Q: Do 3D WebGL car stunt games work on laptops?** Yes. Modern Chrome, Edge, and Safari handle WebGL 3D stunt arenas smoothly when hardware acceleration is enabled.
@@ -139,7 +139,7 @@ Featured picks: [Super Bike The Champion](https://btwgame.com/games/super-bike-t
 ### Best Free Stickman Games Online (https://btwgame.com/best/stickman-games-online)
 Minimalist stick figures make for some of the tightest combat, funniest ragdoll knockouts, and fastest parkour levels on the web. Jump into classic Stick War strategy, 1-4 player arena brawls, and rooftop parkour.
 
-Featured picks: [Count Masters: Stickman Games](https://btwgame.com/games/count-masters-stickman-games), [Stickman Destruction 3 Heroes](https://btwgame.com/games/stickman-destruction-3-heroes), [Stick Epic Fighter](https://btwgame.com/games/stick-epic-fighter), [Stickman Epic](https://btwgame.com/games/stickman-epic), [Stick War](https://btwgame.com/games/stick-war), [Stickman Project](https://btwgame.com/games/stickman-project-bnw), [Stickman Escape School](https://btwgame.com/games/stickman-escape-school), [Stickman World War](https://btwgame.com/games/stickman-world-war), [Stickman History Battle](https://btwgame.com/games/stickman-history-battle), [Stickman Prison: Counter Assault](https://btwgame.com/games/stickman-prison-counter-assault)
+Featured picks: [Count Masters: Stickman Games](https://btwgame.com/games/count-masters-stickman-games), [Stickman Destruction 3 Heroes](https://btwgame.com/games/stickman-destruction-3-heroes), [Stick Epic Fighter](https://btwgame.com/games/stick-epic-fighter), [Stickman Epic](https://btwgame.com/games/stickman-epic), [Stick War](https://btwgame.com/games/stick-war), [Stickman WW2](https://btwgame.com/games/stickman-ww2), [Stickman Project](https://btwgame.com/games/stickman-project-bnw), [Stickman Archero Fight](https://btwgame.com/games/stickman-archero-fight), [Stickman Escape School](https://btwgame.com/games/stickman-escape-school), [Stickman World War](https://btwgame.com/games/stickman-world-war)
 
 - **Q: Can I play Stick War and stickman fighting games without Flash?** Yes. All stickman titles listed on BTW game run as HTML5/WebGL browser embeds with no Flash plugin required.
 - **Q: Are there 2-player stickman games?** Yes—titles such as Stickman Battle 1-4 Players and stickman duel games support shared-keyboard matches with friends.
@@ -175,7 +175,7 @@ Featured picks: [Obby World: Squid Escape](https://btwgame.com/games/obby-world-
 ### Best Papa's Cooking & Restaurant Games (https://btwgame.com/best/papas-cooking-restaurant-games)
 Take customer orders, master grill and fryer timers, and build towering toppings during the lunch rush—all playable in modern browsers without Flash. Features classic Papa's Gameria favorites alongside fast food and bakery sims.
 
-Featured picks: [Papa's Pizzeria](https://btwgame.com/games/papas-pizzeria), [Game Cafe Escape](https://btwgame.com/games/game-cafe-escape), [Papa's Sushiria](https://btwgame.com/games/papas-sushiria), [Papa's Hot Doggeria](https://btwgame.com/games/papas-hot-doggeria), [Papa's Cheeseria](https://btwgame.com/games/papas-cheeseria), [Papa's Bakeria](https://btwgame.com/games/papas-bakeria), [Papa's Pastaria](https://btwgame.com/games/papas-pastaria), [Restaurant Secret Kiss](https://btwgame.com/games/restaurant-secret-kiss), [Bakery Manager: Store Simulator](https://btwgame.com/games/bakery-manage-store-simulator), [Papa's Scooperia](https://btwgame.com/games/papas-scooperia)
+Featured picks: [Internet and Gaming Cafe Simulator](https://btwgame.com/games/internet-gaming-cafe-simulator), [Papa's Pizzeria](https://btwgame.com/games/papas-pizzeria), [Game Cafe Escape](https://btwgame.com/games/game-cafe-escape), [Papa's Sushiria](https://btwgame.com/games/papas-sushiria), [Papa's Hot Doggeria](https://btwgame.com/games/papas-hot-doggeria), [Papa's Cheeseria](https://btwgame.com/games/papas-cheeseria), [Papa's Bakeria](https://btwgame.com/games/papas-bakeria), [Papa's Pastaria](https://btwgame.com/games/papas-pastaria), [Restaurant Secret Kiss](https://btwgame.com/games/restaurant-secret-kiss), [Bakery Manager: Store Simulator](https://btwgame.com/games/bakery-manage-store-simulator)
 
 - **Q: Can I play Papa's cooking games online without Flash?** Yes. BTW game hosts playable browser versions of Papa's Donuteria, Papa's Taco Mia, Papa's Scooperia, Papa's Sushiria, Papa's Bakeria, and more without requiring Adobe Flash.
 - **Q: Do Papa's restaurant games work with just a mouse?** Yes. Every station—taking orders, cooking, slicing, and plating—is controlled smoothly with simple mouse clicks and drags.
@@ -219,7 +219,7 @@ Featured picks: [Block Blast](https://btwgame.com/games/block-blast), [Bubble Bl
 
 ## Categories Directory
 
-### Action (762 games) — https://btwgame.com/categories/action
+### Action (829 games) — https://btwgame.com/categories/action
 Action games on BTW game focus on quick decisions, movement, timing, and short bursts of pressure. Open a game, learn the controls, and jump into a fast browser session.
 Notable titles: Bloxd.io, EvoWars.io, BuildNow GG, Man Runner 2048, Holey.io Battle Royale, Bullet Force.
 
@@ -227,31 +227,31 @@ Notable titles: Bloxd.io, EvoWars.io, BuildNow GG, Man Runner 2048, Holey.io Bat
 Adventure games are about exploring, escaping, solving problems, and discovering what happens next. They fit casual players who want a quick journey with browser-friendly controls.
 Notable titles: Dark Ninja Hanjo, Obby Bike Trials, Craftmine, Mine Clone, Dan the Man, Italian Brainrot Survive Parkour.
 
-### Arcade (375 games) — https://btwgame.com/categories/arcade
+### Arcade (405 games) — https://btwgame.com/categories/arcade
 Arcade games are quick to understand, fast to replay, and built around simple goals that feel good in short browser sessions.
 Notable titles: Space Waves, Traffic Rider, Man Runner 2048, Classic Sudoku, Geometry Jump, 8 Ball Billiards Classic.
 
-### Puzzle (787 games) — https://btwgame.com/categories/puzzle
+### Puzzle (827 games) — https://btwgame.com/categories/puzzle
 Puzzle games give you a slower browser break: match pieces, solve patterns, plan moves, and look for the cleanest answer.
 Notable titles: Thief Puzzle, Classic Sudoku, Words of Wonders, CubeRealm.io, Color Match, Piece of Cake: Merge and Bake.
 
-### Match & Merge (389 games) — https://btwgame.com/categories/match-and-merge
+### Match & Merge (405 games) — https://btwgame.com/categories/match-and-merge
 Match and merge games are about spotting patterns, combining pieces, clearing boards, and building satisfying chains.
 Notable titles: Cubes 2048.io, Man Runner 2048, Words of Wonders, Color Match, Piece of Cake: Merge and Bake, Merge & Construct.
 
-### Mahjong & Card (109 games) — https://btwgame.com/categories/mahjong-and-card
+### Mahjong & Card (115 games) — https://btwgame.com/categories/mahjong-and-card
 Mahjong, solitaire, chess, and card-style games give you slower decisions, clear boards, and familiar rules in the browser.
 Notable titles: 8 Ball Billiards Classic, 8 Ball Pool Billiards Multiplayer, Chess Online Multiplayer, DUO With Friends, Dynamons 12, MemeBattle: What's That Meme?.
 
-### Word & Trivia (54 games) — https://btwgame.com/categories/word-and-trivia
+### Word & Trivia (57 games) — https://btwgame.com/categories/word-and-trivia
 Word and trivia games focus on letters, clues, questions, memory, and quick knowledge checks.
 Notable titles: Guess Their Answer, WorldGuessr Free GeoGuessr, Words of Wonders, Paint the Flag, Volley Random, Impossible Date.
 
-### Racing (423 games) — https://btwgame.com/categories/racing
+### Racing (437 games) — https://btwgame.com/categories/racing
 Racing games are built for speed, clean turns, stunts, traffic runs, and quick restarts. Pick a car, bike, or vehicle game and play instantly.
 Notable titles: Racing Limits, Traffic Rider, Sky Riders, Rally Racer Dirt, Night City Racing, MX Offroad Master.
 
-### Driving (337 games) — https://btwgame.com/categories/driving
+### Driving (344 games) — https://btwgame.com/categories/driving
 Driving games cover cars, trucks, buses, bikes, taxis, traffic runs, drifting, and open vehicle challenges.
 Notable titles: Racing Limits, Traffic Rider, Sky Riders, Night City Racing, MX Offroad Master, Super Star Car.
 
@@ -259,95 +259,95 @@ Notable titles: Racing Limits, Traffic Rider, Sky Riders, Night City Racing, MX 
 Parking games are precise driving challenges where turns, timing, spacing, and careful movement matter.
 Notable titles: Parking Fury 3D: Side Hustle, Offroad Cargo Transport Truck, Crazy Parking Fury, Garage Parking, Big Euro Truck Driving, Monster Truck City Parking.
 
-### Sports (119 games) — https://btwgame.com/categories/sports
+### Sports (120 games) — https://btwgame.com/categories/sports
 Sports games turn familiar rules into quick browser matches, shots, races, and arcade-style competitions.
 Notable titles: Crazy Flips 3D, CG FC 26, Table Tennis World Tour, Free Kick Classic (3D Free Kick), Mini Golf Club, Penalty Shooters 2.
 
-### Soccer (57 games) — https://btwgame.com/categories/soccer
+### Soccer (58 games) — https://btwgame.com/categories/soccer
 Soccer games turn shots, passes, penalties, tournaments, and arcade matches into fast browser play.
 Notable titles: CG FC 26, Free Kick Classic (3D Free Kick), Penalty Shooters 2, Penalty Shooters 3, Soccer Dash, Ragdoll Soccer 2 Players.
 
-### Basketball (33 games) — https://btwgame.com/categories/basketball
+### Basketball (34 games) — https://btwgame.com/categories/basketball
 Basketball games focus on shots, hoops, timing, dunks, arcade matches, and quick scoring challenges.
 Notable titles: Basketball Superstars, Basketball Orbit, Basket Battle, Ragdoll Throw Challenge, Basketball Skills, Basketball Stars.
 
-### Shooter (354 games) — https://btwgame.com/categories/shooter
+### Shooter (380 games) — https://btwgame.com/categories/shooter
 Shooter games focus on aim, awareness, and fast reactions. The best first picks have clear controls and quick rounds.
 Notable titles: Ragdoll Archers, BuildNow GG, Man Runner 2048, Bullet Force, SkillWarz, Planet Smash Destruction.
 
-### Sniper (36 games) — https://btwgame.com/categories/sniper
+### Sniper (37 games) — https://btwgame.com/categories/sniper
 Sniper games slow shooter play down into aim, timing, target selection, and accuracy challenges.
 Notable titles: Sniper Shot: Bullet Time, Sniper Mission, Sniper Assassin - Government Agent, Winter Clash 3D, Sniper Challenge, Shell Shockers.
 
-### Horror (130 games) — https://btwgame.com/categories/horror
+### Horror (158 games) — https://btwgame.com/categories/horror
 Horror games use suspense, monsters, escape routes, haunted spaces, and tense moments for players who want a scarier challenge.
 Notable titles: Man Runner 2048, Sandbox City, Exhibit of Sorrows, Haunted School, Cat and Granny, Horror Tale.
 
-### Survival (310 games) — https://btwgame.com/categories/survival
+### Survival (347 games) — https://btwgame.com/categories/survival
 Survival games focus on staying alive, adapting, fighting hazards, collecting resources, or outlasting enemies.
 Notable titles: Cubes 2048.io, Rally Racer Dirt, Geometry Game, Miniblox, Squid Game Online, Sandbox City.
 
-### Parkour (82 games) — https://btwgame.com/categories/parkour
+### Parkour (83 games) — https://btwgame.com/categories/parkour
 Parkour games focus on jumps, timing, routes, obstacles, and retries. They are ideal when you want movement skill without a long tutorial.
 Notable titles: Bloxd.io, Miniblox, Obby World: Squid Escape, Sniper Shot: Bullet Time, Ninja Parkour Multiplayer, Rooftop Run.
 
-### Obby (26 games) — https://btwgame.com/categories/obby
+### Obby (27 games) — https://btwgame.com/categories/obby
 Obby games are obstacle-course challenges built around jumps, routes, timing, and frequent retries.
-Notable titles: Obby World: Squid Escape, Glove Power, Obby: +1 to Spaceflight Altitude, Obby Bike Trials, Mega Parkour: Obby Escape Run, Geometry Vibes X-Ball.
+Notable titles: Obby World: Squid Escape, Glove Power, Pencil Rush, Obby: +1 to Spaceflight Altitude, Obby Bike Trials, Mega Parkour: Obby Escape Run.
 
-### Platformer (174 games) — https://btwgame.com/categories/platformer
+### Platformer (183 games) — https://btwgame.com/categories/platformer
 Platformer games focus on jumping, routes, hazards, timing, and moving through stages with readable controls.
 Notable titles: Geometry Game, Geometry Jump, Chicken Scream, Obby World: Squid Escape, Escape From Prison Multiplayer, 3D Flight Simulator.
 
-### Runner (189 games) — https://btwgame.com/categories/runner
+### Runner (196 games) — https://btwgame.com/categories/runner
 Runner games are built around movement, dodging, collecting, and quick reactions through a forward-moving challenge.
 Notable titles: Count Masters: Stickman Games, Man Runner 2048, Racing in City, Race Clicker: Tap Tap Game, Catch Tiles: Piano Game, Fashion Challenge: Catwalk Run.
 
-### Simulation (400 games) — https://btwgame.com/categories/simulation
+### Simulation (417 games) — https://btwgame.com/categories/simulation
 Simulation games let you try a role, vehicle, job, or small world. They are good when you want control and discovery instead of constant pressure.
 Notable titles: Racing Limits, Night City Racing, Sandbox City, Stone Grass: Mowing Simulator, CG FC 26, Color Match.
 
-### Management (203 games) — https://btwgame.com/categories/management
+### Management (220 games) — https://btwgame.com/categories/management
 Management games are about running systems, upgrading businesses, serving customers, organizing resources, and making better choices over time.
 Notable titles: Cubes 2048.io, Holey.io Battle Royale, Supermarket Simulator: Store Manager, Piece of Cake: Merge and Bake, Leek Factory Tycoon, EvoWorld.io (FlyOrDie.io).
 
-### Idle & Clicker (313 games) — https://btwgame.com/categories/idle-and-clicker
+### Idle & Clicker (355 games) — https://btwgame.com/categories/idle-and-clicker
 Idle and clicker games turn taps, upgrades, and small choices into steady progress you can check in short sessions.
 Notable titles: Capybara Clicker, Italian Brainrot Clicker Game, Planet Clicker 2, Crusher Clicker, Leek Factory Tycoon, Race Clicker: Tap Tap Game.
 
-### Cooking (53 games) — https://btwgame.com/categories/cooking
+### Cooking (56 games) — https://btwgame.com/categories/cooking
 Cooking games are about timing, orders, recipes, and serving customers. They are playful routine games with clear goals and quick feedback.
 Notable titles: Piece of Cake: Merge and Bake, Papa's Pizzeria, Papa's Sushiria, Papa's Hot Doggeria, Papa's Cheeseria, Papa's Bakeria.
 
-### Dress Up (89 games) — https://btwgame.com/categories/dress-up
+### Dress Up (90 games) — https://btwgame.com/categories/dress-up
 Dress up games focus on outfits, styling, characters, colors, and playful fashion choices.
 Notable titles: Fashion Battle, Fashion Challenge: Catwalk Run, Fashion Famous, New Year Makeup Trends, Fashion Week 2025, Model Wedding.
 
-### Beauty (75 games) — https://btwgame.com/categories/beauty
+### Beauty (77 games) — https://btwgame.com/categories/beauty
 Beauty games cover makeup, salons, nails, spa routines, makeovers, and creative styling.
 Notable titles: Fashion Battle, Penalty Shooters 3, Fashion Challenge: Catwalk Run, Fashion Famous, New Year Makeup Trends, Fashion Week 2025.
 
-### Two Player (163 games) — https://btwgame.com/categories/two-player
+### Two Player (174 games) — https://btwgame.com/categories/two-player
 Two player games are made for shared play, local duels, quick matches, and competitive rounds with simple controls.
 Notable titles: Bloxd.io, Racing Limits, BuildNow GG, Rally Racer Dirt, Miniblox, Night City Racing.
 
-### Multiplayer (251 games) — https://btwgame.com/categories/multiplayer
+### Multiplayer (259 games) — https://btwgame.com/categories/multiplayer
 Multiplayer games focus on shared competition, online arenas, co-op moments, and fast browser rounds.
 Notable titles: Bloxd.io, Racing Limits, EvoWars.io, BuildNow GG, Rally Racer Dirt, Miniblox.
 
-### io Games (21 games) — https://btwgame.com/categories/io-games
+### io Games (22 games) — https://btwgame.com/categories/io-games
 Io games are quick competitive browser games with simple rules and fast restarts. They work well for short sessions and easy sharing.
 Notable titles: EvoWars.io, MiniGiants.io, Agar.io, Stabfish.io, Miniblox io, Void City io.
 
-### Strategy (481 games) — https://btwgame.com/categories/strategy
+### Strategy (516 games) — https://btwgame.com/categories/strategy
 Strategy games ask you to plan, react, defend, build, or choose the next move. They are useful when you want more thinking in a browser game.
 Notable titles: Racing Limits, BuildNow GG, Night City Racing, Thief Puzzle, Sandbox City, Draw Crash Race.
 
-### Tower Defense (97 games) — https://btwgame.com/categories/tower-defense
+### Tower Defense (110 games) — https://btwgame.com/categories/tower-defense
 Tower defense games ask you to place, upgrade, and plan defenses against waves of enemies or hazards.
-Notable titles: Age of Tanks Warriors: TD War, Bloons Tower Defense 4, World Z Defense - Zombie Defense, Kiomet, Tower Swap, TimeWarriors.
+Notable titles: Age of Tanks Warriors: TD War, Stickman WW2, Bloons Tower Defense 4, World Z Defense - Zombie Defense, Kiomet, Funny Battle Simulator.
 
-### Casual (679 games) — https://btwgame.com/categories/casual
+### Casual (733 games) — https://btwgame.com/categories/casual
 Casual games are simple to open, easy to understand, and good for short breaks at home, school, or between tasks.
 Notable titles: Ragdoll Archers, Sky Riders, Count Masters: Stickman Games, Geometry Game, Man Runner 2048, Classic Sudoku.
 

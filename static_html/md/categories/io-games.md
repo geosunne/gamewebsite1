@@ -1,7 +1,7 @@
 # Free io games | BTW game
 
 Canonical URL: https://btwgame.com/categories/io-games
-Total games in category: 21
+Total games in category: 22
 
 Io games are quick competitive browser games with simple rules and fast restarts. They work well for short sessions and easy sharing.
 
@@ -25,6 +25,7 @@ Io games are quick competitive browser games with simple rules and fast restarts
 - [GoBattle.io](https://btwgame.com/games/gobattleio)
 - [SeaDragons.io](https://btwgame.com/games/seadragonsio)
 - [Hexanaut io](https://btwgame.com/games/hexanaut-io)
+- [Dragon Joust (.io)](https://btwgame.com/games/dragon-joust)
 - [Balloons.io](https://btwgame.com/games/balloonsio)
 - [Y Chop.io](https://btwgame.com/games/ychop-io)
 

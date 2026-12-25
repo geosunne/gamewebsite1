@@ -30,6 +30,7 @@ Need a game you can play smoothly with just a mouse or laptop trackpad? Every pi
 - [Diner in the Storm](https://btwgame.com/games/diner-in-the-storm) (Horror)
 - [What's The Difference?](https://btwgame.com/games/what-s-the-difference-online) (Puzzle)
 - [Daily Room Escape](https://btwgame.com/games/daily-room-escape) (Puzzle)
+- [Rooms Home Escape](https://btwgame.com/games/rooms-home-escape) (Puzzle)
 - [Game Cafe Escape](https://btwgame.com/games/game-cafe-escape) (Puzzle)
 - [Room Escape: Strange Case](https://btwgame.com/games/room-escape-strange-case) (Horror)
 - [Geometry Dash Meltdown](https://btwgame.com/games/geometry-dash-meltdown) (Platformer)
@@ -43,16 +44,15 @@ Need a game you can play smoothly with just a mouse or laptop trackpad? Every pi
 - [Hidden Objects](https://btwgame.com/games/hidden-objects) (Puzzle)
 - [Flappy Dunk](https://btwgame.com/games/flappy-dunk) (Basketball)
 - [The White Room](https://btwgame.com/games/the-white-room) (Puzzle)
+- [TRACE](https://btwgame.com/games/trace) (Racing)
 - [Go Escape](https://btwgame.com/games/go-escape-nim) (Puzzle)
 - [Rag Doll](https://btwgame.com/games/rag-doll) (Arcade)
 - [Web Slinging Race](https://btwgame.com/games/web-slinging-race) (Racing)
 - [The White Room 2](https://btwgame.com/games/the-white-room-2) (Puzzle)
 - [Cube Stories: Escape](https://btwgame.com/games/cube-stories-escape) (Puzzle)
+- [Lazy Jumper](https://btwgame.com/games/lazy-jumper) (Arcade)
+- [Bear Haven](https://btwgame.com/games/bear-haven) (Horror)
 - [Big Giant Games (Prison Escape Puzzle)](https://btwgame.com/games/big-giant-games) (Puzzle)
-- [Scary Horror Escape Room](https://btwgame.com/games/scary-horror-escape-room-games) (Horror)
-- [Stormy Kicker](https://btwgame.com/games/stormy-kicker) (Soccer)
-- [Foreign Creature](https://btwgame.com/games/foreign-creature) (Action)
-- [Seeing Things](https://btwgame.com/games/seeing-things) (Horror)
 
 ## Built for trackpads and relaxed desk play
 Whether you are drinking coffee, resting one hand, or browsing on a laptop trackpad, mouse-only games keep every action on a single pointer.

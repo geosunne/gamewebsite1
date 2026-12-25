@@ -1,7 +1,7 @@
 # Free casual games | BTW game
 
 Canonical URL: https://btwgame.com/categories/casual
-Total games in category: 679
+Total games in category: 733
 
 Casual games are simple to open, easy to understand, and good for short breaks at home, school, or between tasks.
 
@@ -34,8 +34,8 @@ Casual games are simple to open, easy to understand, and good for short breaks a
 - [Dalgona Candy Honeycomb Cookie](https://btwgame.com/games/dalgona-candy-honeycomb-cookie-kam)
 - [Fish Eat Getting Big](https://btwgame.com/games/fish-eat-getting-big)
 - [Agar.io](https://btwgame.com/games/agario)
+- [Ninja Hands](https://btwgame.com/games/ninja-hands)
 - [Planet Evolution: Idle Clicker](https://btwgame.com/games/planet-evolution-idle-clicker)
-- [Diep.io](https://btwgame.com/games/diepio)
 
 ## Quick break games
 These games get to the point quickly with simple rules and visible goals.

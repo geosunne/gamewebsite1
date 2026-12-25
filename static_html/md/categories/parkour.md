@@ -1,7 +1,7 @@
 # Free parkour games | BTW game
 
 Canonical URL: https://btwgame.com/categories/parkour
-Total games in category: 82
+Total games in category: 83
 
 Parkour games focus on jumps, timing, routes, obstacles, and retries. They are ideal when you want movement skill without a long tutorial.
 
@@ -14,6 +14,7 @@ Parkour games focus on jumps, timing, routes, obstacles, and retries. They are i
 - [Rooftop Run](https://btwgame.com/games/rooftop-run)
 - [OvO Online](https://btwgame.com/games/ovo-online)
 - [Sprunky Incredibox Mods](https://btwgame.com/games/sprunky-incredibox-mods)
+- [Parkour First-Person](https://btwgame.com/games/parkour-first-person)
 - [Mega Parkour: Obby Escape Run](https://btwgame.com/games/mega-parkour-obby-escape-run)
 - [Italian Brainrot Survive Parkour](https://btwgame.com/games/italian-brainrot-survive-parkour)
 - [Obby Survive Parkour](https://btwgame.com/games/obby-survive-parkour)
@@ -35,7 +36,6 @@ Parkour games focus on jumps, timing, routes, obstacles, and retries. They are i
 - [Pixel Mine Challenge](https://btwgame.com/games/pixel-mine-challenge)
 - [Only Up or Lava](https://btwgame.com/games/only-up-or-lava)
 - [Crazy Parkour](https://btwgame.com/games/crazy-parkour)
-- [Italian Brainrot Bike Rush](https://btwgame.com/games/italian-brainrot-bike-rush)
 
 ## Obby and obstacle games
 Fail, restart, and improve the route through visible platforms and hazards.

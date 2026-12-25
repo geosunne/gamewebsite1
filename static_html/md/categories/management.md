@@ -1,7 +1,7 @@
 # Free management games | BTW game
 
 Canonical URL: https://btwgame.com/categories/management
-Total games in category: 203
+Total games in category: 220
 
 Management games are about running systems, upgrading businesses, serving customers, organizing resources, and making better choices over time.
 
@@ -16,6 +16,7 @@ Management games are about running systems, upgrading businesses, serving custom
 - [Farm Merge Valley](https://btwgame.com/games/farm-merge-valley)
 - [Fill The Fridge](https://btwgame.com/games/fill-the-fridge)
 - [Idle Vlogger Simulator](https://btwgame.com/games/idle-blogger-simulator)
+- [Internet and Gaming Cafe Simulator](https://btwgame.com/games/internet-gaming-cafe-simulator)
 - [Dead Zed](https://btwgame.com/games/dead-zed)
 - [Stickman World War](https://btwgame.com/games/stickman-world-war)
 - [Mr. Mine](https://btwgame.com/games/mister-mine)
@@ -35,7 +36,6 @@ Management games are about running systems, upgrading businesses, serving custom
 - [Idle Inventor](https://btwgame.com/games/idle-inventor)
 - [Supermarket Simulator](https://btwgame.com/games/supermarket-simulator)
 - [Tank Driver Simulator](https://btwgame.com/games/tank-driver-simulator)
-- [Coach Bus Drive Simulator](https://btwgame.com/games/coach-bus-drive-simulator)
 
 ## Build and improve
 Manage shops, farms, restaurants, cities, teams, or other small systems.

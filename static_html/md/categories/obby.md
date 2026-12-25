@@ -1,13 +1,14 @@
 # Free obby games | BTW game
 
 Canonical URL: https://btwgame.com/categories/obby
-Total games in category: 26
+Total games in category: 27
 
 Obby games are obstacle-course challenges built around jumps, routes, timing, and frequent retries.
 
 ## Popular Games
 - [Obby World: Squid Escape](https://btwgame.com/games/obby-world-squid-escape)
 - [Glove Power](https://btwgame.com/games/glove-power)
+- [Pencil Rush](https://btwgame.com/games/pencil-rush)
 - [Obby: +1 to Spaceflight Altitude](https://btwgame.com/games/obby-1-to-spaceflight-altitude)
 - [Obby Bike Trials](https://btwgame.com/games/obby-bike-trials)
 - [Mega Parkour: Obby Escape Run](https://btwgame.com/games/mega-parkour-obby-escape-run)

@@ -38,6 +38,7 @@ Unpredictable momentum, wobbly limbs, and slapstick collisions make ragdoll phys
 - [Block Tech: Epic Sandbox](https://btwgame.com/games/block-tech-epic-sandbox) (Survival)
 - [Funny Ragdoll Wrestlers](https://btwgame.com/games/funny-ragdoll-wrestlers) (Two Player)
 - [Tetris with Physics](https://btwgame.com/games/tetris-with-physics) (Match & Merge)
+- [Flip The Box](https://btwgame.com/games/flip-the-box) (Puzzle)
 - [Flip Bros](https://btwgame.com/games/flip-bros) (Two Player)
 - [Flip The Gun](https://btwgame.com/games/flip-the-gun) (Shooter)
 - [Paper Flip](https://btwgame.com/games/paper-clip) (Puzzle)
@@ -47,12 +48,11 @@ Unpredictable momentum, wobbly limbs, and slapstick collisions make ragdoll phys
 - [Mr. Dude: Online Multiverse Challenge](https://btwgame.com/games/mr-dude-online-multiverse-challenge) (Action)
 - [Punchers](https://btwgame.com/games/punchers) (Two Player)
 - [Volley Random](https://btwgame.com/games/volley-random) (Word & Trivia)
+- [Smile Slime](https://btwgame.com/games/smile-slime) (Shooter)
 - [Playground](https://btwgame.com/games/playground) (Action)
 - [Striker Dummies](https://btwgame.com/games/striker-dummies) (Two Player)
 - [Drunken Duel 2](https://btwgame.com/games/drunken-duel-2) (Two Player)
 - [Rag Doll](https://btwgame.com/games/rag-doll) (Arcade)
-- [Fall Beans](https://btwgame.com/games/fall-beans) (Racing)
-- [Genius Car 2](https://btwgame.com/games/genius-car-2) (Driving)
 
 ## Open chaos sandboxes vs skill-based physics duels
 Experiment freely in Last Play: Ragdoll Sandbox and No Pain No Gain, or test precision timing in Ragdoll Archers and Ragdoll Football 2 Players.

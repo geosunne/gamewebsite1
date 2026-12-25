@@ -1,7 +1,7 @@
 # Free horror games | BTW game
 
 Canonical URL: https://btwgame.com/categories/horror
-Total games in category: 130
+Total games in category: 158
 
 Horror games use suspense, monsters, escape routes, haunted spaces, and tense moments for players who want a scarier challenge.
 
@@ -24,6 +24,8 @@ Horror games use suspense, monsters, escape routes, haunted spaces, and tense mo
 - [Monster Box](https://btwgame.com/games/monster-box-bae)
 - [Haunted School 2](https://btwgame.com/games/haunted-school-2-horror-game)
 - [House of Celestina](https://btwgame.com/games/house-of-celestina)
+- [Monster Life](https://btwgame.com/games/monster-life)
+- [Monster Shooter Apocalypse](https://btwgame.com/games/monster-shooter-apocalypse)
 - [Ghost Sniper](https://btwgame.com/games/ghost-sniper)
 - [Dead Land: Survival](https://btwgame.com/games/dead-land-survival)
 - [Scary Maze](https://btwgame.com/games/scary-maze)
@@ -32,10 +34,8 @@ Horror games use suspense, monsters, escape routes, haunted spaces, and tense mo
 - [Evil Neighbor 2](https://btwgame.com/games/evil-neighbor-2)
 - [Antarctica 88](https://btwgame.com/games/antarctica-88)
 - [Kuzbass Horror](https://btwgame.com/games/kuzbass-horror)
+- [Death Attraction: Horror Game](https://btwgame.com/games/death-attraction-horror-game)
 - [The Prank King](https://btwgame.com/games/prankster-3d)
-- [Five Nights At Freddys](https://btwgame.com/games/five-nights-at-freddys)
-- [Horror Granny](https://btwgame.com/games/horror-granny)
-- [Five Nights at Poppy](https://btwgame.com/games/five-nights-at-poppy)
 
 ## Escape and survive
 Many horror games ask you to avoid danger, explore rooms, and react quickly.
