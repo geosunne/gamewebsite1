@@ -93,12 +93,16 @@ class LongTailMatrixTests(unittest.TestCase):
     def test_sitemap_llms_and_cloudflare_route_budget(self):
         tree = ET.parse(self.root / "sitemap.xml")
         sitemap_urls = {node.text for node in tree.iter() if node.tag.endswith("}loc")}
+        core_tree = ET.parse(self.root / "sitemap-core.xml")
+        core_urls = {node.text for node in core_tree.iter() if node.tag.endswith("}loc")}
         llms_txt = (self.root / "llms.txt").read_text(encoding="utf-8")
         llms_full = (self.root / "llms-full.txt").read_text(encoding="utf-8")
 
+        self.assertLessEqual(len(sitemap_urls), 400)
         for definition in BEST_PAGE_DEFINITIONS:
             url = f"https://btwgame.com/best/{definition['slug']}"
             self.assertIn(url, sitemap_urls)
+            self.assertIn(url, core_urls)
             self.assertIn(url, llms_txt)
             self.assertIn(url, llms_full)
 

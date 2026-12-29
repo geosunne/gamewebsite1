@@ -18,6 +18,7 @@ from generate_static_pages import (
 from import_crazygames_embed_games import build_game_record as crazygames_record
 from import_minigame_embed_games import build_game_record, extract_current_game_chunk
 from serve_static import StaticHTTPRequestHandler
+from update_sitemap import MAX_SITEMAP_GAMES, select_curated_sitemap_games
 
 
 class SourceDataTests(unittest.TestCase):
@@ -119,8 +120,20 @@ class GeneratedCatalogTests(unittest.TestCase):
         self.assertNotIn("https://btwgame.com/404", urls)
         exclusions = json.loads(Path("sitemap_excluded_games.json").read_text())["excluded_games"]
         excluded = {entry["slug"] for entry in exclusions}
-        expected_game_urls = {f"https://btwgame.com/games/{g['slug']}" for g in self.games if g['slug'] not in excluded}
-        self.assertEqual({url for url in urls if urlsplit(url).path.startswith("/games/")}, expected_game_urls)
+        curated_games = select_curated_sitemap_games(self.games, excluded, static_dir=self.root)
+        expected_game_urls = {f"https://btwgame.com/games/{g['slug']}" for g in curated_games}
+        actual_game_urls = {url for url in urls if urlsplit(url).path.startswith("/games/")}
+        self.assertLessEqual(len(actual_game_urls), MAX_SITEMAP_GAMES)
+        self.assertEqual(actual_game_urls, expected_game_urls)
+
+        core_urls = [node.text for node in ET.parse(self.root / "sitemap-core.xml").iter() if node.tag.endswith("}loc")]
+        sub_game_urls = [node.text for node in ET.parse(self.root / "sitemap-games.xml").iter() if node.tag.endswith("}loc")]
+        self.assertEqual(len(core_urls), len(set(core_urls)))
+        self.assertEqual(len(sub_game_urls), len(set(sub_game_urls)))
+        self.assertEqual(set(sub_game_urls), expected_game_urls)
+        self.assertEqual(set(core_urls) | set(sub_game_urls), set(urls))
+        self.assertFalse(set(core_urls) & set(sub_game_urls))
+
         expected_categories = {category["slug"] for category in self.categories}
         self.assertEqual({p.stem for p in (self.root / "categories").glob("*.html")}, expected_categories)
         for game in self.games:
@@ -131,8 +144,10 @@ class GeneratedCatalogTests(unittest.TestCase):
             self.assertEqual(schema["genre"], game["category_name"], game["slug"])
             if game["slug"] in excluded:
                 self.assertNotIn(schema["url"], urls)
-            else:
+            elif schema["url"] in expected_game_urls:
                 self.assertIn(schema["url"], urls)
+            else:
+                self.assertNotIn(schema["url"], urls)
             if game.get("source") in {"crazygames", "minigame"}:
                 self.assertEqual(game["total_plays"], 0)
                 self.assertNotIn("visitor rating", soup.get_text())
