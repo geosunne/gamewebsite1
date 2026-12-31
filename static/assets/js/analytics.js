@@ -91,6 +91,7 @@
         let searchTimer = null;
         let heartbeatInterval = null;
         let visibleElapsedSec = 0;
+        let lastReportedVisibleSec = 0;
         let nextMilestoneIndex = 0;
         let lastSearchSent = '';
         const seenFaqs = new Set();
@@ -175,6 +176,21 @@
             }
         }
 
+        function flushHeartbeatRemainder(ctx) {
+            const remainderSec = visibleElapsedSec - lastReportedVisibleSec;
+            if (remainderSec < 5) return;
+            lastReportedVisibleSec = visibleElapsedSec;
+            track('game_play_heartbeat', {
+                game_slug: ctx.gameSlug,
+                game_name: ctx.gameTitle,
+                game_category: ctx.gameCategory,
+                game_source: ctx.gameSource,
+                elapsed_seconds: visibleElapsedSec,
+                engagement_time_msec: remainderSec * 1000,
+                transport_type: 'beacon',
+            });
+        }
+
         function startVisibleHeartbeat(ctx) {
             if (!enabled || ctx.pageType !== 'game' || !ctx.gameSlug || !milestones.length) return;
             if (heartbeatInterval !== null) return;
@@ -186,12 +202,15 @@
                 while (nextMilestoneIndex < milestones.length && visibleElapsedSec >= milestones[nextMilestoneIndex]) {
                     const milestone = milestones[nextMilestoneIndex];
                     nextMilestoneIndex += 1;
+                    const deltaSec = Math.max(1, milestone - lastReportedVisibleSec);
+                    lastReportedVisibleSec = milestone;
                     track('game_play_heartbeat', {
                         game_slug: ctx.gameSlug,
                         game_name: ctx.gameTitle,
                         game_category: ctx.gameCategory,
                         game_source: ctx.gameSource,
                         elapsed_seconds: milestone,
+                        engagement_time_msec: deltaSec * 1000,
                     });
                 }
                 if (nextMilestoneIndex >= milestones.length) {
@@ -199,7 +218,10 @@
                 }
             }, tickMs);
             if (win && typeof win.addEventListener === 'function') {
-                win.addEventListener('pagehide', stopHeartbeat, { once: true });
+                win.addEventListener('pagehide', () => {
+                    flushHeartbeatRemainder(ctx);
+                    stopHeartbeat();
+                }, { once: true });
             }
         }
 

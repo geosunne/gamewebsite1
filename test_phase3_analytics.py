@@ -233,12 +233,47 @@ assert.deepEqual(
   prodEvents.filter(e => e.name === 'game_play_heartbeat').map(e => e.params.elapsed_seconds),
   [15]
 );
-for (let i = 0; i < 285; i++) intervalFn();
 assert.deepEqual(
-  prodEvents.filter(e => e.name === 'game_play_heartbeat').map(e => e.params.elapsed_seconds),
-  [15, 45, 120, 300]
+  prodEvents.filter(e => e.name === 'game_play_heartbeat').map(e => e.params.engagement_time_msec),
+  [15000]
 );
+for (let i = 0; i < 285; i++) intervalFn();
+const heartbeats = prodEvents.filter(e => e.name === 'game_play_heartbeat');
+assert.deepEqual(heartbeats.map(e => e.params.elapsed_seconds), [15, 45, 120, 300]);
+assert.deepEqual(heartbeats.map(e => e.params.engagement_time_msec), [15000, 30000, 75000, 180000]);
 assert.equal(intervalCleared, true);
+
+// Mid-interval pagehide flushes remainder engagement_time_msec once via beacon
+const flushEvents = [];
+const flushListeners = {};
+let flushTick = null;
+const flushTracker = createTracker({
+  hostname: 'btwgame.com',
+  window: {
+    location: { hostname: 'btwgame.com', pathname: '/games/space-waves' },
+    addEventListener(type, fn) { flushListeners[type] = fn; },
+    setTimeout() { return 1; },
+    clearTimeout() {},
+    setInterval(fn) { flushTick = fn; return 2; },
+    clearInterval() {},
+  },
+  document: {
+    hidden: false,
+    body: { dataset: { pageType: 'game', gameSlug: 'space-waves', gameTitle: 'Space Waves', gameCategory: 'Arcade', gameSource: 'crazygames' } },
+    addEventListener() {},
+    getElementById() { return null; },
+    querySelectorAll() { return []; },
+  },
+  send: (name, params) => flushEvents.push({ name, params }),
+});
+flushTracker.init();
+for (let i = 0; i < 27; i++) flushTick();
+flushListeners['pagehide']();
+flushListeners['pagehide']();
+const flushed = flushEvents.filter(e => e.name === 'game_play_heartbeat');
+assert.deepEqual(flushed.map(e => e.params.elapsed_seconds), [15, 27]);
+assert.deepEqual(flushed.map(e => e.params.engagement_time_msec), [15000, 12000]);
+assert.equal(flushed[1].params.transport_type, 'beacon');
 """
         subprocess.run([node, "-e", script, str(Path("static/assets/js/analytics.js").resolve())], check=True)
 
