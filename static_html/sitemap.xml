@@ -559,12 +559,6 @@
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://btwgame.com/games/8-ball-billiards-classic</loc>
-        <lastmod>2027-01-02</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
         <loc>https://btwgame.com/games/crazy-flips-3d</loc>
         <lastmod>2027-01-02</lastmod>
         <changefreq>weekly</changefreq>
@@ -661,12 +655,6 @@
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://btwgame.com/games/8-ball-pool-billiards-multiplayer</loc>
-        <lastmod>2027-01-02</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
         <loc>https://btwgame.com/games/planet-clicker-2</loc>
         <lastmod>2027-01-02</lastmod>
         <changefreq>weekly</changefreq>
@@ -757,6 +745,12 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://btwgame.com/games/age-of-tanks-warriors-td-war</loc>
+        <lastmod>2027-01-02</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
         <loc>https://btwgame.com/games/jailbreak-hide-or-attack</loc>
         <lastmod>2027-01-02</lastmod>
         <changefreq>weekly</changefreq>
@@ -829,6 +823,12 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://btwgame.com/games/rooftop-run</loc>
+        <lastmod>2027-01-02</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
         <loc>https://btwgame.com/games/stunt-paradise</loc>
         <lastmod>2027-01-02</lastmod>
         <changefreq>weekly</changefreq>
@@ -836,6 +836,12 @@
     </url>
     <url>
         <loc>https://btwgame.com/games/home-flip</loc>
+        <lastmod>2027-01-02</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://btwgame.com/games/geometry-neon-dash-subzero</loc>
         <lastmod>2027-01-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
@@ -1315,12 +1321,6 @@
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://btwgame.com/games/rooftop-run</loc>
-        <lastmod>2027-01-02</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
         <loc>https://btwgame.com/games/ovo-online</loc>
         <lastmod>2027-01-02</lastmod>
         <changefreq>weekly</changefreq>
@@ -1429,6 +1429,12 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://btwgame.com/games/8-ball-billiards-classic</loc>
+        <lastmod>2027-01-02</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
         <loc>https://btwgame.com/games/guess-their-answer</loc>
         <lastmod>2027-01-02</lastmod>
         <changefreq>weekly</changefreq>
@@ -1508,6 +1514,12 @@
     </url>
     <url>
         <loc>https://btwgame.com/games/drive-quest-car-game</loc>
+        <lastmod>2027-01-02</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://btwgame.com/games/8-ball-pool-billiards-multiplayer</loc>
         <lastmod>2027-01-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
@@ -1693,12 +1705,6 @@
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://btwgame.com/games/age-of-tanks-warriors-td-war</loc>
-        <lastmod>2027-01-02</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
         <loc>https://btwgame.com/games/skibidi-toilets-infection</loc>
         <lastmod>2027-01-02</lastmod>
         <changefreq>weekly</changefreq>
@@ -1856,12 +1862,6 @@
     </url>
     <url>
         <loc>https://btwgame.com/games/punchers</loc>
-        <lastmod>2027-01-02</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://btwgame.com/games/geometry-neon-dash-subzero</loc>
         <lastmod>2027-01-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>

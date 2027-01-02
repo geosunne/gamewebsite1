@@ -631,9 +631,10 @@ BEST_PAGE_DEFINITIONS = [
         "verdict_angle": "fast-loading 3D reflex runners and geometric obstacle courses that replicate Slope's speed and instant-restart loop on desktop and Chromebooks",
         "related_categories": ["Runner", "Parkour", "Arcade"],
         "selectors": {
-            "title_regex": [r"\bslope\b", r"\brun\b", r"\bwave\b", r"\btunnel\b", r"\bball\b", r"\brush\b", r"\bsurf", r"\bdash\b"],
+            "title_regex": [r"\bslope\b", r"\brun\b", r"\bwave\b", r"\btunnel\b", r"\brush\b", r"\bsurf", r"\bdash\b", r"geometry"],
             "tags": ["runner", "endless", "avoid", "obstacle", "3d", "arcade", "speed"],
             "categories": ["Runner", "Parkour", "Arcade"],
+            "exclude_regex": [r"billiard", r"\bpool\b", r"soccer", r"basketball", r"2048"],
         },
         "sections": [
             ("What makes a great Slope alternative", "The best games like Slope keep startup under five seconds, pair simple Left/Right or one-button steering with clean visual contrast, and let you restart immediately after a crash."),
@@ -706,9 +707,10 @@ BEST_PAGE_DEFINITIONS = [
         "verdict_angle": "lane-based army strategy, stickman combat, and tower defense browser games with meaningful upgrade trees and zero downloads",
         "related_categories": ["Strategy", "Tower Defense", "Action", "Shooter"],
         "selectors": {
-            "title_regex": [r"stick", r"\bwar\b", r"clash", r"archer", r"kingdom", r"defense", r"army", r"battle", r"castle"],
-            "tags": ["stickman", "strategy", "tower defense", "war", "battle", "upgrade"],
+            "title_regex": [r"stick", r"\bwar\b", r"clash", r"archer", r"kingdom", r"defense", r"army", r"castle"],
+            "tags": ["stickman", "strategy", "tower defense", "war", "upgrade"],
             "categories": ["Strategy", "Tower Defense"],
+            "exclude_regex": [r"battle royale", r"holey"],
         },
         "sections": [
             ("Economy, unit counters, and direct control", "Great Stick War alternatives balance gold/resource generation with unit counters—letting you combine front-line tanks, ranged archers, and base upgrades."),
@@ -756,9 +758,10 @@ BEST_PAGE_DEFINITIONS = [
         "verdict_angle": "one-button precision platformers and wave-mode reflex games with zero-lag restarts and escalating stage difficulty",
         "related_categories": ["Platformer", "Arcade", "Runner", "Parkour"],
         "selectors": {
-            "title_regex": [r"geometry", r"geometr", r"wave", r"dash", r"jump", r"neon", r"cube", r"spike", r"run 3"],
+            "title_regex": [r"geometry", r"geometr", r"wave", r"dash", r"jump", r"neon", r"spike", r"run 3"],
             "tags": ["platformer", "one button", "rhythm", "avoid", "obstacle", "arcade"],
             "categories": ["Platformer", "Arcade", "Runner"],
+            "exclude_regex": [r"2048", r"billiard", r"\bpool\b"],
         },
         "sections": [
             ("Why wave and one-button games scratch the same itch", "Space Waves and Geometry Jump isolate the purest timing mechanics—micro-taps, spike jumps, and beat-synced obstacles—so every failed attempt resets in under a second."),
