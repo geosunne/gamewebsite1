@@ -3,6 +3,9 @@
 Canonical URL: https://btwgame.com/best/free-solitaire-and-mahjong-games
 Focus topic: free solitaire and mahjong games online no download
 
+## Quick Verdict (TL;DR)
+Quick Verdict: Start with Mahjongg Solitaire, Mahjong Unlimited, and Solitaire Classic for free HTML5 best free solitaire & mahjong games online that launch instantly in desktop, Chromebook, and mobile browsers with no download. Every title on this page (36 curated picks) runs free in-browser with no BTW game account or installer required.
+
 Enjoy timeless card and tile classics right in your browser with readable layouts and zero clutter. Switch between Klondike Solitaire, FreeCell, Spider-style stacks, and classic Mahjong Solitaire tile boards.
 
 ## Quick Comparison (Top 6 Picks)

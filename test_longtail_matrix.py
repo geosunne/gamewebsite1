@@ -6,6 +6,7 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 
+from flagship_game_guides import FLAGSHIP_GAME_GUIDES
 from longtail_matrix import BEST_PAGE_DEFINITIONS, PILLAR_META
 
 
@@ -15,7 +16,7 @@ class LongTailMatrixTests(unittest.TestCase):
         cls.root = Path("static_html")
 
     def test_all_23_longtail_best_pages_and_markdown_mirrors_exist(self):
-        self.assertGreaterEqual(len(BEST_PAGE_DEFINITIONS), 23)
+        self.assertGreaterEqual(len(BEST_PAGE_DEFINITIONS), 30)
         seen_titles = set()
         seen_h1s = set()
 
@@ -41,6 +42,10 @@ class LongTailMatrixTests(unittest.TestCase):
             self.assertLessEqual(len(desc), 160, f"Meta desc too long on {slug}: {desc}")
             self.assertGreaterEqual(len(soup.select(".games-grid .game-card")), 24, slug)
 
+            verdict = soup.select_one("section.quick-verdict")
+            self.assertIsNotNone(verdict, f"Missing Quick Verdict on {slug}")
+            self.assertIn("Quick Verdict:", verdict.get_text(), slug)
+
             table = soup.select_one("table.picks-table")
             self.assertIsNotNone(table, f"Missing Top Picks comparison table on {slug}")
             self.assertEqual(len(table.select("tbody tr")), 6, slug)
@@ -50,8 +55,20 @@ class LongTailMatrixTests(unittest.TestCase):
             self.assertTrue({"CollectionPage", "ItemList", "BreadcrumbList", "FAQPage"}.issubset(types), slug)
 
             md_text = md_path.read_text(encoding="utf-8")
+            self.assertIn("## Quick Verdict (TL;DR)", md_text, slug)
             self.assertIn("## Quick Comparison (Top 6 Picks)", md_text, slug)
             self.assertIn(f"https://btwgame.com/best/{slug}", md_text, slug)
+
+    def test_flagship_game_strategy_guides_rendered(self):
+        self.assertGreaterEqual(len(FLAGSHIP_GAME_GUIDES), 25)
+        for slug in FLAGSHIP_GAME_GUIDES:
+            html_path = self.root / "games" / f"{slug}.html"
+            self.assertTrue(html_path.is_file(), f"Missing flagship game page {slug}")
+            soup = BeautifulSoup(html_path.read_text(encoding="utf-8"), "html.parser")
+            guide = soup.select_one("section.flagship-guide")
+            self.assertIsNotNone(guide, f"Missing flagship guide on {slug}")
+            self.assertEqual(len(guide.select(".features-list li")), 3, slug)
+            self.assertGreaterEqual(len(guide.select(".flagship-alt-list a")), 2, slug)
 
     def test_bidirectional_internal_linking_across_home_categories_and_games(self):
         # 1. Homepage groups all 23 long-tail collections into 3 pillars

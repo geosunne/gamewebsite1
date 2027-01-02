@@ -25,6 +25,11 @@ PILLAR_META = {
         "eyebrow": "Topic guide",
         "description": "Evergreen long-tail hubs for escape rooms, Papa's cooking games, solitaire, mahjong, logic brain teasers, clickers, and match-3.",
     },
+    "alternatives": {
+        "label": "Games Like Popular Hits",
+        "eyebrow": "Alternatives guide",
+        "description": "Handpicked free HTML5 browser alternatives to Slope, Papa's Pizzeria, Bloxd.io, Stick War, Drift Hunters, Geometry Dash, and 2048.",
+    },
 }
 
 BEST_PAGE_DEFINITIONS = [
@@ -466,7 +471,8 @@ BEST_PAGE_DEFINITIONS = [
         "title": "Best Prison Escape & Escape Room Games",
         "description": "Play 70+ free prison escape, escape room, and obby breakout browser games on BTW game—solve clues, dodge guards, and break out with no download.",
         "h1": "Best free prison escape and escape room browser games",
-        "intro": "Outsmart patrol guards, hunt hidden keys, and clear high-stakes obby obstacle courses to reach freedom. This hub combines classic point-and-click room escapes with fast 3D prison breakouts.",
+        "intro": "Outsmart patrol guards, hunt hidden keys, and clear high-stakes obby obstacle courses to reach freedom. This hub combines classic point-and-click room escapes with fast 3D prison breakouts and 2-player jail escapes.",
+        "verdict_angle": "free prison break, jail escape, 2-player breakout, and clue-hunting escape room games that launch directly in desktop and Chromebook browsers",
         "related_categories": ["Adventure", "Puzzle", "Obby", "Horror", "Parkour"],
         "selectors": {
             "title_regex": [r"\bescape\b", r"\bjailbreak\b", r"\bprison\b"],
@@ -611,9 +617,207 @@ BEST_PAGE_DEFINITIONS = [
             ("Which match-3 games are best for short 5-minute breaks?", "Bubble Woods (60-second rounds), Bubble Shooter Pop, and Block Blast deliver quick, replayable score chases."),
         ],
     },
+    # ------------------------------------------------------------------
+    # Pillar 4: Games Like Popular Hits (7 high-intent alternative hubs)
+    # ------------------------------------------------------------------
+    {
+        "slug": "games-like-slope",
+        "pillar": "alternatives",
+        "target_keyword": "games like slope and run 3 unblocked browser",
+        "title": "Best Games Like Slope & Run 3 Online",
+        "description": "Play free browser games like Slope and Run 3 on BTW game—fast 3D reflex runners, neon ball rollers, and instant-restart HTML5 tunnels with no download.",
+        "h1": "Best games like Slope and Run 3 online",
+        "intro": "Love the high-speed neon reflex rush of Slope and Run 3? These free HTML5 browser runners deliver instant restarts, tight keyboard steering, and escalating obstacle tunnels with zero download.",
+        "verdict_angle": "fast-loading 3D reflex runners and geometric obstacle courses that replicate Slope's speed and instant-restart loop on desktop and Chromebooks",
+        "related_categories": ["Runner", "Parkour", "Arcade"],
+        "selectors": {
+            "title_regex": [r"\bslope\b", r"\brun\b", r"\bwave\b", r"\btunnel\b", r"\bball\b", r"\brush\b", r"\bsurf", r"\bdash\b"],
+            "tags": ["runner", "endless", "avoid", "obstacle", "3d", "arcade", "speed"],
+            "categories": ["Runner", "Parkour", "Arcade"],
+        },
+        "sections": [
+            ("What makes a great Slope alternative", "The best games like Slope keep startup under five seconds, pair simple Left/Right or one-button steering with clean visual contrast, and let you restart immediately after a crash."),
+            ("Choosing between 3D tunnels and 2D reflex runners", "Pick Run 3 or 3D ball runners for depth perception and gravity flips, or jump into Space Waves and Geometry Dash when you want strict one-button rhythm precision."),
+        ],
+        "faq": [
+            ("What are the best free browser games like Slope?", "Run 3, Space Waves, Geometry Dash, and fast-paced 3D ball and tunnel runners on BTW game deliver the closest high-speed reflex feel with zero downloads."),
+            ("Do these Slope alternatives work on school Chromebooks?", "Yes, all picks run in standard HTML5 browser embeds without installers, though access still depends on local school network rules."),
+            ("Can I play games like Slope with just arrow keys or one hand?", "Most runner and wave alternatives here use Left/Right arrows, A/D, or single-button Spacebar/mouse controls."),
+        ],
+    },
+    {
+        "slug": "games-like-papas-pizzeria",
+        "pillar": "alternatives",
+        "target_keyword": "games like papas pizzeria free online cooking",
+        "title": "Best Games Like Papa's Pizzeria Online",
+        "description": "Play free browser games like Papa's Pizzeria on BTW game—Papa Louie sequels, burger and bakery time-management sims, and cozy restaurant games.",
+        "h1": "Best games like Papa's Pizzeria online",
+        "intro": "Craving the multi-station order juggling of Papa's Pizzeria? Play official-style Papa's sequels plus free browser restaurant, bakery, and food-truck time-management games right in your tab.",
+        "verdict_angle": "mouse-friendly multi-station cooking and restaurant time-management games with clear order tickets, upgrade loops, and no Flash required",
+        "related_categories": ["Cooking", "Simulation", "Casual"],
+        "selectors": {
+            "title_regex": [r"papa'?s", r"\bpizza\b", r"\bburger\b", r"\bcook", r"\bchef\b", r"\bbaker", r"\bcafe\b", r"\brestaurant", r"\bdonut", r"\bsushi\b"],
+            "tags": ["cooking", "food", "restaurant", "time management", "papa", "serving"],
+            "categories": ["Cooking", "Simulation"],
+        },
+        "sections": [
+            ("Why players love Papa's-style cooking games", "Taking orders, prepping toppings, watching timers, and earning tips for shop upgrades creates a satisfying rhythm that works effortlessly with just a mouse."),
+            ("Start with Papa Louie sequels, then branch out", "Begin with Papa's Donuteria and Papa's Freezeria for the closest multi-station feel, then try burger shops, sushi bars, and cafe tycoon sims."),
+        ],
+        "faq": [
+            ("Which browser games are most similar to Papa's Pizzeria?", "Papa's Donuteria, Papa's Freezeria, and browser restaurant time-management games on BTW game share the exact order-prep-serve-upgrade loop."),
+            ("Do Papa's cooking alternatives still need Flash?", "No. Every cooking game listed on BTW game runs in modern HTML5 without Flash plugins."),
+            ("Can I play these cooking games with only a mouse or trackpad?", "Yes. Virtually all cooking and restaurant sims in this collection are designed for point-and-click mouse or touch controls."),
+        ],
+    },
+    {
+        "slug": "games-like-bloxd-io",
+        "pillar": "alternatives",
+        "target_keyword": "games like bloxd io and minecraft in browser",
+        "title": "Best Games Like Bloxd.io & Minecraft Online",
+        "description": "Play free browser games like Bloxd.io and Minecraft on BTW game—voxel building, multiplayer survival, parkour lobbies, and instant-play .io worlds.",
+        "h1": "Best games like Bloxd.io and Minecraft online",
+        "intro": "Want voxel crafting, BedWars, island survival, or instant multiplayer lobbies without installing a launcher? These free HTML5 games like Bloxd.io open straight in your browser.",
+        "verdict_angle": "no-download multiplayer survival, voxel building, and .io arena games that run smoothly on standard desktop and Chromebook browsers",
+        "related_categories": ["Survival", "IO Games", "Adventure", "Parkour"],
+        "selectors": {
+            "title_regex": [r"bloxd", r"craft", r"voxel", r"mine", r"tribal", r"surviv", r"\.io\b", r"\bio$"],
+            "tags": ["minecraft", "voxel", "survival", "multiplayer", "io", "crafting", "sandbox"],
+            "categories": ["Survival", "IO Games", "Adventure"],
+        },
+        "sections": [
+            ("Instant voxel & survival worlds without launchers", "Browser survival and .io sandboxes skip multi-gigabyte updates so you can jump into gathering, building, or PvP matches with friends in seconds."),
+            ("Survival crafting vs. fast PvP arenas", "Choose Tribals.io and voxel survival games for longer base-building sessions, or Smash Karts and .io brawlers when you only have 5 minutes."),
+        ],
+        "faq": [
+            ("What are the best free browser games like Bloxd.io?", "Tribals.io, voxel crafting sandboxes, multiplayer .io survival games, and parkour lobbies on BTW game offer the closest instant-play experience."),
+            ("Do I need a Minecraft account or download to play?", "No. Every pick runs directly in your web browser with zero desktop installer required from BTW game."),
+            ("Which Bloxd.io alternatives run best on a Chromebook?", "Lightweight .io survival and parkour games with adjustable render distance run smoothest on school or budget Chromebooks."),
+        ],
+    },
+    {
+        "slug": "games-like-stick-war",
+        "pillar": "alternatives",
+        "target_keyword": "games like stick war free browser strategy",
+        "title": "Best Games Like Stick War Online",
+        "description": "Play free browser games like Stick War on BTW game—stickman army battles, lane strategy, archery duels, and tower defense games with no download.",
+        "h1": "Best games like Stick War online",
+        "intro": "Enjoy commanding stickman armies, upgrading archers and spearmen, and defending your base? These free HTML5 games like Stick War combine tactical wave battles with snappy browser controls.",
+        "verdict_angle": "lane-based army strategy, stickman combat, and tower defense browser games with meaningful upgrade trees and zero downloads",
+        "related_categories": ["Strategy", "Tower Defense", "Action", "Shooter"],
+        "selectors": {
+            "title_regex": [r"stick", r"\bwar\b", r"clash", r"archer", r"kingdom", r"defense", r"army", r"battle", r"castle"],
+            "tags": ["stickman", "strategy", "tower defense", "war", "battle", "upgrade"],
+            "categories": ["Strategy", "Tower Defense"],
+        },
+        "sections": [
+            ("Economy, unit counters, and direct control", "Great Stick War alternatives balance gold/resource generation with unit counters—letting you combine front-line tanks, ranged archers, and base upgrades."),
+            ("From army RTS to physics stickman combat", "Play Tiny Clash and tower defense games for tactical lane control, or jump into Ragdoll Archers when you want direct bow-and-arrow skill shots."),
+        ],
+        "faq": [
+            ("What are the best free browser games like Stick War?", "Tiny Clash, Ragdoll Archers, stickman battle games, and lane-based tower defense titles on BTW game capture the same tactical progression loop."),
+            ("Are these Stick War alternatives playable with just a mouse?", "Yes. Most strategy, squad-merging, and tower defense games in this collection play comfortably with mouse-only controls."),
+            ("Do these strategy games save campaign progress?", "Most HTML5 strategy games store campaign progress in local browser storage on the same device."),
+        ],
+    },
+    {
+        "slug": "games-like-drift-hunters",
+        "pillar": "alternatives",
+        "target_keyword": "games like drift hunters 3d browser car",
+        "title": "Best Games Like Drift Hunters Online",
+        "description": "Play free browser games like Drift Hunters on BTW game—3D drift simulators, highway racers, car tuning games, and one-button drifting with no download.",
+        "h1": "Best games like Drift Hunters online",
+        "intro": "Looking for realistic 3D tire smoke, rear-wheel drifting, and unlockable cars right in Chrome? These free HTML5 games like Drift Hunters cover track drifting, highway racing, and city sandboxes.",
+        "verdict_angle": "3D browser drifting, highway racing, and stunt-driving titles with responsive keyboard handling and upgradeable garages",
+        "related_categories": ["Racing", "Driving"],
+        "selectors": {
+            "title_regex": [r"drift", r"racing", r"driver", r"car", r"highway", r"rally", r"turbo", r"gt\b", r"speed"],
+            "tags": ["drift", "car", "racing", "driving", "3d", "tuning"],
+            "categories": ["Racing", "Driving"],
+        },
+        "sections": [
+            ("Sim-style drifting vs. arcade speed", "Pick Racing Limits and Real City Driver for high-speed traffic weaving and open-city stunts, or Drift Boss for one-button isometric cornering."),
+            ("Tips for smoother 3D browser driving", "Enable hardware acceleration in Chrome or Edge and tap Spacebar briefly to initiate drifts rather than holding handbrake through the whole corner."),
+        ],
+        "faq": [
+            ("What are the closest browser games to Drift Hunters?", "Racing Limits, Real City Driver, Drift Boss, and 3D street-drifting titles on BTW game offer the best mix of car upgrades and responsive handling."),
+            ("Do these 3D driving games require a graphics card?", "No dedicated GPU is required—modern Chrome, Edge, or Safari with WebGL enabled runs them directly in the tab."),
+            ("Which Drift Hunters alternative works best with one hand?", "Drift Boss uses a single mouse button or Spacebar, making it the easiest one-hand drifting pick."),
+        ],
+    },
+    {
+        "slug": "games-like-geometry-dash",
+        "pillar": "alternatives",
+        "target_keyword": "games like geometry dash free online platformer",
+        "title": "Best Games Like Geometry Dash Online",
+        "description": "Play free browser games like Geometry Dash on BTW game—one-button rhythm platformers, neon wave challenges, and fast-retry HTML5 obstacle courses.",
+        "h1": "Best games like Geometry Dash online",
+        "intro": "Hooked on Geometry Dash's instant-retry precision and one-button timing? These free HTML5 rhythm platformers, wave dodgers, and spike-jumping gauntlets launch immediately in your browser.",
+        "verdict_angle": "one-button precision platformers and wave-mode reflex games with zero-lag restarts and escalating stage difficulty",
+        "related_categories": ["Platformer", "Arcade", "Runner", "Parkour"],
+        "selectors": {
+            "title_regex": [r"geometry", r"geometr", r"wave", r"dash", r"jump", r"neon", r"cube", r"spike", r"run 3"],
+            "tags": ["platformer", "one button", "rhythm", "avoid", "obstacle", "arcade"],
+            "categories": ["Platformer", "Arcade", "Runner"],
+        },
+        "sections": [
+            ("Why wave and one-button games scratch the same itch", "Space Waves and Geometry Jump isolate the purest timing mechanics—micro-taps, spike jumps, and beat-synced obstacles—so every failed attempt resets in under a second."),
+            ("Keyboard vs. mouse timing", "Many desktop players find Spacebar or Up Arrow slightly crisper than a laptop trackpad for rapid consecutive jumps."),
+        ],
+        "faq": [
+            ("What is the best free browser game like Geometry Dash?", "Space Waves, Geometry Jump, and Run 3 on BTW game deliver the closest one-button precision and instant-restart platforming."),
+            ("Can I play these Geometry Dash alternatives on mobile?", "Yes. One-button tap controls translate naturally to phone and tablet touchscreens."),
+            ("Do I need to download anything to play?", "No. All picks launch directly inside your browser via HTML5 with no installer."),
+        ],
+    },
+    {
+        "slug": "games-like-2048",
+        "pillar": "alternatives",
+        "target_keyword": "games like 2048 free number merge puzzle",
+        "title": "Best Games Like 2048 & Number Merge Online",
+        "description": "Play free browser games like 2048 on BTW game—number merging, tile sliders, Sudoku, and minimalist brain puzzles with zero timers and no download.",
+        "h1": "Best games like 2048 and number merge puzzles",
+        "intro": "Love the clean, untimed spatial strategy of 2048? These free HTML5 number-merging, tile-sliding, and logic puzzles offer calm, mute-friendly brain breaks right in your browser.",
+        "verdict_angle": "untimed, mute-friendly number merge, tile-matching, and grid logic puzzles that play smoothly with arrow keys or one-hand mouse/touch",
+        "related_categories": ["Match & Merge", "Puzzle", "Mahjong & Card"],
+        "selectors": {
+            "title_regex": [r"2048", r"merge", r"number", r"sudoku", r"block", r"tile", r"match", r"tetris", r"hexa", r"sort"],
+            "tags": ["merge", "puzzle", "math", "logic", "numbers", "block", "match 3"],
+            "categories": ["Match & Merge", "Puzzle"],
+        },
+        "sections": [
+            ("Minimalist rules, deep replayability", "Like 2048, the best grid and merge puzzles take five seconds to learn but reward forward planning, corner discipline, and clean board management."),
+            ("Great for quiet study or office breaks", "Zero sudden sound effects and untimed turns make number-merge, Sudoku, and block-fitting puzzles easy to pause at any moment."),
+        ],
+        "faq": [
+            ("What are the best free browser games like 2048?", "Number-merge sliders, block puzzles, Classic Sudoku, and Mahjongg Solitaire on BTW game offer the same clean, untimed logic satisfaction."),
+            ("Can I play these 2048 alternatives on my phone?", "Yes. Swipe and tap controls make grid-merge and logic puzzles ideal for mobile browsers."),
+            ("Are these puzzles free and ad-light?", "Yes, every puzzle opens free in the browser without requiring a BTW game account or download."),
+        ],
+    },
 ]
 
 GEO_STATIC_PAGES = TRUST_STATIC_PAGES + [f"/best/{item['slug']}" for item in BEST_PAGE_DEFINITIONS]
+
+
+def build_quick_verdict(definition, selected_games):
+    """Build a concise, citation-ready TL;DR verdict naming Top 3 verified picks."""
+    top_titles = [
+        str(game.get("title") or "").strip()
+        for game in (selected_games or [])[:3]
+        if str(game.get("title") or "").strip()
+    ]
+    angle = definition.get("verdict_angle") or f"free HTML5 {definition['title'].lower()} that launch instantly in desktop, Chromebook, and mobile browsers with no download"
+    if len(top_titles) >= 3:
+        picks_phrase = f"{top_titles[0]}, {top_titles[1]}, and {top_titles[2]}"
+    elif top_titles:
+        picks_phrase = " and ".join(top_titles)
+    else:
+        picks_phrase = "our top verified picks below"
+    return (
+        f"Quick Verdict: Start with {picks_phrase} for {angle}. "
+        f"Every title on this page ({len(selected_games)} curated picks) runs free in-browser with no BTW game account or installer required."
+    )
 
 BEST_PAGE_BY_SLUG = {item["slug"]: item for item in BEST_PAGE_DEFINITIONS}
 

@@ -53,6 +53,13 @@ BTW game ('By the way, play!') catalogs 2,983 free browser games across 33 categ
 - [Best Brain Teaser & Logic Puzzle Games](https://btwgame.com/best/brain-teaser-logic-puzzle-games): Challenge your mind with free brain teaser, logic, chess, word, and math puzzle browser games on BTW game—smart daily workouts with no download.
 - [Best Free Idle Clicker & Tycoon Games](https://btwgame.com/best/idle-clicker-tycoon-games): Build empires and watch numbers climb in 150+ free idle clicker and tycoon browser games on BTW game—play Capybara Clicker, Idle Breakout, and more.
 - [Best Bubble Shooter & Match-3 Games Online](https://btwgame.com/best/bubble-shooter-and-match-3-games): Pop colorful chains and clear tile boards in 100+ free bubble shooter, match-3, and block blast browser games on BTW game with instant no-download play.
+- [Best Games Like Slope & Run 3 Online](https://btwgame.com/best/games-like-slope): Play free browser games like Slope and Run 3 on BTW game—fast 3D reflex runners, neon ball rollers, and instant-restart HTML5 tunnels with no download.
+- [Best Games Like Papa's Pizzeria Online](https://btwgame.com/best/games-like-papas-pizzeria): Play free browser games like Papa's Pizzeria on BTW game—Papa Louie sequels, burger and bakery time-management sims, and cozy restaurant games.
+- [Best Games Like Bloxd.io & Minecraft Online](https://btwgame.com/best/games-like-bloxd-io): Play free browser games like Bloxd.io and Minecraft on BTW game—voxel building, multiplayer survival, parkour lobbies, and instant-play .io worlds.
+- [Best Games Like Stick War Online](https://btwgame.com/best/games-like-stick-war): Play free browser games like Stick War on BTW game—stickman army battles, lane strategy, archery duels, and tower defense games with no download.
+- [Best Games Like Drift Hunters Online](https://btwgame.com/best/games-like-drift-hunters): Play free browser games like Drift Hunters on BTW game—3D drift simulators, highway racers, car tuning games, and one-button drifting with no download.
+- [Best Games Like Geometry Dash Online](https://btwgame.com/best/games-like-geometry-dash): Play free browser games like Geometry Dash on BTW game—one-button rhythm platformers, neon wave challenges, and fast-retry HTML5 obstacle courses.
+- [Best Games Like 2048 & Number Merge Online](https://btwgame.com/best/games-like-2048): Play free browser games like 2048 on BTW game—number merging, tile sliders, Sudoku, and minimalist brain puzzles with zero timers and no download.
 
 ## Categories
 - [Action](https://btwgame.com/categories/action)

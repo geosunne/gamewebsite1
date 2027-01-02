@@ -17,10 +17,12 @@ from urllib.parse import quote, urlparse
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from catalog_quality import clean_source_text, normalize_source_metrics, catalog_popularity, source_rating, has_blocked_embed, apply_catalog_provenance, catalog_datetime, merge_catalog_record
+from flagship_game_guides import FLAGSHIP_GAME_GUIDES
 from longtail_matrix import (
     BEST_PAGE_DEFINITIONS,
     GEO_STATIC_PAGES,
     PILLAR_META,
+    build_quick_verdict,
     collections_for_category,
     collections_for_game,
     select_collection_games,
@@ -2457,6 +2459,7 @@ def generate_best_page(definition, games):
             ("Best Games", f"{SITE_URL}{canonical_path}"),
         ],
     )
+    quick_verdict_text = build_quick_verdict(definition, selected_games)
     return f'''<!DOCTYPE html>
 <html lang="en">
 {render_head(f'{definition["title"]} | BTW game', definition["description"], canonical_path, SOCIAL_IMAGE, extra_jsonld)}
@@ -2473,6 +2476,9 @@ def generate_best_page(definition, games):
                         <p class="section-note">{html_escape(definition["intro"])}</p>
                     </div>
                     <span class="results-count">{len(selected_games)} picks</span>
+                </section>
+                <section class="quick-verdict" aria-label="Quick Verdict">
+                    <p>{html_escape(quick_verdict_text)}</p>
                 </section>
                 <section class="games-section">
                     <div class="games-grid">{cards}</div>
@@ -2746,8 +2752,11 @@ def generate_llms_full_txt(games, output_dir="static_html"):
     ]
     for definition in BEST_PAGE_DEFINITIONS:
         picks = select_best_games(games, definition)[:10]
+        verdict = build_quick_verdict(definition, select_best_games(games, definition))
         lines.extend([
             f"### {definition['title']} ({SITE_URL}/best/{definition['slug']})",
+            verdict,
+            "",
             definition["intro"],
             "",
             "Featured picks: " + ", ".join(
@@ -2865,11 +2874,15 @@ def generate_markdown_mirrors(games, output_dir="static_html"):
     # 4. Best pages markdown
     for definition in BEST_PAGE_DEFINITIONS:
         picks = select_best_games(games, definition)
+        verdict = build_quick_verdict(definition, picks)
         best_lines = [
             f"# {definition['h1']} | BTW game",
             "",
             f"Canonical URL: {SITE_URL}/best/{definition['slug']}",
             f"Focus topic: {definition.get('target_keyword', definition['title'])}",
+            "",
+            "## Quick Verdict (TL;DR)",
+            verdict,
             "",
             definition["intro"],
             "",
@@ -3219,6 +3232,33 @@ def generate_game_page(game_data, related_games):
                             <div class="play-next-list">{play_next_html}</div>
                         </aside>''' if play_next_html else ''
 
+    flagship_guide = FLAGSHIP_GAME_GUIDES.get(slug)
+    flagship_guide_html = ''
+    if flagship_guide:
+        alt_lookup = {normalize_slug(g.get('slug')): clean_text(g.get('title') or '') for g in (related_games or [])}
+        pro_tips_items = ''.join(f'<li>{html_escape(tip)}</li>' for tip in flagship_guide.get('pro_tips', []))
+        alt_items = []
+        for alt_slug, alt_reason in flagship_guide.get('alternatives', []):
+            if alt_slug != slug:
+                alt_title = alt_lookup.get(alt_slug) or alt_slug.replace('-', ' ').title()
+                alt_items.append(
+                    f'<li><a href="{game_url(alt_slug)}">{html_escape(alt_title)}</a> — {html_escape(alt_reason)}</li>'
+                )
+        alt_block = (
+            f'<h3>Best similar games to play next</h3><ul class="flagship-alt-list">{"".join(alt_items)}</ul>'
+            if alt_items else ''
+        )
+        flagship_guide_html = f'''
+                        <section class="flagship-guide" aria-label="Pro Tips and Strategy Guide">
+                            <h2 class="card-title">Pro Tips &amp; Strategy Guide for {title_html}</h2>
+                            <p class="flagship-verdict">{html_escape(flagship_guide["verdict"])}</p>
+                            <h3>3 practical tips to win faster</h3>
+                            <ul class="features-list">{pro_tips_items}</ul>
+                            <p><strong>Common mistake to avoid:</strong> {html_escape(flagship_guide["common_mistake"])}</p>
+                            <p><strong>Best played on:</strong> {html_escape(flagship_guide["best_for"])}</p>
+                            {alt_block}
+                        </section>'''
+
     matching_game_collections = collections_for_game(game_data, matches_category, limit=3)
     collections_card_html = (
         '<div class="info-card"><h2 class="card-title">Featured in collections</h2><div class="collection-links-list">'
@@ -3326,6 +3366,7 @@ def generate_game_page(game_data, related_games):
                         <p>{controls_text_html}</p>
                         <h2 class="card-title">Tips for {title_html}</h2>
                         <ul class="features-list">{tips_html}</ul>
+                        {flagship_guide_html}
                         <h2 class="card-title">Device and browser notes</h2>
                         <p>{compatibility_notes_html}</p>
                         <h2 class="card-title">If the game does not load</h2>

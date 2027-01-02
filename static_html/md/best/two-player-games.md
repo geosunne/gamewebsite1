@@ -3,6 +3,9 @@
 Canonical URL: https://btwgame.com/best/two-player-games
 Focus topic: 2 player browser games on one keyboard wasd arrows
 
+## Quick Verdict (TL;DR)
+Quick Verdict: Start with Puppet Fighter 2 Player, Ragdoll Soccer 2 Players, and Volley Random for free HTML5 best 2-player games on one keyboard that launch instantly in desktop, Chromebook, and mobile browsers with no download. Every title on this page (36 curated picks) runs free in-browser with no BTW game account or installer required.
+
 Challenge a friend sitting right next to you on a single laptop or Chromebook. These local 2-player and versus browser games pair simple split-keyboard controls (typically WASD vs Arrow keys) with fast head-to-head rounds.
 
 ## Quick Comparison (Top 6 Picks)

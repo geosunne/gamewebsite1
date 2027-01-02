@@ -1199,6 +1199,60 @@ select:focus-visible,
     font-weight: 800;
 }
 
+.quick-verdict {
+    margin: 0 0 var(--space-4);
+    padding: var(--space-3) var(--space-4);
+    border: 1px solid var(--line-strong);
+    border-left: 4px solid var(--brand-coral);
+    border-radius: var(--radius-md);
+    background: rgba(255, 248, 242, 0.92);
+}
+
+.quick-verdict p {
+    margin: 0;
+    font-size: 0.94rem;
+    line-height: 1.55;
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.flagship-guide {
+    margin: var(--space-4) 0;
+    padding: var(--space-4);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-md);
+    background: rgba(234, 246, 255, 0.45);
+}
+
+.flagship-guide h3 {
+    margin: var(--space-3) 0 var(--space-2);
+    font-size: 0.95rem;
+    font-weight: 850;
+    color: var(--ink);
+}
+
+.flagship-verdict {
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.flagship-alt-list {
+    margin: var(--space-2) 0 0;
+    padding-left: 1.2rem;
+    display: grid;
+    gap: 6px;
+}
+
+.flagship-alt-list a {
+    color: var(--brand-coral-dark);
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.flagship-alt-list a:hover {
+    text-decoration: underline;
+}
+
 .collection-links-list a:hover {
     border-color: #ffc5b8;
     color: var(--brand-coral-dark);

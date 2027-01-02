@@ -3,6 +3,9 @@
 Canonical URL: https://btwgame.com/best/bubble-shooter-and-match-3-games
 Focus topic: free bubble shooter and match 3 browser games
 
+## Quick Verdict (TL;DR)
+Quick Verdict: Start with Block Blast, Bubble Blast, and Wood Block Journey for free HTML5 best bubble shooter & match-3 games online that launch instantly in desktop, Chromebook, and mobile browsers with no download. Every title on this page (36 curated picks) runs free in-browser with no BTW game account or installer required.
+
 Aim bank shots off the wall to drop massive bubble clusters, combine three matching tiles, or clear wooden block boards for huge combo streaks. Fast to learn and endlessly soothing on desktop or mobile.
 
 ## Quick Comparison (Top 6 Picks)
